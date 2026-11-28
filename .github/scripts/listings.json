@@ -35057,13 +35057,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793225156,
+        "date_updated": 1795900594,
         "url": "https://go.vansh.nyc/Y2",
         "locations": [
             "San Diego, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ASML",
         "title": "Software Development Engineer in Test Intern",
         "source": "vanshb03",
@@ -76263,6 +76263,23 @@
         "source": "vanshb03",
         "id": "d19bb466-58e4-42a2-bbed-6d2c1a12ce53",
         "date_posted": 1795478400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1795900362,
+        "url": "https://go.vansh.nyc/1M4",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pinterest",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "da087e70-0241-4e24-93c1-cb420bd7afbb",
+        "date_posted": 1795890638,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
