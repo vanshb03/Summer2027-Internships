@@ -33216,14 +33216,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793111762,
+        "date_updated": 1795972354,
         "url": "https://go.vansh.nyc/VF",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "EQT Corporation",
         "title": "AI Intern",
         "source": "vanshb03",
@@ -76300,5 +76300,23 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1795972146,
+        "url": "https://go.vansh.nyc/1M8",
+        "locations": [
+            "Remote",
+            "Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Wyvern",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "106cd4a6-03be-43d8-b43f-48655a7c5711",
+        "date_posted": 1795713816,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
