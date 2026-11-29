@@ -76283,5 +76283,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1795928747,
+        "url": "https://go.vansh.nyc/1M5",
+        "locations": [
+            "Syracuse, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TTM Technologies",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "1975f7bf-caa7-46af-b957-b7584f5a08bf",
+        "date_posted": 1793923200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
