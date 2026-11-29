@@ -54326,13 +54326,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794056734,
+        "date_updated": 1795914977,
         "url": "https://go.vansh.nyc/1m0",
         "locations": [
             "Irving, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Highgate",
         "title": "Data Services Intern",
         "source": "vanshb03",
