@@ -45,6 +45,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | The Home Depot | Full Stack Software Developer Intern | Canada | <a href="https://go.vansh.nyc/1Lv?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
 | CARFAX Canada | Developer Co-op | London, Canada | <a href="https://go.vansh.nyc/1Ly?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
+| Wyvern | Data Science Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/1M8?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | Ciena | Automation Engineer Intern, Global Technical Support | Ottawa, Canada | <a href="https://go.vansh.nyc/1LK?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | Axis Capital | Data Engineer Co-op | Halifax, Canada | <a href="https://go.vansh.nyc/1KI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | TMX Group | Data Analyst Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1LJ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
