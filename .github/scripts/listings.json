@@ -36242,13 +36242,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793304410,
+        "date_updated": 1795943731,
         "url": "https://go.vansh.nyc/Zs",
         "locations": [
             "Arlington, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "GM Financial",
         "title": "Data Engineer Intern",
         "source": "vanshb03",
@@ -75153,13 +75153,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795749087,
+        "date_updated": 1795943731,
         "url": "https://go.vansh.nyc/1KT",
         "locations": [
             "Linthicum, MD"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Northrop Grumman",
         "title": "Cybersecurity Intern",
         "source": "vanshb03",
@@ -75221,13 +75221,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1795749087,
+        "date_updated": 1795943731,
         "url": "https://go.vansh.nyc/1KX",
         "locations": [
             "El Segundo, CA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "RTX",
         "title": "FPGA Electrical Engineer Intern",
         "source": "vanshb03",
