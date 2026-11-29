@@ -75391,13 +75391,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795749729,
+        "date_updated": 1795986809,
         "url": "https://go.vansh.nyc/1L7",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "PricewaterhouseCoopers (PwC)",
         "title": "Software Engineering Intern, Tax Innovation Delivery Experience (TIDE)",
         "source": "vanshb03",
@@ -76318,5 +76318,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1795986553,
+        "url": "https://go.vansh.nyc/1M9",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Sandia National Laboratories",
+        "title": "Undergraduate Cyber Security Initiatives Intern",
+        "source": "vanshb03",
+        "id": "a42ecd3c-c07c-4594-931a-e6a3f8078de3",
+        "date_posted": 1795986400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
