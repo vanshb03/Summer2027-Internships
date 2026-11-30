@@ -39036,13 +39036,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796049797,
         "url": "https://go.vansh.nyc/12O",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "DriveWealth",
         "title": "Engineering Intern, AI Consulting Associate Program (AI CAP)",
         "source": "vanshb03",
@@ -39053,13 +39053,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796049797,
         "url": "https://go.vansh.nyc/12P",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "DriveWealth",
         "title": "Product Owner Intern, AI Consulting Associate Program (AI CAP)",
         "source": "vanshb03",
@@ -61355,13 +61355,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1796049797,
         "url": "https://go.vansh.nyc/1tD",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wing",
         "title": "Data Infrastructure Software Engineering Intern",
         "source": "vanshb03",
@@ -71951,13 +71951,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795455335,
+        "date_updated": 1796049797,
         "url": "https://go.vansh.nyc/1H1",
         "locations": [
             "Olathe, KS"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Data Scientist Intern",
         "source": "vanshb03",
