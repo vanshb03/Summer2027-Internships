@@ -19820,13 +19820,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793013503,
+        "date_updated": 1796073264,
         "url": "https://go.vansh.nyc/Ck",
         "locations": [
             "Vancouver, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Astera Labs",
         "title": "Firmware Engineer Co-op",
         "source": "vanshb03",
@@ -63928,13 +63928,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794512365,
+        "date_updated": 1796073264,
         "url": "https://go.vansh.nyc/1xg",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "Reverse Engineer Intern, Systems Exploitation",
         "source": "vanshb03",
@@ -76882,5 +76882,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796073042,
+        "url": "https://go.vansh.nyc/1MI",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Thornton Tomasetti",
+        "title": "AI & Computer Vision Intern",
+        "source": "vanshb03",
+        "id": "9b4331c7-62ce-4b8b-8209-d36635c93d33",
+        "date_posted": 1796072833,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
