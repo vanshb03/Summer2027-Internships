@@ -63570,13 +63570,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794510491,
+        "date_updated": 1796015576,
         "url": "https://go.vansh.nyc/1wO",
         "locations": [
             "Columbus, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "American Electric Power",
         "title": "Cybersecurity Intern",
         "source": "vanshb03",
@@ -76332,6 +76332,40 @@
         "source": "vanshb03",
         "id": "a42ecd3c-c07c-4594-931a-e6a3f8078de3",
         "date_posted": 1795986400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796015117,
+        "url": "https://go.vansh.nyc/1Ma",
+        "locations": [
+            "Boise, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Micron Technology",
+        "title": "Product Development AI Intern",
+        "source": "vanshb03",
+        "id": "e8b19e28-cecc-4f10-b8f3-183bf200a401",
+        "date_posted": 1795910400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796015372,
+        "url": "https://go.vansh.nyc/1Mb",
+        "locations": [
+            "Lake Oswego, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trimble",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "7ad97cc9-032b-48d1-9fa1-14bc847b3a6e",
+        "date_posted": 1796015349,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
