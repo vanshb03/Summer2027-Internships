@@ -68813,13 +68813,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795124967,
+        "date_updated": 1796069794,
         "url": "https://go.vansh.nyc/1Dc",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lutron",
         "title": "Embedded Firmware Engineering Intern",
         "source": "vanshb03",
@@ -76845,6 +76845,23 @@
         "source": "vanshb03",
         "id": "0002b92e-e869-4787-b201-547b346dee2b",
         "date_posted": 1796067539,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796069128,
+        "url": "https://go.vansh.nyc/1MG",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Stand Insurance",
+        "title": "Applied Science Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "176249c0-e5f0-4e04-b3c8-3ba42159b02a",
+        "date_posted": 1795996800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
