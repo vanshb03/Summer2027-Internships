@@ -55968,13 +55968,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794211593,
+        "date_updated": 1796060717,
         "url": "https://go.vansh.nyc/1nP",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "xAI",
         "title": "Software Engineering Co-op",
         "source": "vanshb03",
@@ -55985,13 +55985,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1794211593,
+        "date_updated": 1796060717,
         "url": "https://go.vansh.nyc/1nQ",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "xAI",
         "title": "Software Engineer Co-op",
         "source": "vanshb03",
@@ -76471,5 +76471,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796060282,
+        "url": "https://go.vansh.nyc/1Mk",
+        "locations": [
+            "Golden, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NREL",
+        "title": "Undergraduate Intern, Vehicle Infrastructure Analysis",
+        "source": "vanshb03",
+        "id": "3c6580fc-98eb-4e0f-b4bf-58ec164e0d58",
+        "date_posted": 1796058842,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
