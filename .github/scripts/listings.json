@@ -76369,5 +76369,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796025917,
+        "url": "https://go.vansh.nyc/1Mc",
+        "locations": [
+            "Rock Hill, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Nucor",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "48eae87d-d123-458e-bf9c-7673ebe37bf8",
+        "date_posted": 1796025313,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
