@@ -14512,14 +14512,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792629614,
+        "date_updated": 1796033601,
         "url": "https://go.vansh.nyc/dP",
         "locations": [
             "Seattle, WA",
             "Remote in USA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zillow",
         "title": "Software Development Engineer Intern",
         "source": "vanshb03",
@@ -46037,13 +46037,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793686189,
+        "date_updated": 1796033601,
         "url": "https://go.vansh.nyc/1cz",
         "locations": [
             "Cincinnati, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johnson & Johnson",
         "title": "Software Engineering Co-op",
         "source": "vanshb03",
