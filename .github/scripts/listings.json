@@ -13876,14 +13876,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792554309,
+        "date_updated": 1796048004,
         "url": "https://go.vansh.nyc/de",
         "locations": [
             "Chicago, IL",
             "NYC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DriveWealth",
         "title": "AI Engineer Intern, AI Consulting Associate Program",
         "source": "vanshb03",
@@ -13894,14 +13894,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792554309,
+        "date_updated": 1796048004,
         "url": "https://go.vansh.nyc/df",
         "locations": [
             "Chicago, IL",
             "NYC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DriveWealth",
         "title": "Product Owner Intern, AI Consulting Associate Program",
         "source": "vanshb03",
@@ -68403,13 +68403,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795044962,
+        "date_updated": 1796048004,
         "url": "https://go.vansh.nyc/1Cz",
         "locations": [
             "Cary, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Epic Games",
         "title": "Tools Programmer Intern, Graphics",
         "source": "vanshb03",
@@ -72275,13 +72275,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795468399,
+        "date_updated": 1796048004,
         "url": "https://go.vansh.nyc/1Hm",
         "locations": [
             "Mayfield Heights, OH"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Rockwell Automation",
         "title": "Content IDE Software Development Intern",
         "source": "vanshb03",
