@@ -111,7 +111,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Xradar | Software Engineer Co-op | Burnaby, Canada | <a href="https://go.vansh.nyc/1AW?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | State Street | Software Engineer Intern | Quincy, MA | <a href="https://go.vansh.nyc/1LC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | ↳ | Software Engineer Intern | Quincy, MA | <a href="https://go.vansh.nyc/1LD?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
-| Signify | Firmware Development Engineer Intern | Atlanta, GA</br>Peachtree City, GA | <a href="https://go.vansh.nyc/1LS?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | Exowatt | Robotics & Physical AI Intern | Miami, FL | <a href="https://go.vansh.nyc/1Bq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | Critical Environment Technologies | Computer Science Co-op | Delta, Canada | <a href="https://go.vansh.nyc/1B1?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | Angel Host | AI Product Engineer Co-op | Montreal, Canada | <a href="https://go.vansh.nyc/1B0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
@@ -499,6 +498,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Motorola Solutions | Software Engineer Co-op | Remote</br>United States | 🔒 | Nov 17 |
 | Compunetix | Software Engineer Co-op | Monroeville, PA | 🔒 | Nov 17 |
 | Cloudflare | AI & Automation Intern, Communications 🛂 | Office, IN | 🔒 | Nov 17 |
+| Signify | Firmware Development Engineer Intern | Atlanta, GA</br>Peachtree City, GA | 🔒 | Nov 16 |
 | Optimum (Altice USA) | Software Developer Intern | Bethpage, NY | 🔒 | Nov 16 |
 | Seagate Technology | Embedded Firmware Intern, Research Group | Shakopee, MN | 🔒 | Nov 13 |
 | ↳ | Embedded Firmware Intern, Research Group | Longmont, CO | 🔒 | Nov 13 |
