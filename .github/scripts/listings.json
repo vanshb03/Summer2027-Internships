@@ -74127,13 +74127,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795648596,
+        "date_updated": 1796030021,
         "url": "https://go.vansh.nyc/1JA",
         "locations": [
             "Research Triangle Park, NC"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Cisco",
         "title": "Security Engineer I Intern",
         "source": "vanshb03",
