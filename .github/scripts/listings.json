@@ -26045,13 +26045,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1796067987,
         "url": "https://go.vansh.nyc/JI",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Flint",
         "title": "Engineering Intern",
         "source": "vanshb03",
@@ -27584,13 +27584,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1796067987,
         "url": "https://go.vansh.nyc/Mn",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "AArete",
         "title": "Data Architecture and Engineering Intern",
         "source": "vanshb03",
@@ -67785,13 +67785,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794960346,
+        "date_updated": 1796067987,
         "url": "https://go.vansh.nyc/1BJ",
         "locations": [
             "Grand Rapids, MI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bissell",
         "title": "AI & Automation Intern",
         "source": "vanshb03",
@@ -70651,13 +70651,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795219557,
+        "date_updated": 1796067987,
         "url": "https://go.vansh.nyc/1Fo",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intuitive",
         "title": "Data Engineering Intern",
         "source": "vanshb03",
@@ -76094,14 +76094,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795831743,
+        "date_updated": 1796067987,
         "url": "https://go.vansh.nyc/1LS",
         "locations": [
             "Atlanta, GA",
             "Peachtree City, GA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Signify",
         "title": "Firmware Development Engineer Intern",
         "source": "vanshb03",
@@ -76163,13 +76163,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795831743,
+        "date_updated": 1796067987,
         "url": "https://go.vansh.nyc/1LW",
         "locations": [
             "Irving, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Signet Jewelers",
         "title": "Software Engineer Intern, Digital Commerce",
         "source": "vanshb03",
@@ -76726,6 +76726,125 @@
         "source": "vanshb03",
         "id": "150dabba-f64b-4a2b-b2db-847b7df339a0",
         "date_posted": 1796065740,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796067526,
+        "url": "https://go.vansh.nyc/1Mz",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Amentum",
+        "title": "Visualization Intern, HLS",
+        "source": "vanshb03",
+        "id": "1a5f9f94-3a08-4faa-9ffb-3f07ae807c46",
+        "date_posted": 1796066626,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796067761,
+        "url": "https://go.vansh.nyc/1MA",
+        "locations": [
+            "La Crosse, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Dairyland Power Cooperative",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "4cc5bbff-58ce-4434-898b-47651d21e2e6",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796067761,
+        "url": "https://go.vansh.nyc/1MB",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Blacksmith",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "51079f9e-b60e-462e-8378-f03f12222f69",
+        "date_posted": 1796059818,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796067761,
+        "url": "https://go.vansh.nyc/1MC",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "AT&T",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "a1fc4893-8500-40d4-b5ea-bb64899f79d8",
+        "date_posted": 1796067539,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796067761,
+        "url": "https://go.vansh.nyc/1MD",
+        "locations": [
+            "Akron, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Signet Jewelers",
+        "title": "AWS Developer Intern",
+        "source": "vanshb03",
+        "id": "1dfd57c6-fb8c-4ec1-a2fb-92c94776238a",
+        "date_posted": 1796067539,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796067761,
+        "url": "https://go.vansh.nyc/1ME",
+        "locations": [
+            "Akron, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Signet Jewelers",
+        "title": "Developer Intern",
+        "source": "vanshb03",
+        "id": "49bd687b-2ee3-4605-8626-3903118ab3ab",
+        "date_posted": 1796067539,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796067761,
+        "url": "https://go.vansh.nyc/1MF",
+        "locations": [
+            "Akron, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Signet Jewelers",
+        "title": "Information Security Intern",
+        "source": "vanshb03",
+        "id": "0002b92e-e869-4787-b201-547b346dee2b",
+        "date_posted": 1796067539,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
