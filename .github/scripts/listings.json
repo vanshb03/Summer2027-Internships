@@ -61440,13 +61440,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1796080429,
         "url": "https://go.vansh.nyc/1tI",
         "locations": [
             "Sioux Falls, SD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Interstates",
         "title": "Cyber Security Intern",
         "source": "vanshb03",
@@ -70861,13 +70861,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1795219626,
+        "date_updated": 1796080429,
         "url": "https://go.vansh.nyc/1FA",
         "locations": [
             "Ankeny, IA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mom's Meals",
         "title": "Data Analytics Intern",
         "source": "vanshb03",
