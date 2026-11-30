@@ -71798,13 +71798,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796044421,
+        "date_updated": 1796052438,
         "url": "https://go.vansh.nyc/1GO",
         "locations": [
             "San Diego, CA"
         ],
         "sponsorship": "Other",
-        "active": false,
+        "active": true,
         "company_name": "Stantec",
         "title": "Data Scientist Intern, Water",
         "source": "vanshb03",
