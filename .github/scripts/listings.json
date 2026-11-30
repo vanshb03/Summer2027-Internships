@@ -19786,13 +19786,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793013503,
+        "date_updated": 1796022731,
         "url": "https://go.vansh.nyc/Ci",
         "locations": [
             "Waterloo, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Manulife Financial",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -19803,13 +19803,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793013503,
+        "date_updated": 1796022731,
         "url": "https://go.vansh.nyc/Cj",
         "locations": [
             "Waterloo, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Manulife Financial",
         "title": "Software Engineer Intern, Software Engineering",
         "source": "vanshb03",
@@ -41327,13 +41327,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793526799,
+        "date_updated": 1796022731,
         "url": "https://go.vansh.nyc/17N",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Machine Learning Engineer Intern, Brand Ads",
         "source": "vanshb03",
@@ -67234,13 +67234,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794906733,
+        "date_updated": 1796022731,
         "url": "https://go.vansh.nyc/1B6",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "Electric Vehicle Charging Data Analysis Intern",
         "source": "vanshb03",
