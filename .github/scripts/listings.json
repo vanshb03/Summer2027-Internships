@@ -50212,13 +50212,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793837145,
+        "date_updated": 1796051647,
         "url": "https://go.vansh.nyc/1hg",
         "locations": [
             "Princeton, NJ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Logiqal",
         "title": "Quantum Error Correction and Architecture Intern",
         "source": "vanshb03",
@@ -58148,13 +58148,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794294498,
+        "date_updated": 1796051647,
         "url": "https://go.vansh.nyc/1q5",
         "locations": [
             "Cedar Rapids, IA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "National Information Solutions Cooperative",
         "title": "Software Development Intern",
         "source": "vanshb03",
@@ -58165,13 +58165,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794294498,
+        "date_updated": 1796051647,
         "url": "https://go.vansh.nyc/1q6",
         "locations": [
             "Mandan, ND"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "National Information Solutions Cooperative",
         "title": "Software Development Intern",
         "source": "vanshb03",
@@ -65770,13 +65770,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794612916,
+        "date_updated": 1796051647,
         "url": "https://go.vansh.nyc/1zi",
         "locations": [
             "Spokane, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TC Energy",
         "title": "Intelligent Operations Technology Intern",
         "source": "vanshb03",
@@ -76383,6 +76383,23 @@
         "source": "vanshb03",
         "id": "48eae87d-d123-458e-bf9c-7673ebe37bf8",
         "date_posted": 1796025313,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796051204,
+        "url": "https://go.vansh.nyc/1Mf",
+        "locations": [
+            "Tewksbury, MA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "RTX",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "f4e65b80-314b-4099-b160-afdeca9100de",
+        "date_posted": 1796050424,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
