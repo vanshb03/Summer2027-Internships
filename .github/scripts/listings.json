@@ -14615,13 +14615,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792629614,
+        "date_updated": 1796071760,
         "url": "https://go.vansh.nyc/dV",
         "locations": [
             "Irvine, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Trace3",
         "title": "Data and Analytics Engineer Intern",
         "source": "vanshb03",
@@ -22534,13 +22534,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796071760,
         "url": "https://go.vansh.nyc/Fr",
         "locations": [
             "Vancouver, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Astera Labs",
         "title": "Platform Applications Engineer Co-op, Tools Development, COSMOS Platform Software",
         "source": "vanshb03",
@@ -54771,13 +54771,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794099938,
+        "date_updated": 1796071760,
         "url": "https://go.vansh.nyc/1mv",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rockefeller Capital Management",
         "title": "Analyst Intern, Information Security",
         "source": "vanshb03",
@@ -74524,13 +74524,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795666579,
+        "date_updated": 1796071760,
         "url": "https://go.vansh.nyc/1K8",
         "locations": [
             "Irving, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Signet Jewelers",
         "title": "Software Engineering Intern, Digital Commerce",
         "source": "vanshb03",
@@ -76865,5 +76865,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796071551,
+        "url": "https://go.vansh.nyc/1MH",
+        "locations": [
+            "Bedford, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Berkshire Grey",
+        "title": "Software Co-op",
+        "source": "vanshb03",
+        "id": "b0e8228b-a196-4027-8ade-86a7b5f6f7d2",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
