@@ -73371,13 +73371,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795569270,
+        "date_updated": 1796082775,
         "url": "https://go.vansh.nyc/1IK",
         "locations": [
             "Dallas, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Shield",
         "title": "Software Test Automation Intern",
         "source": "vanshb03",
@@ -75612,13 +75612,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795771223,
+        "date_updated": 1796082775,
         "url": "https://go.vansh.nyc/1Lk",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Siemens",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -75629,13 +75629,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795771223,
+        "date_updated": 1796082775,
         "url": "https://go.vansh.nyc/1Ll",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Siemens",
         "title": "Agentic Analytics & Data Intern",
         "source": "vanshb03",
@@ -76949,6 +76949,112 @@
         "source": "vanshb03",
         "id": "258858c2-ca56-471b-b25c-135df82f2ba5",
         "date_posted": 1796078221,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796082160,
+        "url": "https://go.vansh.nyc/1MQ",
+        "locations": [
+            "Montreal, Canada",
+            "Toronto, Canada",
+            "Calgary, Canada",
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KPMG",
+        "title": "AI Builder Co-op",
+        "source": "vanshb03",
+        "id": "5c8c19c2-f7f5-4ccd-b7f5-397204781ed2",
+        "date_posted": 1796065740,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796082160,
+        "url": "https://go.vansh.nyc/1MR",
+        "locations": [
+            "Santa Rosa, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keysight Technologies",
+        "title": "Applied AI Intern, RAG & Agents",
+        "source": "vanshb03",
+        "id": "d451a285-6fbc-4b3b-bcbb-0b8ac8208883",
+        "date_posted": 1796077860,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796082160,
+        "url": "https://go.vansh.nyc/1MS",
+        "locations": [
+            "Beaverton, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ralliant",
+        "title": "Software Platform Engineer Intern",
+        "source": "vanshb03",
+        "id": "80bdeb15-ad7f-4966-afcb-1c2073e1e9a4",
+        "date_posted": 1796080036,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796082160,
+        "url": "https://go.vansh.nyc/1MT",
+        "locations": [
+            "Markham, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Qualcomm",
+        "title": "Embedded Software Engineering Intern, Systems",
+        "source": "vanshb03",
+        "id": "e6cf0491-9e8c-4a4a-bfd2-5703f95cb113",
+        "date_posted": 1796080180,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796082208,
+        "url": "https://go.vansh.nyc/1MU",
+        "locations": [
+            "Mount Vernon, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Paccar",
+        "title": "Advanced Controls Intern, Automated Vehicle Diagnostics",
+        "source": "vanshb03",
+        "id": "6cd36d93-92ce-4694-9c73-b625bc1e7f4f",
+        "date_posted": 1796080081,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796082499,
+        "url": "https://go.vansh.nyc/1MV",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Member Solutions",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "2089d2b2-2702-40e4-92a7-e3456d927919",
+        "date_posted": 1795996800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
