@@ -69926,14 +69926,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795182404,
+        "date_updated": 1796058866,
         "url": "https://go.vansh.nyc/1Es",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Sezzle",
         "title": "A.I. Engineering Intern",
         "source": "vanshb03",
@@ -76451,6 +76451,23 @@
         "source": "vanshb03",
         "id": "a984a4db-5d73-447f-a829-1d75fccf04f2",
         "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796058658,
+        "url": "https://go.vansh.nyc/1Mj",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Nightwing",
+        "title": "Cyber Engineering Intern",
+        "source": "vanshb03",
+        "id": "04285dc7-4e3f-4a0d-a396-c73fda445fcb",
+        "date_posted": 1796058450,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
