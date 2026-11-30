@@ -357,7 +357,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | MDA | Software Engineering Intern | Brampton, Canada | <a href="https://go.vansh.nyc/Rk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | ↳ | Engineering Intern, DevOps | Montreal, Canada | <a href="https://go.vansh.nyc/Rl?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | ↳ | Engineering Intern, Python Test Data Processing | Montreal, Canada | <a href="https://go.vansh.nyc/Rm?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
-| Manhattan Associates | A.I. Developer Co-op | Remote</br>United States | <a href="https://go.vansh.nyc/CZ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | Lockheed Martin | Software Development Co-op, Technical I | Calgary, Canada | <a href="https://go.vansh.nyc/Rj?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | Johns Hopkins Applied Physics Laboratory | Military Systems Cybersecurity Engineer Intern | Laurel, MD | <a href="https://go.vansh.nyc/R7?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | ↳ | Reverse Engineer Intern, Offensive Cyber Capabilities | Laurel, MD | <a href="https://go.vansh.nyc/R9?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
@@ -700,6 +699,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | TMX Group | DevOps Intern | Montreal, Canada | 🔒 | Oct 18 |
 | Manulife Financial | AI Intern | Toronto, ON, Canada | 🔒 | Oct 18 |
 | ↳ | AI Co-op | Toronto, ON, Canada | 🔒 | Oct 18 |
+| Manhattan Associates | A.I. Developer Co-op | Remote</br>United States | 🔒 | Oct 18 |
 | Johns Hopkins Applied Physics Laboratory | Cybersecurity Engineer/Mathematician Intern, Constrained Cyber Solutions | Laurel, MD | 🔒 | Oct 18 |
 | ↳ | Cyber Security Intern, Cyber Dominance | Laurel, MD | 🔒 | Oct 18 |
 | ↳ | Algorithm, Software, or RF Systems Engineering Intern | Laurel, MD | 🔒 | Oct 18 |
