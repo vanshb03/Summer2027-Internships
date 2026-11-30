@@ -20526,14 +20526,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793013650,
+        "date_updated": 1796076831,
         "url": "https://go.vansh.nyc/CZ",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Manhattan Associates",
         "title": "A.I. Developer Co-op",
         "source": "vanshb03",
@@ -36619,13 +36619,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793315116,
+        "date_updated": 1796076831,
         "url": "https://go.vansh.nyc/ZU",
         "locations": [
             "Orlando, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Metova Federal",
         "title": "AI Intern",
         "source": "vanshb03",
@@ -76896,6 +76896,23 @@
         "source": "vanshb03",
         "id": "9b4331c7-62ce-4b8b-8209-d36635c93d33",
         "date_posted": 1796072833,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796076392,
+        "url": "https://go.vansh.nyc/1MJ",
+        "locations": [
+            "Des Moines, IA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Honeywell",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "de7e9688-a5ea-4351-980b-c26d2f033ea6",
+        "date_posted": 1795997192,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
