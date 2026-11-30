@@ -27304,13 +27304,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1796053480,
         "url": "https://go.vansh.nyc/M8",
         "locations": [
             "Lake St Louis, MO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "National Information Solutions Cooperative",
         "title": "Software Development Intern",
         "source": "vanshb03",
@@ -31751,13 +31751,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793033120,
+        "date_updated": 1796053480,
         "url": "https://go.vansh.nyc/SA",
         "locations": [
             "Montreal, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CAE",
         "title": "Cybersecurity Integration Specialist Intern",
         "source": "vanshb03",
@@ -31891,13 +31891,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793033120,
+        "date_updated": 1796053480,
         "url": "https://go.vansh.nyc/SI",
         "locations": [
             "Mississauga, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "SOTI",
         "title": "Software Developer Intern, Android",
         "source": "vanshb03",
@@ -38779,13 +38779,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796053480,
         "url": "https://go.vansh.nyc/12z",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Arcesium",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -76400,6 +76400,23 @@
         "source": "vanshb03",
         "id": "f4e65b80-314b-4099-b160-afdeca9100de",
         "date_posted": 1796050424,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796052934,
+        "url": "https://go.vansh.nyc/1Mg",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "title": "Engineer/Analyst Intern, ISRT and BMC2 Applications",
+        "source": "vanshb03",
+        "id": "141adc6f-c55e-4917-abad-3c65f057854d",
+        "date_posted": 1796049660,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
