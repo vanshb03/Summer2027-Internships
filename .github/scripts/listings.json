@@ -73098,13 +73098,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795545545,
+        "date_updated": 1796037243,
         "url": "https://go.vansh.nyc/1Ik",
         "locations": [
             "Atlanta, GA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "T-Mobile",
         "title": "Site Reliability Engineering (SRE) Intern, Database Platform Engineering",
         "source": "vanshb03",
@@ -75136,13 +75136,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795749087,
+        "date_updated": 1796037243,
         "url": "https://go.vansh.nyc/1KS",
         "locations": [
             "Ft Wayne, IN"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "RTX",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
