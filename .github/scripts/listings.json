@@ -68284,13 +68284,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1795038048,
+        "date_updated": 1796046271,
         "url": "https://go.vansh.nyc/1Cr",
         "locations": [
             "Huntsville, AL"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Amentum",
         "title": "Immersive Imagery SW/HW Lab Development Intern",
         "source": "vanshb03",
