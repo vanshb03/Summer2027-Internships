@@ -33651,13 +33651,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793126197,
+        "date_updated": 1796055375,
         "url": "https://go.vansh.nyc/W8",
         "locations": [
             "Atlanta, GA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Papa John's",
         "title": "Cyber Security Intern",
         "source": "vanshb03",
@@ -35508,13 +35508,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793228719,
+        "date_updated": 1796055375,
         "url": "https://go.vansh.nyc/Yu",
         "locations": [
             "Germantown, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Viavi Solutions",
         "title": "Hardware Engineer Co-op",
         "source": "vanshb03",
@@ -68094,13 +68094,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795023618,
+        "date_updated": 1796055375,
         "url": "https://go.vansh.nyc/1Cg",
         "locations": [
             "Irvine, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Western Digital",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -71798,13 +71798,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796052438,
+        "date_updated": 1796055375,
         "url": "https://go.vansh.nyc/1GO",
         "locations": [
             "San Diego, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Stantec",
         "title": "Data Scientist Intern, Water",
         "source": "vanshb03",
@@ -73424,13 +73424,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1795572346,
+        "date_updated": 1796055375,
         "url": "https://go.vansh.nyc/1IN",
         "locations": [
             "Mesa, AZ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Kimley-Horn",
         "title": "Data Science Intern",
         "source": "vanshb03",
@@ -76417,6 +76417,23 @@
         "source": "vanshb03",
         "id": "141adc6f-c55e-4917-abad-3c65f057854d",
         "date_posted": 1796049660,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796055092,
+        "url": "https://go.vansh.nyc/1Mh",
+        "locations": [
+            "Trenton, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NJM Insurance Group",
+        "title": "IT Workday Technical Intern",
+        "source": "vanshb03",
+        "id": "0626dcd1-0eca-4c9d-aac7-70921a777ce7",
+        "date_posted": 1796054862,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
