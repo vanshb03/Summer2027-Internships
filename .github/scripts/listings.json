@@ -48720,7 +48720,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793745535,
+        "date_updated": 1796062567,
         "url": "https://go.vansh.nyc/1fl",
         "locations": [
             "Milwaukee, WI",
@@ -48730,7 +48730,7 @@
             "Kansas City, MO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Sun Life",
         "title": "Business Operations Software Engineer Co-op",
         "source": "vanshb03",
@@ -68796,13 +68796,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1795124967,
+        "date_updated": 1796062567,
         "url": "https://go.vansh.nyc/1Db",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lutron",
         "title": "Embedded Firmware Engineering Intern",
         "source": "vanshb03",
@@ -70200,13 +70200,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795200044,
+        "date_updated": 1796062567,
         "url": "https://go.vansh.nyc/1EO",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Gusto",
         "title": "Insights Intern",
         "source": "vanshb03",
@@ -72207,13 +72207,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795464841,
+        "date_updated": 1796062567,
         "url": "https://go.vansh.nyc/1Hh",
         "locations": [
             "Arlington, VA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Kudu Dynamics",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -74008,13 +74008,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795639162,
+        "date_updated": 1796062567,
         "url": "https://go.vansh.nyc/1Js",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Carrier Global",
         "title": "Software & Controls Engineering Intern",
         "source": "vanshb03",
@@ -75801,13 +75801,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795828044,
+        "date_updated": 1796062567,
         "url": "https://go.vansh.nyc/1LB",
         "locations": [
             "Boise, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Micron Technology",
         "title": "Data Science Intern",
         "source": "vanshb03",
@@ -76488,5 +76488,109 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796062084,
+        "url": "https://go.vansh.nyc/1Ml",
+        "locations": [
+            "St. Petersburg, FL",
+            "Tampa, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Jabil",
+        "title": "Cybersecurity Incident Response (CIRT) Intern",
+        "source": "vanshb03",
+        "id": "bf14c6f3-e472-41ba-bcf3-f33b21339663",
+        "date_posted": 1796060344,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796062084,
+        "url": "https://go.vansh.nyc/1Mm",
+        "locations": [
+            "Research Triangle Park, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cisco",
+        "title": "Data Engineer I Intern",
+        "source": "vanshb03",
+        "id": "1c1d1053-6ffa-43f0-8fe4-21b66be6900b",
+        "date_posted": 1796060224,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796062084,
+        "url": "https://go.vansh.nyc/1Mn",
+        "locations": [
+            "Dayton, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trimble",
+        "title": "Firmware Engineering Intern",
+        "source": "vanshb03",
+        "id": "2a7db491-a0e8-428d-b409-210b3ff7f1d5",
+        "date_posted": 1796060284,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796062330,
+        "url": "https://go.vansh.nyc/1Mo",
+        "locations": [
+            "Portland, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Garmin",
+        "title": "Embedded Software Engineer Intern, Audio Products",
+        "source": "vanshb03",
+        "id": "0450b70a-cd04-4588-b5a9-ede0f31e1227",
+        "date_posted": 1796062109,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796062330,
+        "url": "https://go.vansh.nyc/1Mp",
+        "locations": [
+            "Colorado Springs, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keysight Technologies",
+        "title": "R&D Software Engineer Intern, AI Developer Tooling",
+        "source": "vanshb03",
+        "id": "fec243c6-e307-457e-9130-5c299b682de8",
+        "date_posted": 1796062109,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796062330,
+        "url": "https://go.vansh.nyc/1Mq",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Thrivent",
+        "title": "Junior Associate Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "93d1a0b2-2f64-4ebe-aad2-0499147f9685",
+        "date_posted": 1796062109,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
