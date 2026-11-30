@@ -55968,13 +55968,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796060717,
+        "date_updated": 1796067139,
         "url": "https://go.vansh.nyc/1nP",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": false,
+        "active": true,
         "company_name": "xAI",
         "title": "Software Engineering Co-op",
         "source": "vanshb03",
@@ -55985,13 +55985,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1796060717,
+        "date_updated": 1796067139,
         "url": "https://go.vansh.nyc/1nQ",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": false,
+        "active": true,
         "company_name": "xAI",
         "title": "Software Engineer Co-op",
         "source": "vanshb03",
