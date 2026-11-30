@@ -4159,13 +4159,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1784881848,
+        "date_updated": 1796078654,
         "url": "https://go.vansh.nyc/47",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Offers Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Jane Street",
         "title": "Sales and Trading Intern",
         "source": "vanshb03",
@@ -71883,13 +71883,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795453757,
+        "date_updated": 1796078654,
         "url": "https://go.vansh.nyc/1GW",
         "locations": [
             "Boise, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Micron Technology",
         "title": "Advanced Modeling and AI Solutions Intern",
         "source": "vanshb03",
@@ -71900,13 +71900,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795455335,
+        "date_updated": 1796078654,
         "url": "https://go.vansh.nyc/1GY",
         "locations": [
             "Montgomery, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -76913,6 +76913,40 @@
         "source": "vanshb03",
         "id": "de7e9688-a5ea-4351-980b-c26d2f033ea6",
         "date_posted": 1795997192,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796078422,
+        "url": "https://go.vansh.nyc/1MK",
+        "locations": [
+            "Nottingham, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mariner Finance",
+        "title": ".NET Developer Intern",
+        "source": "vanshb03",
+        "id": "e22a540a-4d4c-4958-bcb2-733dd7d21e59",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796078422,
+        "url": "https://go.vansh.nyc/1ML",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "University Corporation for Atmospheric Research",
+        "title": "Undergraduate Program for Engineering Research (SUPER) Intern, Benchmark Application Programming Interface (API) for Weather Radar Products",
+        "source": "vanshb03",
+        "id": "258858c2-ca56-471b-b25c-135df82f2ba5",
+        "date_posted": 1796078221,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
