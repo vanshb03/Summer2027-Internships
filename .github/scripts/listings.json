@@ -76437,5 +76437,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796056555,
+        "url": "https://go.vansh.nyc/1Mi",
+        "locations": [
+            "Newark, DE"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sallie Mae",
+        "title": "Analytics Intern",
+        "source": "vanshb03",
+        "id": "a984a4db-5d73-447f-a829-1d75fccf04f2",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
