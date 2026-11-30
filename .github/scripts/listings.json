@@ -71677,13 +71677,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795418064,
+        "date_updated": 1796019164,
         "url": "https://go.vansh.nyc/1GD",
         "locations": [
             "Morrisville, NC"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Northrop Grumman",
         "title": "AI/ML Engineering Intern",
         "source": "vanshb03",
