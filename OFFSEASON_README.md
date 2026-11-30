@@ -101,7 +101,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | AI Security & Cybersecurity Intern, Technology | United States | <a href="https://go.vansh.nyc/1Lf?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
 | Gentuity | Software Engineer Co-op | Sudbury, MA | <a href="https://go.vansh.nyc/1Do?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
 | Bose | Software Engineer Co-op | Framingham, MA | <a href="https://go.vansh.nyc/1Cq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
-| Amentum | Immersive Imagery SW/HW Lab Development Intern 🇺🇸 | Huntsville, AL | <a href="https://go.vansh.nyc/1Cr?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
 | State Street | Software Engineer Intern, Integration Services | Quincy, MA | <a href="https://go.vansh.nyc/1La?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | ↳ | Software Engineering Intern | Quincy, MA | <a href="https://go.vansh.nyc/1C0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | ↳ | Full Stack Development Intern | Quincy, MA | <a href="https://go.vansh.nyc/1Bu?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
@@ -497,6 +496,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Loblaw Companies | Software Development Co-op | Toronto, Canada | 🔒 | Nov 20 |
 | AON3D | Software Developer Intern | Montreal, Canada | 🔒 | Nov 20 |
 | Ribbon | Software Developer Co-op, Common Cloud Services | Canada | 🔒 | Nov 18 |
+| Amentum | Immersive Imagery SW/HW Lab Development Intern 🇺🇸 | Huntsville, AL | 🔒 | Nov 18 |
 | Ross Video | Research Assistant Co-op, AI Focus | Ottawa, Canada | 🔒 | Nov 17 |
 | Robert Bosch LLC | AI Application Intern | Farmington Hills, MI | 🔒 | Nov 17 |
 | Motorola Solutions | Software Engineer Co-op | Remote</br>United States | 🔒 | Nov 17 |
