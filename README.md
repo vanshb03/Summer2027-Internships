@@ -67,7 +67,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | BMO | Database Analyst Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/1Mw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | ↳ | Software Developer Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/1Mv?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Blacksmith | Software Engineering Intern | New York, NY | <a href="https://go.vansh.nyc/1MB?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
-| AT&T | Cybersecurity Intern 🛂 | United States | <a href="https://go.vansh.nyc/1MC?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| AT&T | Cybersecurity Intern 🛂 | Middletown, NJ</br>Dallas, TX</br>Charlotte, NC | <a href="https://go.vansh.nyc/1MC?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Anduril | Business Systems Engineer Intern, AES | Costa Mesa, CA | <a href="https://go.vansh.nyc/1Mt?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Amentum | Visualization Intern, HLS 🇺🇸 | Huntsville, AL | <a href="https://go.vansh.nyc/1Mz?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Activision Blizzard | Site Reliability Engineering Intern | Irvine, CA | <a href="https://go.vansh.nyc/1My?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
