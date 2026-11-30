@@ -71303,13 +71303,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795237869,
+        "date_updated": 1796044421,
         "url": "https://go.vansh.nyc/1G7",
         "locations": [
             "Mayfield Heights, OH"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Rockwell Automation",
         "title": "ISM, Cyber Security and AI Intern",
         "source": "vanshb03",
@@ -71798,13 +71798,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795442904,
+        "date_updated": 1796044421,
         "url": "https://go.vansh.nyc/1GO",
         "locations": [
             "San Diego, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Stantec",
         "title": "Data Scientist Intern, Water",
         "source": "vanshb03",
@@ -76009,13 +76009,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795831743,
+        "date_updated": 1796044421,
         "url": "https://go.vansh.nyc/1LN",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ASML",
         "title": "Artificial Intelligence Intern, Integrate GUI and LLM",
         "source": "vanshb03",
