@@ -43333,13 +43333,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793655488,
+        "date_updated": 1796161588,
         "url": "https://go.vansh.nyc/19U",
         "locations": [
             "Durham, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Toshiba Commerce Solutions",
         "title": "AI Data Science & Business Analytics Intern",
         "source": "vanshb03",
@@ -75561,13 +75561,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795771223,
+        "date_updated": 1796161588,
         "url": "https://go.vansh.nyc/1Lh",
         "locations": [
             "Malta, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "GlobalFoundries",
         "title": "AI-Enabled PDK Development Intern",
         "source": "vanshb03",
@@ -77967,5 +77967,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796161079,
+        "url": "https://go.vansh.nyc/1O1",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "T-Mobile",
+        "title": "Site Reliability Engineering Intern, Supply Chain Technology",
+        "source": "vanshb03",
+        "id": "ab356342-0204-4430-8923-ae15150c94c4",
+        "date_posted": 1796159819,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796161079,
+        "url": "https://go.vansh.nyc/1O2",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intuitive",
+        "title": "Product Analytics & Data Science Intern",
+        "source": "vanshb03",
+        "id": "578d2abe-539a-4c15-afba-252c718f0fbc",
+        "date_posted": 1796158679,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
