@@ -12698,13 +12698,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792511227,
+        "date_updated": 1796138142,
         "url": "https://go.vansh.nyc/c7",
         "locations": [
             "Remote in USA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Amplify",
         "title": "Data Analytics Intern",
         "source": "vanshb03",
@@ -20490,14 +20490,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793013650,
+        "date_updated": 1796138142,
         "url": "https://go.vansh.nyc/CX",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CACI",
         "title": "Software Test Engineer Intern",
         "source": "vanshb03",
@@ -21109,7 +21109,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796138142,
         "url": "https://go.vansh.nyc/E7",
         "locations": [
             "Tampa, FL",
@@ -21118,7 +21118,7 @@
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "MetLife",
         "title": "Global Technology Intern",
         "source": "vanshb03",
@@ -21129,13 +21129,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796138142,
         "url": "https://go.vansh.nyc/E8",
         "locations": [
             "Cary, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "MetLife",
         "title": "Data & Analytics Intern",
         "source": "vanshb03",
@@ -53067,13 +53067,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793984781,
+        "date_updated": 1796138142,
         "url": "https://go.vansh.nyc/1kA",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Samsara",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -77531,6 +77531,57 @@
         "source": "vanshb03",
         "id": "c61987a3-4f41-44de-be15-e0215fc4887f",
         "date_posted": 1796135903,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796137695,
+        "url": "https://go.vansh.nyc/1Nw",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amentum",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "47c44efa-c88f-4739-9882-db2748863cab",
+        "date_posted": 1796136855,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796137921,
+        "url": "https://go.vansh.nyc/1Nx",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bandwidth Inc.",
+        "title": "Data Platform Engineer Intern",
+        "source": "vanshb03",
+        "id": "80f901d7-72d3-4b1b-9806-51f48efc9805",
+        "date_posted": 1796133402,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796137921,
+        "url": "https://go.vansh.nyc/1Ny",
+        "locations": [
+            "Westwood, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Eversource Energy",
+        "title": "IT Security Intern, Artificial Intelligence",
+        "source": "vanshb03",
+        "id": "9981176e-89d2-4d87-a3df-8b00a783b7d7",
+        "date_posted": 1796137722,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
