@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| University of Maine - Presque Isle | Programmer Intern | United States | <a href="https://go.vansh.nyc/1N6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | NREL | Undergraduate Intern, Vehicle Infrastructure Analysis | Golden, CO | <a href="https://go.vansh.nyc/1Mk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Berkshire Grey | Software Co-op | Bedford, MA | <a href="https://go.vansh.nyc/1MH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
 | The Home Depot | Full Stack Software Developer Intern | Canada | <a href="https://go.vansh.nyc/1Lv?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
