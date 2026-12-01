@@ -66531,7 +66531,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794845144,
+        "date_updated": 1796112925,
         "url": "https://go.vansh.nyc/1Ad",
         "locations": [
             "Montreal, Canada",
@@ -66540,7 +66540,7 @@
             "Ottawa, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Shopify",
         "title": "Data Intern",
         "source": "vanshb03",
@@ -67972,13 +67972,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794968229,
+        "date_updated": 1796112925,
         "url": "https://go.vansh.nyc/1C1",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "State Street",
         "title": "Data Scientist Intern",
         "source": "vanshb03",
@@ -73269,13 +73269,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795562097,
+        "date_updated": 1796112925,
         "url": "https://go.vansh.nyc/1Iz",
         "locations": [
             "St. Louis, MO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Ameren",
         "title": "Robotics, AI, OT, Software Development Intern",
         "source": "vanshb03",
@@ -77395,6 +77395,40 @@
         "source": "vanshb03",
         "id": "5a89801f-761b-4626-b401-679693f94cc2",
         "date_posted": 1796105252,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796112469,
+        "url": "https://go.vansh.nyc/1Nn",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Caterpillar",
+        "title": "Information Technology Intern",
+        "source": "vanshb03",
+        "id": "37835119-ba09-4119-b9b9-4b7d6e066fd4",
+        "date_posted": 1796110429,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796112678,
+        "url": "https://go.vansh.nyc/1No",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Microsoft",
+        "title": "Software Engineer Intern, Fullstack Product (Web + Services)",
+        "source": "vanshb03",
+        "id": "9de35d6e-69f0-45fb-998b-8da1d5d3c553",
+        "date_posted": 1796112000,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
