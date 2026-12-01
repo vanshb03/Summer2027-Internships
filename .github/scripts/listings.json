@@ -75869,13 +75869,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795828044,
+        "date_updated": 1796120083,
         "url": "https://go.vansh.nyc/1LF",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "State Street",
         "title": "Quantitative Analyst Intern",
         "source": "vanshb03",
