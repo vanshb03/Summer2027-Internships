@@ -73081,13 +73081,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795544065,
+        "date_updated": 1796163451,
         "url": "https://go.vansh.nyc/1Ij",
         "locations": [
             "Bothell, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Philips",
         "title": "Embedded Software Development Intern, AI-Agentic",
         "source": "vanshb03",
@@ -77998,6 +77998,59 @@
         "source": "vanshb03",
         "id": "578d2abe-539a-4c15-afba-252c718f0fbc",
         "date_posted": 1796158679,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796163176,
+        "url": "https://go.vansh.nyc/1O3",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Centene Corporation",
+        "title": "Undergraduate Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "c2aa4a83-338e-4f1b-a7fe-550f31916dde",
+        "date_posted": 1796162912,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796163176,
+        "url": "https://go.vansh.nyc/1O4",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Centene Corporation",
+        "title": "Undergraduate Security Engineering Intern, AI & Automation",
+        "source": "vanshb03",
+        "id": "53959cc0-1ca3-4c97-aacb-01927a39f683",
+        "date_posted": 1796162912,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796163176,
+        "url": "https://go.vansh.nyc/1O5",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Simons Foundation",
+        "title": "HPC Benchmarking Intern",
+        "source": "vanshb03",
+        "id": "40634884-6380-4584-a509-cd8e39bc4cbe",
+        "date_posted": 1796162912,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
