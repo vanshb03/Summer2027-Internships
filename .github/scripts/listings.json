@@ -28304,7 +28304,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793024036,
+        "date_updated": 1796132723,
         "url": "https://go.vansh.nyc/N3",
         "locations": [
             "Fort Worth, TX",
@@ -28314,7 +28314,7 @@
             "Goleta, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Alcon",
         "title": "Electrical & Computer Engineering Intern",
         "source": "vanshb03",
@@ -75664,13 +75664,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1795810671,
+        "date_updated": 1796132723,
         "url": "https://go.vansh.nyc/1Lq",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "T-Mobile",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
