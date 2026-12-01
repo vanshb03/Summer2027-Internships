@@ -60533,13 +60533,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794366436,
+        "date_updated": 1796094972,
         "url": "https://go.vansh.nyc/1sP",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Formulary Financial",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -77327,6 +77327,40 @@
         "source": "vanshb03",
         "id": "bc9aa39d-365e-498d-89a7-ed2cc205b774",
         "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796094396,
+        "url": "https://go.vansh.nyc/1Ni",
+        "locations": [
+            "Holtsville, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zebra Technologies",
+        "title": "Product Management Intern, Gen AI",
+        "source": "vanshb03",
+        "id": "f94d8649-a18d-4e46-84fc-3c98cd5f06e2",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796094762,
+        "url": "https://go.vansh.nyc/1Nj",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ByteDance",
+        "title": "Software Engineer Intern, CIS",
+        "source": "vanshb03",
+        "id": "6edf7c31-0afc-4a7f-917a-1207d7e68fe9",
+        "date_posted": 1796094498,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
