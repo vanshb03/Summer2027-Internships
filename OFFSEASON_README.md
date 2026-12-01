@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Magna | AI Vision & Machine Learning Co-op | Brampton, Canada | <a href="https://go.vansh.nyc/1Ob?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Amentum | Cybersecurity Intern | Houston, TX | <a href="https://go.vansh.nyc/1Nw?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | University of Maine - Presque Isle | Programmer Intern | United States | <a href="https://go.vansh.nyc/1N6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Ricoh | Software Developer Co-op | Kitchener, Canada | <a href="https://go.vansh.nyc/1O0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
@@ -102,7 +103,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Data Engineering & Product Intern, Technology 🛂 | Boston, MA | <a href="https://go.vansh.nyc/1Ld?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
 | ↳ | Agentic AI Engineering Intern, Technology | United States | <a href="https://go.vansh.nyc/1Le?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
 | ↳ | AI Security & Cybersecurity Intern, Technology | United States | <a href="https://go.vansh.nyc/1Lf?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
-| Gentuity | Software Engineer Co-op | Sudbury, MA | <a href="https://go.vansh.nyc/1Do?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
 | Bose | Software Engineer Co-op | Framingham, MA | <a href="https://go.vansh.nyc/1Cq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
 | State Street | Software Engineer Intern, Integration Services | Quincy, MA | <a href="https://go.vansh.nyc/1La?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | ↳ | Software Engineering Intern | Quincy, MA | <a href="https://go.vansh.nyc/1C0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
@@ -377,7 +377,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Rugged Robotics | Robotics Software Co-op | Houston, TX | <a href="https://go.vansh.nyc/Ga?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 08 |
 | Parsons | Software Engineer Co-op | Centreville, VA | <a href="https://go.vansh.nyc/Gi?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 08 |
 | EQ Bank | Software Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1eg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 08 |
-| PSP Investments | GenAI and Digital Workplace Intern | Montreal, Canada | <a href="https://go.vansh.nyc/G1?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 07 |
 | Amazon | Data Engineer Intern | Seattle, WA | <a href="https://go.vansh.nyc/G7?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 07 |
 | ↳ | Embedded Firmware Co-op, Amazon Robotics | North Reading, MA | <a href="https://go.vansh.nyc/g8?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 07 |
 | Figure | Middleware Software Intern | San Jose, CA | <a href="https://go.vansh.nyc/1nH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 06 |
@@ -480,6 +479,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | AON3D | Software Developer Intern | Montreal, Canada | 🔒 | Nov 20 |
 | Western Digital | Software Engineering Intern | Irvine, CA | 🔒 | Nov 18 |
 | Ribbon | Software Developer Co-op, Common Cloud Services | Canada | 🔒 | Nov 18 |
+| Gentuity | Software Engineer Co-op | Sudbury, MA | 🔒 | Nov 18 |
 | Amentum | Immersive Imagery SW/HW Lab Development Intern 🇺🇸 | Huntsville, AL | 🔒 | Nov 18 |
 | Ross Video | Research Assistant Co-op, AI Focus | Ottawa, Canada | 🔒 | Nov 17 |
 | Robert Bosch LLC | AI Application Intern | Farmington Hills, MI | 🔒 | Nov 17 |
@@ -775,6 +775,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Tenet3 | Software Developer Intern, Full Stack | Dayton, OH | 🔒 | Oct 09 |
 | Workday | Software Development Engineer Intern | Vancouver, Canada | 🔒 | Oct 08 |
 | ↳ | Machine Learning Engineer Intern | Toronto, Canada</br>Vancouver, Canada | 🔒 | Oct 08 |
+| PSP Investments | GenAI and Digital Workplace Intern | Montreal, Canada | 🔒 | Oct 07 |
 | Manulife Financial | Software Engineering Co-op | Waterloo, Canada | 🔒 | Oct 07 |
 | The Semios Group | Software Developer Co-op | Vancouver, Canada | 🔒 | Oct 06 |
 | Nokia | ASIC Physical Design Co-op | San Jose, CA | 🔒 | Oct 06 |
