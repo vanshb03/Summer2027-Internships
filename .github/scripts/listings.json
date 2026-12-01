@@ -26164,14 +26164,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793022083,
+        "date_updated": 1796154364,
         "url": "https://go.vansh.nyc/JP",
         "locations": [
             "Lake Saint Louis, MO",
             "Mandan, ND"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "National Information Solutions Cooperative",
         "title": "Platform Development Intern, Systems Engineering",
         "source": "vanshb03",
@@ -77809,6 +77809,23 @@
         "source": "vanshb03",
         "id": "a555b6c6-fadf-41b0-b51e-9dc14758560e",
         "date_posted": 1796152089,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796153864,
+        "url": "https://go.vansh.nyc/1NS",
+        "locations": [
+            "Newark, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lucid Motors",
+        "title": "IT Infrastructure Intern",
+        "source": "vanshb03",
+        "id": "80dfdaed-d0dd-4701-bc04-7bd74badd9e4",
+        "date_posted": 1796152484,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
