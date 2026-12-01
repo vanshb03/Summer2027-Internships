@@ -77449,5 +77449,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796126811,
+        "url": "https://go.vansh.nyc/1Nr",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Microsoft",
+        "title": "UX Engineer Intern",
+        "source": "vanshb03",
+        "id": "f4d96a69-d586-42fe-b2e2-7956986dcd20",
+        "date_posted": 1796122898,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796126811,
+        "url": "https://go.vansh.nyc/1Ns",
+        "locations": [
+            "Norfolk, NE"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Daycos",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "468fc8b8-23b4-4f7f-81c5-93e7d1fdb3ee",
+        "date_posted": 1796124511,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
