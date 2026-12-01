@@ -69944,13 +69944,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795184183,
+        "date_updated": 1796141833,
         "url": "https://go.vansh.nyc/1Et",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Altera",
         "title": "FPGA Software Engineer Intern",
         "source": "vanshb03",
@@ -73937,14 +73937,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795635540,
+        "date_updated": 1796141833,
         "url": "https://go.vansh.nyc/1Jo",
         "locations": [
             "St. Petersburg, FL",
             "Tampa, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Jabil",
         "title": "Data Scientist Intern",
         "source": "vanshb03",
@@ -77599,6 +77599,40 @@
         "source": "vanshb03",
         "id": "b3d08f6b-6614-4908-b7b1-5c6ba017152a",
         "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796141184,
+        "url": "https://go.vansh.nyc/1NB",
+        "locations": [
+            "Bala Cynwyd, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tokio Marine North America Services",
+        "title": "Information Technology Intern",
+        "source": "vanshb03",
+        "id": "6cc98c76-c4e0-47fe-9a6f-600eaeb2a074",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796141280,
+        "url": "https://go.vansh.nyc/1NC",
+        "locations": [
+            "Needham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SharkNinja",
+        "title": "Applied AI & Analytics Intern",
+        "source": "vanshb03",
+        "id": "7a599157-8a6a-4b2d-b1e3-7300a875164a",
+        "date_posted": 1796140440,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
