@@ -36860,13 +36860,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793315160,
+        "date_updated": 1796136314,
         "url": "https://go.vansh.nyc/108",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Genius AI",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -77500,5 +77500,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796136101,
+        "url": "https://go.vansh.nyc/1Nu",
+        "locations": [
+            "Tucson, AZ"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "RTX",
+        "title": "Digital Technology Intern",
+        "source": "vanshb03",
+        "id": "8427d518-c335-4fdc-a835-712fa6b8f4e6",
+        "date_posted": 1796135903,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796136101,
+        "url": "https://go.vansh.nyc/1Nv",
+        "locations": [
+            "Ashburn, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "QTS",
+        "title": "Software Engineering & DevOps Intern",
+        "source": "vanshb03",
+        "id": "c61987a3-4f41-44de-be15-e0215fc4887f",
+        "date_posted": 1796135903,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
