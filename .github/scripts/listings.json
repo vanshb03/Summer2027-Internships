@@ -61457,13 +61457,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1796116477,
         "url": "https://go.vansh.nyc/1tJ",
         "locations": [
             "Redmond, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nintendo",
         "title": "IT Software Engineer Intern",
         "source": "vanshb03",
@@ -61491,13 +61491,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1796116477,
         "url": "https://go.vansh.nyc/1tL",
         "locations": [
             "Redmond, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nintendo",
         "title": "Business Intelligence Intern",
         "source": "vanshb03",
@@ -71849,13 +71849,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1795451750,
+        "date_updated": 1796116477,
         "url": "https://go.vansh.nyc/1GU",
         "locations": [
             "Redmond, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nintendo",
         "title": "IT Platform Engineer Intern",
         "source": "vanshb03",
@@ -77429,6 +77429,23 @@
         "source": "vanshb03",
         "id": "9de35d6e-69f0-45fb-998b-8da1d5d3c553",
         "date_posted": 1796112000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796116088,
+        "url": "https://go.vansh.nyc/1Np",
+        "locations": [
+            "Menlo Park, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Robinhood",
+        "title": "Software Engineering Intern, iOS",
+        "source": "vanshb03",
+        "id": "910d8bfd-571a-406b-bcf6-45d86c7191e5",
+        "date_posted": 1796112488,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
