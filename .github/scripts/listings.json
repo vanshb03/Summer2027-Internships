@@ -23161,13 +23161,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796165259,
         "url": "https://go.vansh.nyc/G1",
         "locations": [
             "Montreal, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "PSP Investments",
         "title": "GenAI and Digital Workplace Intern",
         "source": "vanshb03",
@@ -69017,13 +69017,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795126431,
+        "date_updated": 1796165259,
         "url": "https://go.vansh.nyc/1Do",
         "locations": [
             "Sudbury, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Gentuity",
         "title": "Software Engineer Co-op",
         "source": "vanshb03",
@@ -77247,13 +77247,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796091103,
+        "date_updated": 1796165259,
         "url": "https://go.vansh.nyc/1Nb",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Uber Freight",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -78051,6 +78051,128 @@
         "source": "vanshb03",
         "id": "40634884-6380-4584-a509-cd8e39bc4cbe",
         "date_posted": 1796162912,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796164687,
+        "url": "https://go.vansh.nyc/1O6",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Proofpoint",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "59bfb1d6-739e-4b06-b24e-bb7b813501a1",
+        "date_posted": 1796163907,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796164989,
+        "url": "https://go.vansh.nyc/1O7",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Centene Corporation",
+        "title": "Undergraduate Firewall Security Engineer Intern",
+        "source": "vanshb03",
+        "id": "fe4aa64a-759d-4467-b857-075b39410758",
+        "date_posted": 1796164710,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796164989,
+        "url": "https://go.vansh.nyc/1O8",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Centene Corporation",
+        "title": "Undergraduate AI Security & Security Architecture Intern",
+        "source": "vanshb03",
+        "id": "68157ab0-2417-4307-8d72-0734f0f8998a",
+        "date_posted": 1796164710,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796164989,
+        "url": "https://go.vansh.nyc/1O9",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Centene Corporation",
+        "title": "Undergraduate Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "b52289a5-1845-40ac-a804-d5022fd68479",
+        "date_posted": 1796164710,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796164989,
+        "url": "https://go.vansh.nyc/1Oa",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Kudu Dynamics",
+        "title": "Aviation Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "3d2fddc0-0b94-4713-aeab-2b3627046966",
+        "date_posted": 1796164710,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796164989,
+        "url": "https://go.vansh.nyc/1Ob",
+        "locations": [
+            "Brampton, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Magna",
+        "title": "AI Vision & Machine Learning Co-op",
+        "source": "vanshb03",
+        "id": "f8857e53-8d90-405e-b10c-70d975f590e2",
+        "date_posted": 1796164710,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796164989,
+        "url": "https://go.vansh.nyc/1Oc",
+        "locations": [
+            "San Antonio, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Motorola",
+        "title": "SOC Analyst Intern",
+        "source": "vanshb03",
+        "id": "7d12c5de-c976-4919-96a4-2c5c5d4f0011",
+        "date_posted": 1796164710,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
