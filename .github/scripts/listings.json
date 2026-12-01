@@ -15045,13 +15045,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792658440,
+        "date_updated": 1796145336,
         "url": "https://go.vansh.nyc/ej",
         "locations": [
             "San Carlos, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "OpenArt AI",
         "title": "Early Adopter & Product Builder Intern, Creative AI",
         "source": "vanshb03",
@@ -70063,14 +70063,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795187440,
+        "date_updated": 1796145336,
         "url": "https://go.vansh.nyc/1EA",
         "locations": [
             "New York, NY",
             "Malta, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "GlobalFoundries",
         "title": "AI/ML Analytics Intern, Digital Manufacturing",
         "source": "vanshb03",
@@ -73577,13 +73577,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795583140,
+        "date_updated": 1796145336,
         "url": "https://go.vansh.nyc/1IY",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "Cyber Physical Systems Intern",
         "source": "vanshb03",
@@ -77667,6 +77667,23 @@
         "source": "vanshb03",
         "id": "31608e7d-9d37-4c35-94ba-814f3b58e7ee",
         "date_posted": 1796143131,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796145104,
+        "url": "https://go.vansh.nyc/1NG",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "CME Group",
+        "title": "Cyber Defense Monitoring Intern",
+        "source": "vanshb03",
+        "id": "22697573-9ec8-4ea0-8f35-85ebfa95711f",
+        "date_posted": 1796144891,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
