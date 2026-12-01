@@ -8288,13 +8288,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1796147101,
         "url": "https://go.vansh.nyc/7X",
         "locations": [
             "Lincoln, NE"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Veolia",
         "title": "Field Engineering Intern",
         "source": "vanshb03",
@@ -12851,13 +12851,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792511227,
+        "date_updated": 1796147101,
         "url": "https://go.vansh.nyc/cg",
         "locations": [
             "Vienna, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Horizon Industries",
         "title": "Appian Intern",
         "source": "vanshb03",
@@ -77684,6 +77684,28 @@
         "source": "vanshb03",
         "id": "22697573-9ec8-4ea0-8f35-85ebfa95711f",
         "date_posted": 1796144891,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796146878,
+        "url": "https://go.vansh.nyc/1NH",
+        "locations": [
+            "Rosemont, IL",
+            "Dallas, TX",
+            "Chicago, IL",
+            "Washington, DC",
+            "New York, NY",
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PricewaterhouseCoopers (PwC)",
+        "title": "Data Engineering Intern, State and Local Tax (SALT)",
+        "source": "vanshb03",
+        "id": "31ad802d-c27b-4e16-9fc0-69cea1a35f59",
+        "date_posted": 1796146660,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
