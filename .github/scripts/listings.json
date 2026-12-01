@@ -75425,13 +75425,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795749729,
+        "date_updated": 1796130904,
         "url": "https://go.vansh.nyc/1L9",
         "locations": [
             "Cambridge, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Sanofi",
         "title": "NCES Statistician Expert Intern, AI",
         "source": "vanshb03",
@@ -77483,5 +77483,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796130452,
+        "url": "https://go.vansh.nyc/1Nt",
+        "locations": [
+            "Ottawa, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Avanade",
+        "title": "Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "47eea7a7-5891-4a8b-80c1-086e5b642431",
+        "date_posted": 1794528000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
