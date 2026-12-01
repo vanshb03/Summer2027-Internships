@@ -58338,13 +58338,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794325121,
+        "date_updated": 1796168952,
         "url": "https://go.vansh.nyc/1qs",
         "locations": [
             "Cambridge, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Moderna",
         "title": "mRNA Design Engineer Co-op",
         "source": "vanshb03",
@@ -78173,6 +78173,194 @@
         "source": "vanshb03",
         "id": "7d12c5de-c976-4919-96a4-2c5c5d4f0011",
         "date_posted": 1796164710,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168211,
+        "url": "https://go.vansh.nyc/1Od",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "By Light Professional IT Services",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "bdeb417f-aca9-4082-87a2-de1754cb72a5",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168211,
+        "url": "https://go.vansh.nyc/1Oe",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Centene Corporation",
+        "title": "Pharmacy Services Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "70e1967c-bdcc-4ff8-8d6c-63f6581543e1",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168211,
+        "url": "https://go.vansh.nyc/1Of",
+        "locations": [
+            "Santa Rosa, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keysight Technologies",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "d39018de-c83c-4c4d-b89d-1f028e3d8f6f",
+        "date_posted": 1796165220,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168211,
+        "url": "https://go.vansh.nyc/1Og",
+        "locations": [
+            "Phoenix, AZ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Shamrock Foods Company",
+        "title": "Data Analytics Engineer Intern",
+        "source": "vanshb03",
+        "id": "b23758f2-7fd6-4039-a82b-0c074d8acbbb",
+        "date_posted": 1796166719,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168211,
+        "url": "https://go.vansh.nyc/1Oh",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Direct Agents",
+        "title": "AI Development Intern",
+        "source": "vanshb03",
+        "id": "5490c13c-f344-49ca-958b-be3baea6a3f6",
+        "date_posted": 1796167277,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168211,
+        "url": "https://go.vansh.nyc/1Oi",
+        "locations": [
+            "Lake Forest, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "W.W. Grainger",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "14b6289b-207b-42c5-82ed-566c867bdb94",
+        "date_posted": 1796167476,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168211,
+        "url": "https://go.vansh.nyc/1Oj",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "W.W. Grainger",
+        "title": "Applied Machine Learning Intern",
+        "source": "vanshb03",
+        "id": "6a7a1330-d5a0-4ebe-95a0-ff6f3773a07a",
+        "date_posted": 1796167480,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168383,
+        "url": "https://go.vansh.nyc/1Ok",
+        "locations": [
+            "Atlanta, GA",
+            "Frisco, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "T-Mobile",
+        "title": "AI Platform Engineering Intern",
+        "source": "vanshb03",
+        "id": "94053a51-94c1-48c6-90ec-420248b5c1d6",
+        "date_posted": 1796164783,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168643,
+        "url": "https://go.vansh.nyc/1Ol",
+        "locations": [
+            "Tempe, AZ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sundt",
+        "title": "Support Group Intern, Data Engineering",
+        "source": "vanshb03",
+        "id": "f8836e19-6c06-461e-b3ed-3b012ccfef08",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168643,
+        "url": "https://go.vansh.nyc/1Om",
+        "locations": [
+            "Beaverton, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ralliant",
+        "title": "Software Architecture Intern",
+        "source": "vanshb03",
+        "id": "ad5199db-919a-4679-9b9d-76f59bad1a9b",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796168643,
+        "url": "https://go.vansh.nyc/1On",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Proofpoint",
+        "title": "Software Engineering Intern, Agentic Security",
+        "source": "vanshb03",
+        "id": "ccd2ef6a-e5c5-40b3-bf96-b539c9ec5468",
+        "date_posted": 1796168402,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
