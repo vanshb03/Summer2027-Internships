@@ -53985,13 +53985,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794004576,
+        "date_updated": 1796084050,
         "url": "https://go.vansh.nyc/1ly",
         "locations": [
             "Dallas, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Invesco",
         "title": "Real Estate Intern, Data Science",
         "source": "vanshb03",
