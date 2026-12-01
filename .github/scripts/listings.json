@@ -24359,13 +24359,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793016276,
+        "date_updated": 1796150807,
         "url": "https://go.vansh.nyc/H8",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Oceaneering",
         "title": "3D Subsea Simulator Software Intern",
         "source": "vanshb03",
@@ -26079,13 +26079,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1796150807,
         "url": "https://go.vansh.nyc/JK",
         "locations": [
             "Sioux Falls, SD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "POET",
         "title": "Data Engineer Intern",
         "source": "vanshb03",
@@ -56999,13 +56999,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794247614,
+        "date_updated": 1796150807,
         "url": "https://go.vansh.nyc/1oO",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Data Science Intern, Advertising & Partnerships",
         "source": "vanshb03",
@@ -57768,13 +57768,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794270958,
+        "date_updated": 1796150807,
         "url": "https://go.vansh.nyc/1pJ",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DreamWorks Animation",
         "title": "Data Science Intern, Advertising & Partnerships",
         "source": "vanshb03",
@@ -77723,6 +77723,40 @@
         "source": "vanshb03",
         "id": "a53f5dac-8f75-4a92-9464-7e8576bf6616",
         "date_posted": 1796148500,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796150496,
+        "url": "https://go.vansh.nyc/1NJ",
+        "locations": [
+            "Lynnwood, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Crane Co.",
+        "title": "Data Analytics Intern, IT Programs",
+        "source": "vanshb03",
+        "id": "b3bb3023-0bc1-4e24-b350-dfa71d5f650f",
+        "date_posted": 1796150270,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796150590,
+        "url": "https://go.vansh.nyc/1NK",
+        "locations": [
+            "Hanover, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Oceaneering",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "3aa7b806-3d30-4323-9532-8c03ebae9ce5",
+        "date_posted": 1796083200,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
