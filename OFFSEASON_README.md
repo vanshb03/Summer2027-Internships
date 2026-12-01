@@ -263,8 +263,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Rockwell Automation | Embedded Software Engineer Co-op 🛂 | Milwaukee, WI</br>Mayfield Heights, OH | <a href="https://go.vansh.nyc/1di?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
 | Regeneron Pharmaceuticals | Data Analytics & Digital Tools Co-op (IOPS) | Rensselaer, NY | <a href="https://go.vansh.nyc/1dq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
 | Lila Sciences | Agentic and Generative Protein Design Co-op | Cambridge, MA</br>San Francisco, CA | <a href="https://go.vansh.nyc/19d?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
-| LabCorp | Agentic AI Developer Co-op | Durham, NC | <a href="https://go.vansh.nyc/19P?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
-| ↳ | Full-Stack Life Sciences Engineer Co-op | Durham, NC | <a href="https://go.vansh.nyc/19C?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
 | Insulet Corporation | Embedded Software Test Engineering Co-op 🛂 | Acton, MA | <a href="https://go.vansh.nyc/1dp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
 | Engramme | Back-End Software Engineer Co-op | San Francisco, CA | <a href="https://go.vansh.nyc/1fx?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
 | ↳ | Full-Stack Software Engineer Co-op | San Francisco, CA | <a href="https://go.vansh.nyc/1fy?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 02 |
@@ -275,12 +273,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Software Engineer Intern, Search Architecture | San Jose, CA | <a href="https://go.vansh.nyc/18q?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | ↳ | Software Engineer Intern, Recommendation Infra, Performance Efficiency | San Jose, CA | <a href="https://go.vansh.nyc/18v?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | ↳ | Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure | San Jose, CA | <a href="https://go.vansh.nyc/18x?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
-| ↳ | Software Engineer Project Intern, Global E-Commerce Search Infrastructure | Seattle, WA | <a href="https://go.vansh.nyc/18y?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
-| ↳ | Frontend Engineer Project Intern, Multimedia Arch | San Jose, CA | <a href="https://go.vansh.nyc/18z?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | ↳ | Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure | Seattle, WA | <a href="https://go.vansh.nyc/18A?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | Plexus | Software Engineer Intern | Neenah, WI | <a href="https://go.vansh.nyc/19m?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | ByteDance | Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure | Seattle, WA | <a href="https://go.vansh.nyc/15E?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
-| ↳ | Security Engineering Project Intern, Watermark | San Jose, CA | <a href="https://go.vansh.nyc/15F?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | ↳ | Multi-Cloud CDN Data Platform Engineer Intern, Global Engineering CDN | San Jose, CA | <a href="https://go.vansh.nyc/14b?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | ↳ | Software Engineer Intern, CIS Knowledge Bank | San Jose, CA | <a href="https://go.vansh.nyc/14l?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | ↳ | Site Reliability Engineer Intern, Data Infra | Seattle, WA | <a href="https://go.vansh.nyc/14p?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
@@ -289,8 +284,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | NVIDIA | Developer and Performance Technology Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/12i?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 31 |
 | Zus Health | Data Acquisition Software Engineering Co-op | Boston, MA | <a href="https://go.vansh.nyc/13M?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
 | TribalScale | Agile Software Engineer Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/13L?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
-| TikTok | Product Manager Project Intern, Global Monetization Product and Technology | San Jose, CA | <a href="https://go.vansh.nyc/11x?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
-| ↳ | Product Manager Intern, Global Monetization Product and Technology | Seattle, WA | <a href="https://go.vansh.nyc/11y?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
 | MDA | FPGA Designer Intern | Montreal, Canada | <a href="https://go.vansh.nyc/126?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
 | ↳ | FPGA Verification Intern | Montreal, Canada | <a href="https://go.vansh.nyc/127?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
 | Fussball Club Cincinnati LLC (“FC Cincinnati”) | Data Analyst Intern | Cincinnati, OH | <a href="https://go.vansh.nyc/10v?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
@@ -578,6 +571,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | RTX | Software Engineer Co-op 🇺🇸 | Cedar Rapids, IA | 🔒 | Nov 02 |
 | Rockwell Automation | Robotics Research Co-op, Data Engineering 🛂 | Waterloo, Canada | 🔒 | Nov 02 |
 | Manulife Financial | AI Co-op | Toronto, Canada | 🔒 | Nov 02 |
+| LabCorp | Full-Stack Life Sciences Engineer Co-op | Durham, NC | 🔒 | Nov 02 |
+| ↳ | Agentic AI Developer Co-op | Durham, NC | 🔒 | Nov 02 |
 | Johnson & Johnson | Software Engineering Co-op | Cincinnati, OH | 🔒 | Nov 02 |
 | ↳ | Software Engineering Co-op | Danvers, MA | 🔒 | Nov 02 |
 | ↳ | Software Test Engineering Co-op | Danvers, MA | 🔒 | Nov 02 |
@@ -585,12 +580,17 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Flextronics International | Manufacturing Data & Analytics Co-op | Libertyville, IL | 🔒 | Nov 02 |
 | Charter Manufacturing | Automation & Analytics Intern | Milwaukee, WI | 🔒 | Nov 02 |
 | Apache Industrial | AI Implementation Intern | Houston, TX | 🔒 | Nov 02 |
-| TikTok | Software Engineer Project Intern, Platform Efficiency | San Jose, CA | 🔒 | Nov 01 |
+| TikTok | Software Engineer Project Intern, Global E-Commerce Search Infrastructure | Seattle, WA | 🔒 | Nov 01 |
+| ↳ | Frontend Engineer Project Intern, Multimedia Arch | San Jose, CA | 🔒 | Nov 01 |
+| ↳ | Software Engineer Project Intern, Platform Efficiency | San Jose, CA | 🔒 | Nov 01 |
 | ↳ | Software Engineer Project Intern, Model Infrastructure | San Jose, CA | 🔒 | Nov 01 |
 | ↳ | Software Engineer Intern, Search Data Infra | San Jose, CA | 🔒 | Nov 01 |
 | GE Aerospace | Artificial Intelligence Intern | Remote</br>United States | 🔒 | Nov 01 |
+| ByteDance | Security Engineering Project Intern, Watermark | San Jose, CA | 🔒 | Nov 01 |
 | Seattle Seahawks / First & Goal | Information Security Intern | Renton, WA | 🔒 | Oct 31 |
 | Zus Health | Platform Software Engineering Co-op | Boston, MA | 🔒 | Oct 30 |
+| TikTok | Product Manager Project Intern, Global Monetization Product and Technology | San Jose, CA | 🔒 | Oct 30 |
+| ↳ | Product Manager Intern, Global Monetization Product and Technology | Seattle, WA | 🔒 | Oct 30 |
 | Solink | Software Engineer Co-op, Agents | Remote</br>Canada | 🔒 | Oct 30 |
 | New York ISO | Software Engineering Co-op, IT | Rensselaer, NY | 🔒 | Oct 30 |
 | Klaviyo | Software Engineer Co-op | Boston, MA | 🔒 | Oct 30 |
