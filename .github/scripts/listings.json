@@ -3903,14 +3903,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1784881730,
+        "date_updated": 1796152596,
         "url": "https://go.vansh.nyc/3S",
         "locations": [
             "Remote",
             "US"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Deepgram",
         "title": "Software Engineering Intern",
         "season": "Summer",
@@ -26599,13 +26599,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1796152596,
         "url": "https://go.vansh.nyc/Lv",
         "locations": [
             "Towson, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Stanley Black & Decker",
         "title": "Embedded Software Engineering Intern",
         "source": "vanshb03",
@@ -28463,13 +28463,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793024036,
+        "date_updated": 1796152596,
         "url": "https://go.vansh.nyc/Nc",
         "locations": [
             "Oshkosh, WI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Oshkosh",
         "title": "Cyber Security Intern",
         "source": "vanshb03",
@@ -77757,6 +77757,58 @@
         "source": "vanshb03",
         "id": "3aa7b806-3d30-4323-9532-8c03ebae9ce5",
         "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796152335,
+        "url": "https://go.vansh.nyc/1NM",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rodriguez Services",
+        "title": "Full-Stack Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "c512b55d-ff6f-40a5-ab07-b00c9296a114",
+        "date_posted": 1796152089,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796152335,
+        "url": "https://go.vansh.nyc/1NN",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ASML",
+        "title": "Firmware Engineer Intern",
+        "source": "vanshb03",
+        "id": "e3a2a479-1bbf-4ddd-9399-895602976444",
+        "date_posted": 1796152089,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796152335,
+        "url": "https://go.vansh.nyc/1NO",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RaceTrac",
+        "title": "Enterprise Analytics Intern",
+        "source": "vanshb03",
+        "id": "a555b6c6-fadf-41b0-b51e-9dc14758560e",
+        "date_posted": 1796152089,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
