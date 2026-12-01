@@ -31803,7 +31803,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793033120,
+        "date_updated": 1796156188,
         "url": "https://go.vansh.nyc/SD",
         "locations": [
             "Chicago, IL",
@@ -31812,7 +31812,7 @@
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Crowe",
         "title": "Cybersecurity Intern",
         "source": "vanshb03",
@@ -31823,13 +31823,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793033120,
+        "date_updated": 1796156188,
         "url": "https://go.vansh.nyc/SE",
         "locations": [
             "Sarasota, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Crowe",
         "title": "Incident Response Intern",
         "source": "vanshb03",
@@ -42092,13 +42092,13 @@
         "season": "Fall"
     },
     {
-        "date_updated": 1793526799,
+        "date_updated": 1796156188,
         "url": "https://go.vansh.nyc/18w",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Data Scientist Intern, VOD Data",
         "source": "vanshb03",
@@ -77826,6 +77826,42 @@
         "source": "vanshb03",
         "id": "80dfdaed-d0dd-4701-bc04-7bd74badd9e4",
         "date_posted": 1796152484,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796155683,
+        "url": "https://go.vansh.nyc/1NT",
+        "locations": [
+            "Menlo Park, CA",
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Moloco",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "6ec085a7-20c0-47f2-b40b-a1f74d4b9dd8",
+        "date_posted": 1796154123,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796155683,
+        "url": "https://go.vansh.nyc/1NU",
+        "locations": [
+            "Menlo Park, CA",
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Moloco",
+        "title": "Machine Learning Engineer Intern",
+        "source": "vanshb03",
+        "id": "cd112ffc-5e97-4f0b-94f3-df0a0dbc4b5d",
+        "date_posted": 1796154183,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
