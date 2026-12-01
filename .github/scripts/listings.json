@@ -14169,14 +14169,14 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792603055,
+        "date_updated": 1796159909,
         "url": "https://go.vansh.nyc/dv",
         "locations": [
             "El Segundo, CA",
             "Chantilly, VA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Aerospace Corporation",
         "title": "Hardware Security Engineering Intern",
         "source": "vanshb03",
@@ -76302,14 +76302,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795972146,
+        "date_updated": 1796159909,
         "url": "https://go.vansh.nyc/1M8",
         "locations": [
             "Remote",
             "Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wyvern",
         "title": "Data Science Intern",
         "source": "vanshb03",
@@ -77865,5 +77865,107 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796159564,
+        "url": "https://go.vansh.nyc/1NV",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RaceTrac",
+        "title": "Fuels and Energy Data and AI Intern",
+        "source": "vanshb03",
+        "id": "bc46c075-dc08-4b43-8693-e662fac8b3ec",
+        "date_posted": 1796159307,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796159564,
+        "url": "https://go.vansh.nyc/1NW",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RaceTrac",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "569931ac-e0c8-437d-af92-78916b098651",
+        "date_posted": 1796159307,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796159564,
+        "url": "https://go.vansh.nyc/1NX",
+        "locations": [
+            "Madison, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "State of Wisconsin Investment Board",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "5f6f3987-00b2-4769-809e-531fed831d84",
+        "date_posted": 1796159307,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796159696,
+        "url": "https://go.vansh.nyc/1NY",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "BMO",
+        "title": "Junior Software Developer Co-op",
+        "source": "vanshb03",
+        "id": "6e3a4fd5-28cb-4303-a27a-d5ea32dabc65",
+        "date_posted": 1796073254,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796159699,
+        "url": "https://go.vansh.nyc/1NZ",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "BMO",
+        "title": "Junior Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "ba88cd33-6cd5-4c1f-809e-c3fa66c639f1",
+        "date_posted": 1796073259,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796159700,
+        "url": "https://go.vansh.nyc/1O0",
+        "locations": [
+            "Kitchener, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ricoh",
+        "title": "Software Developer Co-op",
+        "source": "vanshb03",
+        "id": "c4980dff-da6a-413a-9656-704dc35821c6",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
