@@ -7025,13 +7025,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1786934594,
+        "date_updated": 1796148956,
         "url": "https://go.vansh.nyc/6M",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Offers Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Belvedere Trading",
         "title": "Quantitative Trading Intern",
         "season": "Summer",
@@ -11742,13 +11742,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792442313,
+        "date_updated": 1796148956,
         "url": "https://go.vansh.nyc/bd",
         "locations": [
             "Fountain Inn, SC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bosch",
         "title": "Software Engineering Co-op",
         "source": "vanshb03",
@@ -25147,7 +25147,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1796148956,
         "url": "https://go.vansh.nyc/IS",
         "locations": [
             "Austin, TX",
@@ -25156,7 +25156,7 @@
             "Warren, MI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "General Motors",
         "title": "Embedded and Systems Engineering Intern, Digital Product",
         "source": "vanshb03",
@@ -57101,13 +57101,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794249676,
+        "date_updated": 1796148956,
         "url": "https://go.vansh.nyc/1oV",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Scout Motors Inc.",
         "title": "Digital Products Intern",
         "source": "vanshb03",
@@ -57118,13 +57118,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794249676,
+        "date_updated": 1796148956,
         "url": "https://go.vansh.nyc/1oW",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Scout Motors Inc.",
         "title": "IT Intern",
         "source": "vanshb03",
@@ -61474,13 +61474,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1796148956,
         "url": "https://go.vansh.nyc/1tK",
         "locations": [
             "Fountain Inn, SC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bosch",
         "title": "Embedded AI Software Engineering Co-op",
         "source": "vanshb03",
@@ -77706,6 +77706,23 @@
         "source": "vanshb03",
         "id": "31ad802d-c27b-4e16-9fc0-69cea1a35f59",
         "date_posted": 1796146660,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796148720,
+        "url": "https://go.vansh.nyc/1NI",
+        "locations": [
+            "Sterling, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CACI",
+        "title": "Digital Signal Processing Intern",
+        "source": "vanshb03",
+        "id": "a53f5dac-8f75-4a92-9464-7e8576bf6616",
+        "date_posted": 1796148500,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
