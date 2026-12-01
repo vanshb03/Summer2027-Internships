@@ -77364,5 +77364,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796101924,
+        "url": "https://go.vansh.nyc/1Nl",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RaceTrac",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "e0d28fa5-fdf3-4efc-bcb0-649b2eb56a68",
+        "date_posted": 1796098516,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
