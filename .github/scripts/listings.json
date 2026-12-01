@@ -77058,5 +77058,192 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796085409,
+        "url": "https://go.vansh.nyc/1N0",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RTX",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "1b432856-f9e9-46fb-8c11-0865b4061efd",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796085409,
+        "url": "https://go.vansh.nyc/1N1",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bank of Montreal",
+        "title": "Global Markets Technical Analyst Intern",
+        "source": "vanshb03",
+        "id": "b0f23c24-15e3-4768-add3-60705b753a17",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796085409,
+        "url": "https://go.vansh.nyc/1N2",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Netic",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "02d03a35-81c6-4a32-9ceb-7c300460172c",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796085409,
+        "url": "https://go.vansh.nyc/1N3",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KLA",
+        "title": "Engineering AI Analytics for Robotics Intern",
+        "source": "vanshb03",
+        "id": "8826e742-49ab-4b6d-bcce-dd8519865b9f",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796085409,
+        "url": "https://go.vansh.nyc/1N4",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bank of Montreal",
+        "title": "Data Science Analyst Co-op, Audit AI & Analytics",
+        "source": "vanshb03",
+        "id": "b1e24a85-1a24-4d18-8461-f37e612444a4",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796085409,
+        "url": "https://go.vansh.nyc/1N5",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PatientPoint",
+        "title": "Data Governance Engineer Intern",
+        "source": "vanshb03",
+        "id": "faa919a2-eac3-46ef-8b8d-52efca9a4e38",
+        "date_posted": 1796073128,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796085409,
+        "url": "https://go.vansh.nyc/1N6",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "University of Maine - Presque Isle",
+        "title": "Programmer Intern",
+        "source": "vanshb03",
+        "id": "c1680949-711b-4264-8b06-931aef6eb0e3",
+        "date_posted": 1796082056,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796085478,
+        "url": "https://go.vansh.nyc/1N7",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zynga",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "28da20d9-77d0-47f1-a457-4b8d37df8538",
+        "date_posted": 1795535186,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796085478,
+        "url": "https://go.vansh.nyc/1N8",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zynga",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "285a570f-916c-49a6-8211-99f706639e06",
+        "date_posted": 1795646845,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796085478,
+        "url": "https://go.vansh.nyc/1N9",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zynga",
+        "title": "Product Management Intern",
+        "source": "vanshb03",
+        "id": "f6b7131c-2eae-4085-b7fa-1736db82b393",
+        "date_posted": 1795648204,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796085571,
+        "url": "https://go.vansh.nyc/1Na",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Solidigm",
+        "title": "AI Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "71c4de24-3544-4c12-a3bb-18f1080a327c",
+        "date_posted": 1796083051,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
