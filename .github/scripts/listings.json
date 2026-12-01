@@ -55968,13 +55968,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796067139,
+        "date_updated": 1796091429,
         "url": "https://go.vansh.nyc/1nP",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "xAI",
         "title": "Software Engineering Co-op",
         "source": "vanshb03",
@@ -55985,13 +55985,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1796067139,
+        "date_updated": 1796091429,
         "url": "https://go.vansh.nyc/1nQ",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "xAI",
         "title": "Software Engineer Co-op",
         "source": "vanshb03",
@@ -65564,7 +65564,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794600404,
+        "date_updated": 1796091429,
         "url": "https://go.vansh.nyc/1z6",
         "locations": [
             "Arlington, VA",
@@ -65572,7 +65572,7 @@
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CrowdStrike",
         "title": "Insider Risk Engineering Intern",
         "source": "vanshb03",
@@ -77242,6 +77242,91 @@
         "source": "vanshb03",
         "id": "71c4de24-3544-4c12-a3bb-18f1080a327c",
         "date_posted": 1796083051,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796091103,
+        "url": "https://go.vansh.nyc/1Nb",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Uber Freight",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f0402fdf-6e8f-4eda-b1d3-bb44af99092d",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796091103,
+        "url": "https://go.vansh.nyc/1Nc",
+        "locations": [
+            "Portsmouth, RI"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "RTX",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "6ee6e287-11cb-45f7-b7ec-b0709002d4a9",
+        "date_posted": 1796090859,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796091103,
+        "url": "https://go.vansh.nyc/1Nd",
+        "locations": [
+            "Topeka, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Blue Cross and Blue Shield of Kansas",
+        "title": "Cyber Security/IAM Intern",
+        "source": "vanshb03",
+        "id": "b07ac2a3-c444-4086-b5dd-4ef4b3b5d7b6",
+        "date_posted": 1796090859,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796091103,
+        "url": "https://go.vansh.nyc/1Ne",
+        "locations": [
+            "Topeka, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Blue Cross and Blue Shield of Kansas",
+        "title": "Cyber Security Intern",
+        "source": "vanshb03",
+        "id": "b802cd06-ba86-403e-810d-33e3ea2bfb96",
+        "date_posted": 1796090859,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796091215,
+        "url": "https://go.vansh.nyc/1Nf",
+        "locations": [
+            "Idaho Falls, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Idaho National Laboratory",
+        "title": "Digital Twin Development Intern",
+        "source": "vanshb03",
+        "id": "bc9aa39d-365e-498d-89a7-ed2cc205b774",
+        "date_posted": 1795996800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
