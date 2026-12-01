@@ -49287,13 +49287,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793772517,
+        "date_updated": 1796139911,
         "url": "https://go.vansh.nyc/1g3",
         "locations": [
             "Durham, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CoVar",
         "title": "Machine Learning Intern",
         "source": "vanshb03",
@@ -77582,6 +77582,23 @@
         "source": "vanshb03",
         "id": "9981176e-89d2-4d87-a3df-8b00a783b7d7",
         "date_posted": 1796137722,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796139420,
+        "url": "https://go.vansh.nyc/1NA",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "State Street",
+        "title": "Enterprise Risk Management Intern, Centralized Modeling, Analytics and Operations",
+        "source": "vanshb03",
+        "id": "b3d08f6b-6614-4908-b7b1-5c6ba017152a",
+        "date_posted": 1796083200,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
