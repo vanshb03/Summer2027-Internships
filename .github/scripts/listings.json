@@ -71541,13 +71541,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1795323983,
+        "date_updated": 1796177469,
         "url": "https://go.vansh.nyc/1Go",
         "locations": [
             "Torrance, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Neros Technologies",
         "title": "Firmware/Embedded Software Engineer Intern",
         "source": "vanshb03",
