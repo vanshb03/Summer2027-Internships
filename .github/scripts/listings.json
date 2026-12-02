@@ -10416,13 +10416,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1796249394,
         "url": "https://go.vansh.nyc/9Y",
         "locations": [
             "Waterloo, ON"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Definity Financial",
         "title": "Cloud Engineer Co-op",
         "source": "vanshb03",
