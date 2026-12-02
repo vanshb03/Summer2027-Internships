@@ -60945,13 +60945,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375106,
+        "date_updated": 1796240416,
         "url": "https://go.vansh.nyc/1tf",
         "locations": [
             "Red Wing, MN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Red Wing Shoe Company",
         "title": "Data and Analytics Intern",
         "source": "vanshb03",
