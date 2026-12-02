@@ -79157,5 +79157,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796225814,
+        "url": "https://go.vansh.nyc/1Ph",
+        "locations": [
+            "Sioux Falls, SD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "First PREMIER Bank",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "7e6c88e0-a28a-4bca-81f6-cb6bf2796e19",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
