@@ -34868,13 +34868,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793210825,
+        "date_updated": 1796233233,
         "url": "https://go.vansh.nyc/XI",
         "locations": [
             "Salt Lake City, UT"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Filevine",
         "title": "Security Specialist Intern",
         "source": "vanshb03",
@@ -79204,6 +79204,23 @@
         "title": "Network Developer Intern",
         "source": "vanshb03",
         "id": "b3d7eddd-108f-4060-9edc-8e4a46c721d3",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796233027,
+        "url": "https://go.vansh.nyc/1Pk",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RaceTrac",
+        "title": "Operation Data and Analytics Intern",
+        "source": "vanshb03",
+        "id": "4f8be92b-afcf-43e5-9c93-65aba1c5b1c5",
         "date_posted": 1796169600,
         "company_url": "",
         "is_visible": true,
