@@ -56395,13 +56395,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794215186,
+        "date_updated": 1796245821,
         "url": "https://go.vansh.nyc/1oe",
         "locations": [
             "Kirkland, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Skyband Systems",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
