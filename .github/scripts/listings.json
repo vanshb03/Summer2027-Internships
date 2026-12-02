@@ -30602,13 +30602,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1796253001,
         "url": "https://go.vansh.nyc/R9",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "Reverse Engineer Intern, Offensive Cyber Capabilities",
         "source": "vanshb03",
@@ -30653,13 +30653,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1796253001,
         "url": "https://go.vansh.nyc/Rc",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "Cybersecurity Engineer Intern, Critical Infrastructure Protection",
         "source": "vanshb03",
@@ -63962,13 +63962,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794512365,
+        "date_updated": 1796253001,
         "url": "https://go.vansh.nyc/1xi",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "Reverse Engineer Intern, Offensive Cyber Capabilities",
         "source": "vanshb03",
