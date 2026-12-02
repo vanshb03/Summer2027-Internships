@@ -79121,5 +79121,41 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796216878,
+        "url": "https://go.vansh.nyc/1Pf",
+        "locations": [
+            "Indianapolis, IN",
+            "Boston, MA",
+            "Kenosha, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Eli Lilly and Company",
+        "title": "Technology Intern",
+        "source": "vanshb03",
+        "id": "27d19bbe-4cb0-493a-ac26-6adb906c5f67",
+        "date_posted": 1796206080,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796216878,
+        "url": "https://go.vansh.nyc/1Pg",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Eli Lilly and Company",
+        "title": "Customer Insights & Analytics Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "5460bc2a-41a1-42e7-8fed-db398827c948",
+        "date_posted": 1796206080,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
