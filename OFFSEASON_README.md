@@ -46,6 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Magna | AI Vision & Machine Learning Co-op | Brampton, Canada | <a href="https://go.vansh.nyc/1Ob?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Amentum | Cybersecurity Intern | Houston, TX | <a href="https://go.vansh.nyc/1Nw?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | University of Maine - Presque Isle | Programmer Intern | United States | <a href="https://go.vansh.nyc/1N6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| State of Nebraska | Data Intern | Lincoln, NE | <a href="https://go.vansh.nyc/1Oq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Ricoh | Software Developer Co-op | Kitchener, Canada | <a href="https://go.vansh.nyc/1O0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | NREL | Undergraduate Intern, Vehicle Infrastructure Analysis | Golden, CO | <a href="https://go.vansh.nyc/1Mk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Berkshire Grey | Software Co-op | Bedford, MA | <a href="https://go.vansh.nyc/1MH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
