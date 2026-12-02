@@ -78622,5 +78622,74 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796180719,
+        "url": "https://go.vansh.nyc/1OH",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "OpenSesame",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "8ddd7cf5-9232-468e-93bb-534b265b2c69",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796180897,
+        "url": "https://go.vansh.nyc/1OI",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Schneider Electric",
+        "title": "Digital Security Intern",
+        "source": "vanshb03",
+        "id": "fd3a150a-bbaf-498a-b545-c523f4347593",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796180897,
+        "url": "https://go.vansh.nyc/1OJ",
+        "locations": [
+            "Lisle, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Koch Industries",
+        "title": "Molex Digital Intern",
+        "source": "vanshb03",
+        "id": "64c19e8e-ab5d-47ab-8d13-7dd9a5976fc8",
+        "date_posted": 1796064417,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796180897,
+        "url": "https://go.vansh.nyc/1OK",
+        "locations": [
+            "Sacramento, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Royal Electric Company",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "6f8aed3b-cb47-4e74-b60d-283aa4a505b0",
+        "date_posted": 1796180841,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
