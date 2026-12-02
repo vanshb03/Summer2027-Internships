@@ -78417,13 +78417,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796170016,
+        "date_updated": 1796229615,
         "url": "https://go.vansh.nyc/1Ot",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Tensordyne",
         "title": "System Software Intern, Embedded",
         "source": "vanshb03",
@@ -79170,6 +79170,40 @@
         "title": "Software Development Intern",
         "source": "vanshb03",
         "id": "7e6c88e0-a28a-4bca-81f6-cb6bf2796e19",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796229481,
+        "url": "https://go.vansh.nyc/1Pi",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Emerson Electric",
+        "title": "Hardware Engineering Intern, Digital",
+        "source": "vanshb03",
+        "id": "83a5d4fd-eb29-49c0-821c-8b83a9b4417f",
+        "date_posted": 1796171881,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796229561,
+        "url": "https://go.vansh.nyc/1Pj",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Gd Ais",
+        "title": "Network Developer Intern",
+        "source": "vanshb03",
+        "id": "b3d7eddd-108f-4060-9edc-8e4a46c721d3",
         "date_posted": 1796169600,
         "company_url": "",
         "is_visible": true,
