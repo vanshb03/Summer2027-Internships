@@ -57853,13 +57853,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794276325,
+        "date_updated": 1796198984,
         "url": "https://go.vansh.nyc/1pO",
         "locations": [
             "North Hollywood, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Digital Transformation AR/VR Intern",
         "source": "vanshb03",
@@ -66621,13 +66621,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794854171,
+        "date_updated": 1796198984,
         "url": "https://go.vansh.nyc/1Ai",
         "locations": [
             "Universal City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Digital Transformation AR/VR Intern",
         "source": "vanshb03",
@@ -79033,5 +79033,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796198741,
+        "url": "https://go.vansh.nyc/1Pa",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "GIRO",
+        "title": "Software Development and Artificial Intelligence Intern",
+        "source": "vanshb03",
+        "id": "b4e36e60-7909-4dc9-8b88-cb82bd907e3a",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
