@@ -78449,5 +78449,24 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796171781,
+        "url": "https://go.vansh.nyc/1Ow",
+        "locations": [
+            "Louisville, KY",
+            "Providence, RI",
+            "Allentown, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PPL",
+        "title": "AI Governance & Automation Intern",
+        "source": "vanshb03",
+        "id": "97b2da23-69db-4943-8dfb-29fcbe20c320",
+        "date_posted": 1793888160,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
