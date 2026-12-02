@@ -48,7 +48,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Eli Lilly and Company | Technology Intern | Indianapolis, IN</br>Boston, MA</br>Kenosha, WI | <a href="https://go.vansh.nyc/1Pf?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | ↳ | Customer Insights & Analytics Data Engineering Intern | Indianapolis, IN | <a href="https://go.vansh.nyc/1Pg?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
-| Zynga | Machine Learning Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Os?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | W.W. Grainger | Data Science Intern | Lake Forest, IL | <a href="https://go.vansh.nyc/1Oi?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | Applied Machine Learning Intern | Chicago, IL | <a href="https://go.vansh.nyc/1Oj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Vibrantz Technologies | Business Intelligence Intern | Houston, TX | <a href="https://go.vansh.nyc/1Pb?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
@@ -198,7 +197,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Amazon | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Toronto, Canada | <a href="https://go.vansh.nyc/1M0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
 | ↳ | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Montreal, Canada | <a href="https://go.vansh.nyc/1M1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
 | Richmond National | Cyber Security Intern | Glen Allen, VA | <a href="https://go.vansh.nyc/1Lu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
-| Clera | Product Engineer Intern, Mobile | United States | <a href="https://go.vansh.nyc/1Lw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | Zynga | Software Engineering Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1N8?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | ↳ | Product Management Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1N9?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | Xona Space | Software Engineering Intern, Engineering Productivity 🇺🇸 | Burlingame, CA | <a href="https://go.vansh.nyc/1Jx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
@@ -2111,9 +2109,11 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | BlinqLABS | Java Web Development Intern | Remote</br>United States | <a href="https://go.vansh.nyc/Qw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Feb 2021 |
 | Barkback | Software Intern | Santa Barbara, CA | <a href="https://go.vansh.nyc/Qv?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 2016 |
 | Northwestern Mutual | Application Development Intern | Milwaukee, WI | <a href="https://go.vansh.nyc/Qu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 2015 |
+| Zynga | Machine Learning Engineer Intern | Toronto, Canada | 🔒 | Dec 01 |
 | Tensordyne | System Software Intern, Embedded | Sunnyvale, CA | 🔒 | Dec 01 |
 | Uber Freight | Software Engineer Intern | Chicago, IL | 🔒 | Nov 30 |
 | Nucor | Software Engineer Intern | Rock Hill, SC | 🔒 | Nov 29 |
+| Clera | Product Engineer Intern, Mobile | United States | 🔒 | Nov 26 |
 | T-Mobile | Software Engineering Intern | United States | 🔒 | Nov 25 |
 | Siemens | Software Engineer Intern | United States | 🔒 | Nov 25 |
 | ↳ | Agentic Analytics & Data Intern | United States | 🔒 | Nov 25 |
