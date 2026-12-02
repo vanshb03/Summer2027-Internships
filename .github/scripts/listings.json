@@ -78364,5 +78364,90 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796170016,
+        "url": "https://go.vansh.nyc/1Oq",
+        "locations": [
+            "Lincoln, NE"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "State of Nebraska",
+        "title": "Data Intern",
+        "source": "vanshb03",
+        "id": "6d8b6312-6726-4f35-872d-8b438af94bdd",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796170016,
+        "url": "https://go.vansh.nyc/1Or",
+        "locations": [
+            "Cottonwood Heights, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Breeze Airways",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "525e30a6-c485-40a8-86f4-576fd3c0aa2b",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796170016,
+        "url": "https://go.vansh.nyc/1Os",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zynga",
+        "title": "Machine Learning Engineer Intern",
+        "source": "vanshb03",
+        "id": "664a8467-f059-4e26-910a-2be0c0cd8f12",
+        "date_posted": 1796154079,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796170016,
+        "url": "https://go.vansh.nyc/1Ot",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tensordyne",
+        "title": "System Software Intern, Embedded",
+        "source": "vanshb03",
+        "id": "431cc3fb-e584-440a-ba8f-0d925b0c5ecd",
+        "date_posted": 1796164658,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796170048,
+        "url": "https://go.vansh.nyc/1Ou",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Shield",
+        "title": "Perception Software Engineering Intern, Hardware Test",
+        "source": "vanshb03",
+        "id": "96c81b77-54b6-481d-8bd9-1ac13b2011c0",
+        "date_posted": 1793923200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
