@@ -78691,5 +78691,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796184408,
+        "url": "https://go.vansh.nyc/1OL",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Klick",
+        "title": "Associate Data Solutions Consultant Intern",
+        "source": "vanshb03",
+        "id": "69cdc043-1aea-4417-9692-ea2428aa3555",
+        "date_posted": 1796171518,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796184525,
+        "url": "https://go.vansh.nyc/1OM",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Celestica",
+        "title": "Development Engineer Intern",
+        "source": "vanshb03",
+        "id": "35806521-a7d7-4bb0-8850-5de6019b2d8a",
+        "date_posted": 1796184472,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796184525,
+        "url": "https://go.vansh.nyc/1ON",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bank of China USA",
+        "title": "Information/Cybersecurity Intern, ADC/RSD",
+        "source": "vanshb03",
+        "id": "a7c33588-8541-4449-a818-4c45d4c8ed4d",
+        "date_posted": 1796184472,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
