@@ -49,6 +49,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Zynga | Machine Learning Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Os?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | W.W. Grainger | Data Science Intern | Lake Forest, IL | <a href="https://go.vansh.nyc/1Oi?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | Applied Machine Learning Intern | Chicago, IL | <a href="https://go.vansh.nyc/1Oj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| Vibrantz Technologies | Business Intelligence Intern | Houston, TX | <a href="https://go.vansh.nyc/1Pb?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Verition Group | Technology Intern | Chicago, CT | <a href="https://go.vansh.nyc/1OY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | TRC Companies | Data Science Intern | Exton, PA | <a href="https://go.vansh.nyc/1P1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Tensordyne | System Software Intern, Embedded | Sunnyvale, CA | <a href="https://go.vansh.nyc/1Ot?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
@@ -92,6 +93,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA | <a href="https://go.vansh.nyc/1OD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | Product Analytics & Data Science Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/1O2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Integration Innovation (i3) | Cybersecurity Intern 🇺🇸 | Huntsville, AL | <a href="https://go.vansh.nyc/1OZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| Hunton Group | Building Automation System Graphics Engineer Intern | Houston, TX | <a href="https://go.vansh.nyc/1Pd?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Hook Music | AI Music Research Intern | Remote</br>United States | <a href="https://go.vansh.nyc/1OQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | QA Intern | New York, NY | <a href="https://go.vansh.nyc/1OR?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Genworth | Software Engineering Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1NF?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
