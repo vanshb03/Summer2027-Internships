@@ -76405,13 +76405,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796052934,
+        "date_updated": 1796243969,
         "url": "https://go.vansh.nyc/1Mg",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "Engineer/Analyst Intern, ISRT and BMC2 Applications",
         "source": "vanshb03",
