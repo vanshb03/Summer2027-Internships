@@ -142,6 +142,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | PatientPoint | Data Governance Engineer Intern | Cincinnati, OH | <a href="https://go.vansh.nyc/1N5?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Paccar | Advanced Controls Intern, Automated Vehicle Diagnostics | Mount Vernon, WA | <a href="https://go.vansh.nyc/1MU?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Oceaneering | Software Engineering Intern | Hanover, MD | <a href="https://go.vansh.nyc/1NK?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| NVIDIA | Deep Learning Software Engineer Intern | Toronto, Canada</br>Remote</br>Canada | <a href="https://go.vansh.nyc/1Pe?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | NJM Insurance Group | IT Workday Technical Intern | Trenton, NJ | <a href="https://go.vansh.nyc/1Mh?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Nightwing | Cyber Engineering Intern 🇺🇸 | Greenville, SC | <a href="https://go.vansh.nyc/1Mj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | KPMG | AI Builder Co-op | <details><summary>**4 locations**</summary>Montreal, Canada</br>Toronto, Canada</br>Calgary, Canada</br>Vancouver, Canada</details> | <a href="https://go.vansh.nyc/1MQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
