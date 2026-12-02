@@ -12868,13 +12868,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792511227,
+        "date_updated": 1796254855,
         "url": "https://go.vansh.nyc/ch",
         "locations": [
             "Playa Vista, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Inversion Space",
         "title": "AI & Internal Tools Software Engineer Intern",
         "source": "vanshb03",
@@ -62112,13 +62112,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794424093,
+        "date_updated": 1796254855,
         "url": "https://go.vansh.nyc/1v0",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Penn Engineering",
         "title": "AI & Data Intern",
         "source": "vanshb03",
@@ -79360,6 +79360,57 @@
         "source": "vanshb03",
         "id": "6d2680aa-cce3-4f56-ab88-57f468315c65",
         "date_posted": 1796247449,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796254606,
+        "url": "https://go.vansh.nyc/1Pu",
+        "locations": [
+            "Chesterfield, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "W.R. Berkley",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "731df992-3522-4532-a516-25439c42fb5f",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796254606,
+        "url": "https://go.vansh.nyc/1Pv",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Boston Properties",
+        "title": "IT Data Services Co-op",
+        "source": "vanshb03",
+        "id": "505aaa89-cbe9-4e92-a1a7-45b42d029d68",
+        "date_posted": 1796252653,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796254606,
+        "url": "https://go.vansh.nyc/1Pw",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "R&D Intern, Hav",
+        "source": "vanshb03",
+        "id": "773f1779-179b-4054-962e-4044950580b2",
+        "date_posted": 1796253393,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
