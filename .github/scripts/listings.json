@@ -57993,13 +57993,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794283752,
+        "date_updated": 1796238557,
         "url": "https://go.vansh.nyc/1pW",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins APL",
         "title": "AI & Data Science Intern, Analytic Capabilities",
         "source": "vanshb03",
@@ -63945,13 +63945,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794512365,
+        "date_updated": 1796238557,
         "url": "https://go.vansh.nyc/1xh",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "AI & Data Science Intern, Analytic Capabilities",
         "source": "vanshb03",
@@ -76920,13 +76920,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796078422,
+        "date_updated": 1796238557,
         "url": "https://go.vansh.nyc/1MK",
         "locations": [
             "Nottingham, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mariner Finance",
         "title": ".NET Developer Intern",
         "source": "vanshb03",
