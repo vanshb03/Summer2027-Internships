@@ -79050,5 +79050,57 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796202361,
+        "url": "https://go.vansh.nyc/1Pb",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Vibrantz Technologies",
+        "title": "Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "a404aa1c-53b3-41d0-ad72-609713d3b37a",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796202361,
+        "url": "https://go.vansh.nyc/1Pc",
+        "locations": [
+            "Framingham, MA",
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bose",
+        "title": "Data Science Co-op, NLP & GenAI",
+        "source": "vanshb03",
+        "id": "2dd928eb-19f0-4d8e-bdd9-3139c28ca2f2",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796202596,
+        "url": "https://go.vansh.nyc/1Pd",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hunton Group",
+        "title": "Building Automation System Graphics Engineer Intern",
+        "source": "vanshb03",
+        "id": "9f5306bf-35d0-443d-b487-21bc380b5e15",
+        "date_posted": 1796135217,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
