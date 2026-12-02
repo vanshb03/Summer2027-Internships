@@ -64917,13 +64917,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794530138,
+        "date_updated": 1796191725,
         "url": "https://go.vansh.nyc/1yj",
         "locations": [
             "Mason, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cintas",
         "title": "IT OT Software Engineer Intern",
         "source": "vanshb03",
