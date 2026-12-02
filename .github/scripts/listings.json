@@ -3327,13 +3327,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1783638615,
+        "date_updated": 1796234966,
         "url": "https://go.vansh.nyc/3m",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Offers Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Jump Trading Group",
         "title": "Campus UI Software Engineer Intern",
         "source": "vanshb03",
@@ -79222,6 +79222,23 @@
         "source": "vanshb03",
         "id": "4f8be92b-afcf-43e5-9c93-65aba1c5b1c5",
         "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796234903,
+        "url": "https://go.vansh.nyc/1Pl",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "General Dynamics Mission Systems, Inc.",
+        "title": "Cybersecurity Defense and Resilience Intern",
+        "source": "vanshb03",
+        "id": "1f8ee7b8-e3a1-401e-bf5c-5b3312f3d828",
+        "date_posted": 1796234831,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
