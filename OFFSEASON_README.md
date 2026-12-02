@@ -43,6 +43,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Peripheral | ML Engineering Intern, Infrastructure | Toronto, Canada | <a href="https://go.vansh.nyc/1P4?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| ↳ | ML Engineering Intern, Reconstruction | Toronto, Canada | <a href="https://go.vansh.nyc/1P5?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| ↳ | ML Engineering Intern, Motion Capture | Toronto, Canada | <a href="https://go.vansh.nyc/1P6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Magna | AI Vision & Machine Learning Co-op | Brampton, Canada | <a href="https://go.vansh.nyc/1Ob?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Amentum | Cybersecurity Intern | Houston, TX | <a href="https://go.vansh.nyc/1Nw?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | University of Maine - Presque Isle | Programmer Intern | United States | <a href="https://go.vansh.nyc/1N6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
