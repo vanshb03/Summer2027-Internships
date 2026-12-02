@@ -77952,13 +77952,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796159700,
+        "date_updated": 1796218950,
         "url": "https://go.vansh.nyc/1O0",
         "locations": [
             "Kitchener, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Ricoh",
         "title": "Software Developer Co-op",
         "source": "vanshb03",
