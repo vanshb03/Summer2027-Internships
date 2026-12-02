@@ -9836,13 +9836,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1796251179,
         "url": "https://go.vansh.nyc/9q",
         "locations": [
             "Foster City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zoox",
         "title": "Freeways Data Evaluation Intern",
         "source": "vanshb03",
@@ -79346,5 +79346,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796251115,
+        "url": "https://go.vansh.nyc/1Pt",
+        "locations": [
+            "Olathe, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Garmin International",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "6d2680aa-cce3-4f56-ab88-57f468315c65",
+        "date_posted": 1796247449,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
