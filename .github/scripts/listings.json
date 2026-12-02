@@ -61651,13 +61651,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794377311,
+        "date_updated": 1796247612,
         "url": "https://go.vansh.nyc/1up",
         "locations": [
             "Vienna, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Navy Federal",
         "title": "Associate Data Engineer Intern",
         "source": "vanshb03",
@@ -73337,13 +73337,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795565139,
+        "date_updated": 1796247612,
         "url": "https://go.vansh.nyc/1IF",
         "locations": [
             "Redwood City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Reach Labs",
         "title": "Hardware Prototyping Intern",
         "source": "vanshb03",
@@ -79242,5 +79242,109 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796247516,
+        "url": "https://go.vansh.nyc/1Pm",
+        "locations": [
+            "Atlanta, GA",
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "PrizePicks",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "63d4261c-2b54-4d6e-b15d-49c14127edef",
+        "date_posted": 1796233263,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796247516,
+        "url": "https://go.vansh.nyc/1Pn",
+        "locations": [
+            "Brossard, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Eaton",
+        "title": "Software Quality Assurance Intern",
+        "source": "vanshb03",
+        "id": "158ad3e2-db1e-40e4-b2d5-31ab978c6428",
+        "date_posted": 1796247449,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796247516,
+        "url": "https://go.vansh.nyc/1Po",
+        "locations": [
+            "Brossard, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Eaton",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "d4708f52-6d82-49c8-9864-8c4b65ac7e70",
+        "date_posted": 1796247449,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796247516,
+        "url": "https://go.vansh.nyc/1Pp",
+        "locations": [
+            "Plano, TX"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Ericsson",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "49e683d0-e5f8-4485-9356-24a373fa9cc2",
+        "date_posted": 1796247449,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796247516,
+        "url": "https://go.vansh.nyc/1Pq",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "Software Engineering Intern, AI Inference Systems",
+        "source": "vanshb03",
+        "id": "4b04d04a-4523-43a1-ab5c-7ae7e83bf16f",
+        "date_posted": 1796247449,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796247516,
+        "url": "https://go.vansh.nyc/1Pr",
+        "locations": [
+            "Roanoke, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TMEIC Corporation Americas",
+        "title": "Applications, AI and Machine Learning Intern",
+        "source": "vanshb03",
+        "id": "ccf64b8b-cf52-43bb-9eec-5f1ae9aaa9f3",
+        "date_posted": 1796247449,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
