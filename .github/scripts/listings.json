@@ -75750,13 +75750,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1795816061,
+        "date_updated": 1796231384,
         "url": "https://go.vansh.nyc/1Lw",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Clera",
         "title": "Product Engineer Intern, Mobile",
         "source": "vanshb03",
@@ -78400,13 +78400,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796170016,
+        "date_updated": 1796231384,
         "url": "https://go.vansh.nyc/1Os",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zynga",
         "title": "Machine Learning Engineer Intern",
         "source": "vanshb03",
