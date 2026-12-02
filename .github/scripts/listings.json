@@ -28679,13 +28679,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793025667,
+        "date_updated": 1796242167,
         "url": "https://go.vansh.nyc/Oq",
         "locations": [
             "Olathe, KS"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -54429,13 +54429,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794071313,
+        "date_updated": 1796242167,
         "url": "https://go.vansh.nyc/1m6",
         "locations": [
             "Lynchburg, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Framatome",
         "title": "AI and Software Innovation Intern",
         "source": "vanshb03",
@@ -72481,14 +72481,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795478714,
+        "date_updated": 1796242167,
         "url": "https://go.vansh.nyc/1HA",
         "locations": [
             "Springfield, VA",
             "Reston, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Noblis",
         "title": "Data Innovations Intern",
         "source": "vanshb03",
