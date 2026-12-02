@@ -43,6 +43,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| TMEIC Corporation Americas | Applications, AI and Machine Learning Intern | Roanoke, VA | <a href="https://go.vansh.nyc/1Pr?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
+| PrizePicks | Data Science Intern 🛂 | Atlanta, GA</br>Remote</br>United States | <a href="https://go.vansh.nyc/1Pm?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Peripheral | ML Engineering Intern, Infrastructure | Toronto, Canada | <a href="https://go.vansh.nyc/1P4?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | ML Engineering Intern, Reconstruction | Toronto, Canada | <a href="https://go.vansh.nyc/1P5?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | ML Engineering Intern, Motion Capture | Toronto, Canada | <a href="https://go.vansh.nyc/1P6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
