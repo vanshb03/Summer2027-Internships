@@ -63604,13 +63604,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794512365,
+        "date_updated": 1796220523,
         "url": "https://go.vansh.nyc/1wX",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CarGurus",
         "title": "Data Governance Engineer Intern",
         "source": "vanshb03",
@@ -64388,13 +64388,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794525009,
+        "date_updated": 1796220523,
         "url": "https://go.vansh.nyc/1xI",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CarGurus",
         "title": "Product Data Analyst Intern",
         "source": "vanshb03",
