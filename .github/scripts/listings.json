@@ -79102,5 +79102,24 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796206028,
+        "url": "https://go.vansh.nyc/1Pe",
+        "locations": [
+            "Toronto, Canada",
+            "Remote",
+            "Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "Deep Learning Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "060523fe-2c92-4b17-a606-6fc4f79ccc9c",
+        "date_posted": 1796083200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
