@@ -72464,13 +72464,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795478714,
+        "date_updated": 1796263916,
         "url": "https://go.vansh.nyc/1Hz",
         "locations": [
             "Tempe, AZ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ViaSat",
         "title": "Embedded Software Engineer Intern",
         "source": "vanshb03",
@@ -79603,5 +79603,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796263859,
+        "url": "https://go.vansh.nyc/1PL",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SK hynix memory solutions America Inc.",
+        "title": "ECC Design Engineering Intern",
+        "source": "vanshb03",
+        "id": "3d1ecee8-50dc-40be-b13f-e38be25e3774",
+        "date_posted": 1796259177,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
