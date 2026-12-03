@@ -56429,13 +56429,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794235123,
+        "date_updated": 1796317946,
         "url": "https://go.vansh.nyc/1og",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Red Ventures",
         "title": "Launch Program Data Science Intern",
         "source": "vanshb03",
@@ -63191,13 +63191,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1794481750,
+        "date_updated": 1796317946,
         "url": "https://go.vansh.nyc/1wn",
         "locations": [
             "Cincinnati, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Medpace",
         "title": "Information Security Intern",
         "source": "vanshb03",
@@ -81251,5 +81251,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796317787,
+        "url": "https://go.vansh.nyc/1Rr",
+        "locations": [
+            "Longmont, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Solidigm",
+        "title": "AI Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "fc909cf3-f980-4b08-b53b-4554497ea514",
+        "date_posted": 1796315447,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796317875,
+        "url": "https://go.vansh.nyc/1Rs",
+        "locations": [
+            "Idaho Falls, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Idaho National Laboratory",
+        "title": "Computational Science and AI/SI Intern",
+        "source": "vanshb03",
+        "id": "501200c7-e139-4d30-ba9f-ed502d5e0f90",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796317875,
+        "url": "https://go.vansh.nyc/1Rt",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lazard",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "f799cc9a-2bbe-4624-b004-038ed3fd2f10",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
