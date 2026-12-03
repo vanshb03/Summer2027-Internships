@@ -60756,13 +60756,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794375106,
+        "date_updated": 1796341396,
         "url": "https://go.vansh.nyc/1t4",
         "locations": [
             "Columbus, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "The Marzetti Company",
         "title": "IT Analytics Intern",
         "source": "vanshb03",
@@ -64013,13 +64013,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1794512365,
+        "date_updated": 1796341396,
         "url": "https://go.vansh.nyc/1xl",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "The Marzetti Company",
         "title": "IT Analytics Intern",
         "source": "vanshb03",
@@ -81605,6 +81605,144 @@
         "source": "vanshb03",
         "id": "48cbcde8-167c-4936-bb5a-47843a045c18",
         "date_posted": 1795176601,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796341118,
+        "url": "https://go.vansh.nyc/1RO",
+        "locations": [
+            "Palm Beach Gardens, FL",
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Carrier Global",
+        "title": "Digital Technology Intern",
+        "source": "vanshb03",
+        "id": "209f7691-8207-44d6-893b-085a02d2b3f7",
+        "date_posted": 1795578166,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796341124,
+        "url": "https://go.vansh.nyc/1RP",
+        "locations": [
+            "Boulder, CO",
+            "Broomfield, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "UCAR - The University Corporation for Atmospheric Research",
+        "title": "Undergraduate Program for Engineering Research (SUPER) Intern, EOL",
+        "source": "vanshb03",
+        "id": "a4763189-8bd0-484e-932f-711bb8207695",
+        "date_posted": 1796102050,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796341171,
+        "url": "https://go.vansh.nyc/1RQ",
+        "locations": [
+            "Holtsville, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zebra Technologies",
+        "title": "Machine Learning Engineer Intern, WLAN Engineer, Mobile Computing",
+        "source": "vanshb03",
+        "id": "4e41fe7c-4e16-4201-837b-67f90a35c0c4",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796341171,
+        "url": "https://go.vansh.nyc/1RR",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CARIAD",
+        "title": "Engineer Intern, VLA Triage & Infrastructure Optimization",
+        "source": "vanshb03",
+        "id": "c3695710-60fe-4e6f-ba2e-6ce8665daddd",
+        "date_posted": 1796321077,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796341171,
+        "url": "https://go.vansh.nyc/1RS",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Honeywell",
+        "title": "Product Management Intern",
+        "source": "vanshb03",
+        "id": "c2b0e253-1c69-42f2-844b-654781357d67",
+        "date_posted": 1796340000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796341193,
+        "url": "https://go.vansh.nyc/1RT",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Reyes Coca-Cola",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "27ce0dd4-e0c6-4cb3-acb0-68f5cea32330",
+        "date_posted": 1796335860,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796341193,
+        "url": "https://go.vansh.nyc/1RU",
+        "locations": [
+            "Niles, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Reyes Coca-Cola",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "54aea14a-0d80-4fde-867d-b812f18bbdd9",
+        "date_posted": 1796335920,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796341193,
+        "url": "https://go.vansh.nyc/1RV",
+        "locations": [
+            "Superior Township, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hyundai Motor Company",
+        "title": "ADAS Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "e4a2683a-e1b4-48c6-85f2-0209b5efce11",
+        "date_posted": 1796338959,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
