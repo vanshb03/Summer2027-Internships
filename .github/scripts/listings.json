@@ -80942,5 +80942,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796296109,
+        "url": "https://go.vansh.nyc/1R6",
+        "locations": [
+            "Oak Park Heights, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Andersen Corporation",
+        "title": "IT Intern",
+        "source": "vanshb03",
+        "id": "86806770-54ce-4fb5-abc1-a484762e60c1",
+        "date_posted": 1794009600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796296170,
+        "url": "https://go.vansh.nyc/1R7",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rivian and Volkswagen Group Technologies",
+        "title": "Software Engineer Intern, Connected Systems",
+        "source": "vanshb03",
+        "id": "9b983887-cbb2-4192-825e-9c324dee48fc",
+        "date_posted": 1792718955,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
