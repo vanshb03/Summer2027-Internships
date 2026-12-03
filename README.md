@@ -47,6 +47,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Synopsys | R&D Intern, Hav | Sunnyvale, CA | <a href="https://go.vansh.nyc/1Pw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
+| Staples | Software Engineer Intern, Enterprise Product & Pricing Platforms | Framingham, MA | <a href="https://go.vansh.nyc/1PA?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
+| Qualitest | AI & Data Center of Excellence Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/1Pz?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | NVIDIA | Software Engineering Intern, AI Inference Systems | Toronto, Canada | <a href="https://go.vansh.nyc/1Pq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | General Dynamics Mission Systems, Inc. | Cybersecurity Defense and Resilience Intern 🇺🇸 | Scottsdale, AZ | <a href="https://go.vansh.nyc/1Pl?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Garmin International | Software Engineer Intern | Olathe, KS | <a href="https://go.vansh.nyc/1Pt?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
@@ -55,6 +57,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Customer Insights & Analytics Data Engineering Intern | Indianapolis, IN | <a href="https://go.vansh.nyc/1Pg?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Eaton | Software Quality Assurance Intern | Brossard, Canada | <a href="https://go.vansh.nyc/1Pn?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | ↳ | Software Development Intern | Brossard, Canada | <a href="https://go.vansh.nyc/1Po?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
+| Celestica | Development Engineer Intern | San Jose, CA | <a href="https://go.vansh.nyc/1PB?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | W.W. Grainger | Data Science Intern | Lake Forest, IL | <a href="https://go.vansh.nyc/1Oi?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | Applied Machine Learning Intern | Chicago, IL | <a href="https://go.vansh.nyc/1Oj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | W.R. Berkley | Data Science Intern | Chesterfield, MO | <a href="https://go.vansh.nyc/1Pu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
@@ -128,6 +131,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | CACI | Digital Signal Processing Intern | Sterling, VA | <a href="https://go.vansh.nyc/1NI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Bank of China USA | Information/Cybersecurity Intern, ADC/RSD | New York, NY | <a href="https://go.vansh.nyc/1ON?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Bandwidth Inc. | Data Platform Engineer Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1Nx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| Atlassian | Financial Data Analyst Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1Py?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ASML | Firmware Engineer Intern | San Jose, CA | <a href="https://go.vansh.nyc/1NN?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | AQR Capital Management | Arbitrage Micro-Intern | Greenwich, CT | <a href="https://go.vansh.nyc/1OU?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | University Corporation for Atmospheric Research | Undergraduate Program for Engineering Research (SUPER) Intern, Benchmark Application Programming Interface (API) for Weather Radar Products | Boulder, CO | <a href="https://go.vansh.nyc/1ML?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
