@@ -10773,13 +10773,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1796312393,
         "url": "https://go.vansh.nyc/aj",
         "locations": [
             "Toronto, ON"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Kensington",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -62883,13 +62883,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794452790,
+        "date_updated": 1796312393,
         "url": "https://go.vansh.nyc/1vX",
         "locations": [
             "Santa Clara, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ServiceNow",
         "title": "Associate Security Engineering & Automation Intern",
         "source": "vanshb03",
@@ -62917,13 +62917,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794452790,
+        "date_updated": 1796312393,
         "url": "https://go.vansh.nyc/1vZ",
         "locations": [
             "Santa Clara, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ServiceNow",
         "title": "Associate AI Engineering Intern, Cloud Security Automation",
         "source": "vanshb03",
@@ -62934,13 +62934,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794452790,
+        "date_updated": 1796312393,
         "url": "https://go.vansh.nyc/1w0",
         "locations": [
             "Kirkland, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ServiceNow",
         "title": "Associate Detection Engineering Intern",
         "source": "vanshb03",
@@ -77162,13 +77162,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796085409,
+        "date_updated": 1796312393,
         "url": "https://go.vansh.nyc/1N6",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "University of Maine - Presque Isle",
         "title": "Programmer Intern",
         "source": "vanshb03",
