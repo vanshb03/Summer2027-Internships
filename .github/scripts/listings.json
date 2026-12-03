@@ -37374,13 +37374,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793383627,
+        "date_updated": 1796288952,
         "url": "https://go.vansh.nyc/10L",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Emerson Electric",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -80856,5 +80856,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796288720,
+        "url": "https://go.vansh.nyc/1R1",
+        "locations": [
+            "Charlotte, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Wells Fargo",
+        "title": "Technology Intern, Cybersecurity",
+        "source": "vanshb03",
+        "id": "b4d172b9-b405-4156-954c-ef9fea148ae5",
+        "date_posted": 1793019242,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
