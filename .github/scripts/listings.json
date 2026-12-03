@@ -81506,5 +81506,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796335517,
+        "url": "https://go.vansh.nyc/1RH",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Great American Insurance Group",
+        "title": "Technical Product Management Intern",
+        "source": "vanshb03",
+        "id": "d832e256-e8de-409f-a63e-eae6787955fc",
+        "date_posted": 1794873600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796335706,
+        "url": "https://go.vansh.nyc/1RI",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Sonatype",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "00d2bb5e-bfce-454a-a7b3-a2f64f2cbe25",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
