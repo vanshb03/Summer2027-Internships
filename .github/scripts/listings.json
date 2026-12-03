@@ -80873,5 +80873,74 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796293079,
+        "url": "https://go.vansh.nyc/1R2",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Highmark Health",
+        "title": "Enterprise Data Warehouse Systems enGen Undergraduate Intern",
+        "source": "vanshb03",
+        "id": "2fd87fbd-f507-494a-bc8c-d74aefa13afc",
+        "date_posted": 1793033960,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796293082,
+        "url": "https://go.vansh.nyc/1R3",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Booz Allen Hamilton",
+        "title": "Software Developer Intern, Games",
+        "source": "vanshb03",
+        "id": "81b625d6-c358-4788-9135-1081add081bf",
+        "date_posted": 1793046983,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796293085,
+        "url": "https://go.vansh.nyc/1R4",
+        "locations": [
+            "Birmingham, AL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Genuine Parts Company",
+        "title": "Microsoft SQL Server DBA Intern",
+        "source": "vanshb03",
+        "id": "9110bec3-935b-4f59-a2f3-e01077f8e57e",
+        "date_posted": 1792972800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796293088,
+        "url": "https://go.vansh.nyc/1R5",
+        "locations": [
+            "Mequon, WI",
+            "Milwaukee, WI"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Rockwell Automation",
+        "title": "Firmware and Software Test Development Intern",
+        "source": "vanshb03",
+        "id": "186ba9eb-8886-49e6-8b39-8b372ae9ab79",
+        "date_posted": 1793095534,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
