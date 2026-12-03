@@ -48359,13 +48359,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793743743,
+        "date_updated": 1796274615,
         "url": "https://go.vansh.nyc/1eW",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Strada",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -79652,6 +79652,23 @@
         "source": "vanshb03",
         "id": "1517cccc-6bdf-49db-a370-b25502e4210b",
         "date_posted": 1796261089,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796274519,
+        "url": "https://go.vansh.nyc/1PO",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rivian and Volkswagen Group Technologies",
+        "title": "Data Engineering Intern, AI & Analytics",
+        "source": "vanshb03",
+        "id": "aa6eead8-a064-4025-a935-a0c72f9180c3",
+        "date_posted": 1796260028,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
