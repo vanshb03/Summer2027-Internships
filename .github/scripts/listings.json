@@ -74694,13 +74694,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795722366,
+        "date_updated": 1796258366,
         "url": "https://go.vansh.nyc/1Kl",
         "locations": [
             "Tempe, AZ"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "ViaSat",
         "title": "Embedded Software Engineer Intern, Government",
         "source": "vanshb03",
@@ -79479,6 +79479,109 @@
         "source": "vanshb03",
         "id": "8c617a27-c211-4210-8699-f49c897ee597",
         "date_posted": 1796256498,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796258182,
+        "url": "https://go.vansh.nyc/1PE",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "M&T Bank",
+        "title": "Technology Intern",
+        "source": "vanshb03",
+        "id": "c44327e7-c517-4d6d-85b8-b7d040dfccb2",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796258182,
+        "url": "https://go.vansh.nyc/1PF",
+        "locations": [
+            "Remote",
+            "Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "Software Engineer Intern, AI Inference Systems",
+        "source": "vanshb03",
+        "id": "500651ab-57e3-4721-b7ad-ff18b0cad169",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796258182,
+        "url": "https://go.vansh.nyc/1PG",
+        "locations": [
+            "Lehi, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Podium",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "7654daf4-7e2f-481f-ad40-ad19d26cfd6c",
+        "date_posted": 1796251634,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796258182,
+        "url": "https://go.vansh.nyc/1PH",
+        "locations": [
+            "Rochester, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mayo Clinic",
+        "title": "Computational Pathology and AI Intern",
+        "source": "vanshb03",
+        "id": "a8ea0813-6882-4670-96df-7144c2294712",
+        "date_posted": 1796255835,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796258182,
+        "url": "https://go.vansh.nyc/1PI",
+        "locations": [
+            "Markham, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Qualcomm",
+        "title": "AI/ML Research Intern, Autonomous Agents",
+        "source": "vanshb03",
+        "id": "e8e8898e-9998-4726-af80-44c174cf0461",
+        "date_posted": 1796256219,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796258302,
+        "url": "https://go.vansh.nyc/1PJ",
+        "locations": [
+            "Dubuque, IA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RFA Engineering Dubuque Office",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "fe91e4aa-b6a8-440f-a601-8be479a18681",
+        "date_posted": 1796258242,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
