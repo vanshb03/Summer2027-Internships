@@ -81421,5 +81421,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796328527,
+        "url": "https://go.vansh.nyc/1RB",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "GlobalFoundries",
+        "title": "Systems Engineering Intern",
+        "source": "vanshb03",
+        "id": "7fe61b1a-4790-4dcb-8eb7-fec167fdcb1f",
+        "date_posted": 1794331804,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
