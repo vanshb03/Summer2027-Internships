@@ -9172,13 +9172,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1796314285,
         "url": "https://go.vansh.nyc/8N",
         "locations": [
             "Santa Clara, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ServiceNow",
         "title": "Associate Software Engineer Intern, AI Engineering",
         "source": "vanshb03",
@@ -62900,13 +62900,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794452790,
+        "date_updated": 1796314285,
         "url": "https://go.vansh.nyc/1vY",
         "locations": [
             "San Diego, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ServiceNow",
         "title": "Associate Information Security Engineer Intern",
         "source": "vanshb03",
@@ -80841,13 +80841,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796285424,
+        "date_updated": 1796314285,
         "url": "https://go.vansh.nyc/1R0",
         "locations": [
             "Ottawa, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "L3Harris Technologies",
         "title": "Embedded Software Engineering Intern",
         "source": "vanshb03",
@@ -81197,6 +81197,40 @@
         "source": "vanshb03",
         "id": "b21b8b21-b908-4fd9-a9b0-bee7b5280c83",
         "date_posted": 1796310479,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796313968,
+        "url": "https://go.vansh.nyc/1Ro",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Space Dynamics Laboratory",
+        "title": "Applied Scientific AI and Machine Learning Intern",
+        "source": "vanshb03",
+        "id": "350d16ee-3b93-4693-9206-1aa664bb0a58",
+        "date_posted": 1796311690,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796314110,
+        "url": "https://go.vansh.nyc/1Rp",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Podium Automation",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "9707d0c6-83e0-4281-9da1-7fd48ca5bc83",
+        "date_posted": 1796256000,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
