@@ -42816,13 +42816,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793628505,
+        "date_updated": 1796305284,
         "url": "https://go.vansh.nyc/19e",
         "locations": [
             "Philadelphia, PA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "ParetoHealth",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -80976,5 +80976,108 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796304915,
+        "url": "https://go.vansh.nyc/1R8",
+        "locations": [
+            "Chicago, IL",
+            "Richardson, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "HCSC",
+        "title": "Infrastructure Engineer Intern",
+        "source": "vanshb03",
+        "id": "5f402608-65a6-4c81-99be-67a2cc9befbf",
+        "date_posted": 1793122559,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796304918,
+        "url": "https://go.vansh.nyc/1R9",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Federal Home Loan Bank of Indianapolis",
+        "title": "Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "6addc700-b90f-4967-8d3c-df95433c9b16",
+        "date_posted": 1792972800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796304977,
+        "url": "https://go.vansh.nyc/1Ra",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bank of Montreal",
+        "title": "Machine Learning Developer Co-op",
+        "source": "vanshb03",
+        "id": "60edaa58-f049-4e5e-9b8b-b6994137a1fc",
+        "date_posted": 1793836800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796305173,
+        "url": "https://go.vansh.nyc/1Rb",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Ericsson",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "b36d6f24-6f7c-4995-befb-686d54c33d98",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796305173,
+        "url": "https://go.vansh.nyc/1Rc",
+        "locations": [
+            "Suffolk, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Towne Family of Companies",
+        "title": "Information Security Intern",
+        "source": "vanshb03",
+        "id": "9f138caf-0683-4fb4-83c9-b2f7f0c3b210",
+        "date_posted": 1796213049,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796305173,
+        "url": "https://go.vansh.nyc/1Rd",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Yazaki",
+        "title": "Software Engineer Intern, EI Software",
+        "source": "vanshb03",
+        "id": "f063515f-f8d3-4852-861f-1b10df350fd2",
+        "date_posted": 1796217957,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
