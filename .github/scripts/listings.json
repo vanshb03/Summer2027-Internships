@@ -81234,5 +81234,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796315766,
+        "url": "https://go.vansh.nyc/1Rq",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bank of Montreal",
+        "title": "Junior Cybersecurity Co-op",
+        "source": "vanshb03",
+        "id": "449c4abd-eb05-4775-82f2-dbb81629e636",
+        "date_posted": 1793664000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
