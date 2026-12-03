@@ -44,6 +44,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
 | TMEIC Corporation Americas | Applications, AI and Machine Learning Intern | Roanoke, VA | <a href="https://go.vansh.nyc/1Pr?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
+| SK hynix memory solutions America Inc. | ECC Design Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/1PL?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | PrizePicks | Data Science Intern 🛂 | Atlanta, GA</br>Remote</br>United States | <a href="https://go.vansh.nyc/1Pm?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Boston Properties | IT Data Services Co-op | Boston, MA | <a href="https://go.vansh.nyc/1Pv?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Peripheral | ML Engineering Intern, Infrastructure | Toronto, Canada | <a href="https://go.vansh.nyc/1P4?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
