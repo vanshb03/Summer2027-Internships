@@ -79585,5 +79585,23 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796260021,
+        "url": "https://go.vansh.nyc/1PK",
+        "locations": [
+            "Irvine, CA",
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rivian and Volkswagen Group Technologies",
+        "title": "Software Engineering Intern, Applications, Infotainment & Mobile",
+        "source": "vanshb03",
+        "id": "3a9d7e8a-6130-4011-9b39-2b3853bd989c",
+        "date_posted": 1796252821,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
