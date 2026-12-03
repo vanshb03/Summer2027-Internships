@@ -87,7 +87,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Software Engineering Intern | Boston, MA | <a href="https://go.vansh.nyc/1Hi?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
 | MDA | Junior Security Administrator Intern | Sainte-Anne-de-Bellevue, Canada | <a href="https://go.vansh.nyc/1GI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
 | GrayMatter Robotics | Robotics Engineering Intern, Systems & Applications | Carson, CA | <a href="https://go.vansh.nyc/1QT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
-| CesiumAstro | Software Engineering Intern 🇺🇸 | Austin, TX | <a href="https://go.vansh.nyc/1GQ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
 | Southern Farm Bureau Life Insurance | Cyber Security Co-op | Jackson, MS | <a href="https://go.vansh.nyc/1G0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | ↳ | Applications Development Co-op | Jackson, MS | <a href="https://go.vansh.nyc/1Fv?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | Nottingham Spirk | Firmware Co-op | Cleveland, OH | <a href="https://go.vansh.nyc/1G9?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
@@ -490,6 +489,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Wyvern | Data Science Intern | Remote</br>Canada | 🔒 | Nov 26 |
 | Hitachi | Data and Business Intelligence Analyst Intern | Toronto, Canada | 🔒 | Nov 24 |
 | Kinaxis | Data Foundations Intern, Data & Analytics | Ottawa, Canada</br>Remote</br>Canada | 🔒 | Nov 23 |
+| CesiumAstro | Software Engineering Intern 🇺🇸 | Austin, TX | 🔒 | Nov 22 |
 | Lumentum | AI Engineer Co-op | Ottawa, Canada | 🔒 | Nov 20 |
 | Loblaw Companies | Software Development Co-op | Toronto, Canada | 🔒 | Nov 20 |
 | AON3D | Software Developer Intern | Montreal, Canada | 🔒 | Nov 20 |
