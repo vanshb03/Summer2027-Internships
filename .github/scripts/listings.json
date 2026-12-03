@@ -74213,13 +74213,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795650452,
+        "date_updated": 1796307007,
         "url": "https://go.vansh.nyc/1JF",
         "locations": [
             "Wilmington, DE"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Best Egg",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
