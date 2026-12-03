@@ -261,7 +261,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Engineering Data Analytics Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Jm?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | ↳ | Engineering AI Development Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Jn?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | Capital Blue Cross | Cybersecurity Intern | Harrisburg, PA | <a href="https://go.vansh.nyc/1KD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
-| Best Egg | Software Engineering Intern | Wilmington, DE | <a href="https://go.vansh.nyc/1JF?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | Atoms | Software Engineering Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1KH?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | ASML | Software Engineer Intern | San Diego, CA | <a href="https://go.vansh.nyc/1KQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | ↳ | Timing and Energy Software Intern | San Diego, CA | <a href="https://go.vansh.nyc/1KY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
@@ -2196,6 +2195,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Jabil | Data Scientist Intern | St. Petersburg, FL</br>Tampa, FL | 🔒 | Nov 25 |
 | Digital Control | Software Engineer Intern | Kent, WA | 🔒 | Nov 25 |
 | Carrier Global | Software & Controls Engineering Intern 🛂 | Charlotte, NC | 🔒 | Nov 25 |
+| Best Egg | Software Engineering Intern | Wilmington, DE | 🔒 | Nov 25 |
 | AeroVironment | Cyber Intern 🇺🇸 | Sunrise, FL | 🔒 | Nov 25 |
 | Signet Jewelers | Software Engineering Intern, Digital Commerce | Irving, TX | 🔒 | Nov 24 |
 | ↳ | Software Engineer Intern, Digital Commerce | Irving, TX | 🔒 | Nov 24 |
