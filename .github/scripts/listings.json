@@ -69208,13 +69208,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795132001,
+        "date_updated": 1796281833,
         "url": "https://go.vansh.nyc/1Dz",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "PSION Development Intern",
         "source": "vanshb03",
@@ -79689,5 +79689,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796281580,
+        "url": "https://go.vansh.nyc/1PQ",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Palantir",
+        "title": "Forward Deployed Software Engineer Intern, US Government",
+        "source": "vanshb03",
+        "id": "0ab2e366-ab0e-4bf7-ba5c-102e829d37ef",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796281580,
+        "url": "https://go.vansh.nyc/1PR",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Palantir",
+        "title": "Software Engineer Intern, Production Infrastructure",
+        "source": "vanshb03",
+        "id": "8a982a3b-6357-4361-874e-a285c818bb93",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796281580,
+        "url": "https://go.vansh.nyc/1PS",
+        "locations": [
+            "Kitchener, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Acceldata",
+        "title": "Software Engineering Co-op",
+        "source": "vanshb03",
+        "id": "cd5ad18b-20d8-4a00-96a2-371ad8004429",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
