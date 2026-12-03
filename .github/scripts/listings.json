@@ -52606,13 +52606,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793975933,
+        "date_updated": 1796308803,
         "url": "https://go.vansh.nyc/1k5",
         "locations": [
             "Jacksonville, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intercontinental Exchange, Inc.",
         "title": "Infrastructure Observability Intern",
         "source": "vanshb03",
@@ -81076,6 +81076,41 @@
         "source": "vanshb03",
         "id": "f063515f-f8d3-4852-861f-1b10df350fd2",
         "date_posted": 1796217957,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796308537,
+        "url": "https://go.vansh.nyc/1Rg",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Federal Home Loan Bank of Indianapolis",
+        "title": "MPP Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "ea80fd85-5e50-4547-873e-19840e40a075",
+        "date_posted": 1793145600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796308549,
+        "url": "https://go.vansh.nyc/1Rh",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Voya Financial",
+        "title": "Technology Intern",
+        "source": "vanshb03",
+        "id": "b8346cdc-5cbc-467d-8205-5b4420ef4bba",
+        "date_posted": 1793404800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
