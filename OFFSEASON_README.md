@@ -56,7 +56,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | GIRO | Software Development and Artificial Intelligence Intern | Montreal, Canada | <a href="https://go.vansh.nyc/1Pa?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Bose | Data Science Co-op, NLP & GenAI | Framingham, MA</br>Atlanta, GA | <a href="https://go.vansh.nyc/1Pc?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Amentum | Cybersecurity Intern | Houston, TX | <a href="https://go.vansh.nyc/1Nw?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
-| University of Maine - Presque Isle | Programmer Intern | United States | <a href="https://go.vansh.nyc/1N6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | State of Nebraska | Data Intern | Lincoln, NE | <a href="https://go.vansh.nyc/1Oq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | NREL | Undergraduate Intern, Vehicle Infrastructure Analysis | Golden, CO | <a href="https://go.vansh.nyc/1Mk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Berkshire Grey | Software Co-op | Bedford, MA | <a href="https://go.vansh.nyc/1MH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
@@ -486,6 +485,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Pinterest | Software Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/Y?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 24 |
 | Colgate-Palmolive | Software Development Intern | Piscataway, NJ | <a href="https://go.vansh.nyc/U?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
 | Shopify | Engineering and Data Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/G?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 19 |
+| University of Maine - Presque Isle | Programmer Intern | United States | 🔒 | Nov 30 |
 | Ricoh | Software Developer Co-op | Kitchener, Canada | 🔒 | Nov 30 |
 | Wyvern | Data Science Intern | Remote</br>Canada | 🔒 | Nov 26 |
 | Hitachi | Data and Business Intelligence Analyst Intern | Toronto, Canada | 🔒 | Nov 24 |
