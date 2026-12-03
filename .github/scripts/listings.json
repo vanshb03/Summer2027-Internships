@@ -50872,13 +50872,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793869551,
+        "date_updated": 1796325303,
         "url": "https://go.vansh.nyc/1i0",
         "locations": [
             "Manassas, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "General Dynamics Mission Systems",
         "title": "FPGA Engineer Intern",
         "source": "vanshb03",
@@ -52931,13 +52931,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793977773,
+        "date_updated": 1796325303,
         "url": "https://go.vansh.nyc/1kq",
         "locations": [
             "Irvine, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ITT",
         "title": "Data Analytics / AI Intern",
         "source": "vanshb03",
@@ -60876,13 +60876,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375106,
+        "date_updated": 1796325303,
         "url": "https://go.vansh.nyc/1tb",
         "locations": [
             "Vancouver, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ProCogia",
         "title": "LLM Research Intern",
         "source": "vanshb03",
@@ -74626,13 +74626,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795722366,
+        "date_updated": 1796325303,
         "url": "https://go.vansh.nyc/1Kh",
         "locations": [
             "Vancouver, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ProCogia",
         "title": "DevOps & Cloud Platform Intern",
         "source": "vanshb03",
@@ -81370,5 +81370,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796324794,
+        "url": "https://go.vansh.nyc/1Ry",
+        "locations": [
+            "San Bruno, CA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Mill",
+        "title": "Data Infrastructure Intern",
+        "source": "vanshb03",
+        "id": "790c126a-57b1-414e-bacf-f586089a9a43",
+        "date_posted": 1796323414,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
