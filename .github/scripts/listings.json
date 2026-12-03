@@ -79414,5 +79414,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796256421,
+        "url": "https://go.vansh.nyc/1Py",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Atlassian",
+        "title": "Financial Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "34f6bb42-11c3-4a7e-a7df-09f2a596fd48",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796256421,
+        "url": "https://go.vansh.nyc/1Pz",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Qualitest",
+        "title": "AI & Data Center of Excellence Intern",
+        "source": "vanshb03",
+        "id": "2d94efbf-ac25-44c9-bced-2d24ec70946a",
+        "date_posted": 1796254528,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796256421,
+        "url": "https://go.vansh.nyc/1PA",
+        "locations": [
+            "Framingham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Staples",
+        "title": "Software Engineer Intern, Enterprise Product & Pricing Platforms",
+        "source": "vanshb03",
+        "id": "adf3c170-a4d8-44fd-b29e-1f064ebc66f2",
+        "date_posted": 1796254592,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796256562,
+        "url": "https://go.vansh.nyc/1PB",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Celestica",
+        "title": "Development Engineer Intern",
+        "source": "vanshb03",
+        "id": "8c617a27-c211-4210-8699-f49c897ee597",
+        "date_posted": 1796256498,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
