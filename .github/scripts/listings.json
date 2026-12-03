@@ -39138,13 +39138,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796334025,
         "url": "https://go.vansh.nyc/12U",
         "locations": [
             "San Mateo, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Genesis Molecular AI",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -61787,13 +61787,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794384470,
+        "date_updated": 1796334025,
         "url": "https://go.vansh.nyc/1ux",
         "locations": [
             "Vienna, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Navy Federal",
         "title": "Associate Data Scientist Intern",
         "source": "vanshb03",
@@ -68556,13 +68556,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795102580,
+        "date_updated": 1796334025,
         "url": "https://go.vansh.nyc/1CQ",
         "locations": [
             "Reston, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Scout Space",
         "title": "Computer Vision Engineer Intern, AI/ML",
         "source": "vanshb03",
@@ -79536,13 +79536,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796258182,
+        "date_updated": 1796334025,
         "url": "https://go.vansh.nyc/1PH",
         "locations": [
             "Rochester, MN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mayo Clinic",
         "title": "Computational Pathology and AI Intern",
         "source": "vanshb03",
@@ -81486,6 +81486,23 @@
         "source": "vanshb03",
         "id": "33f23b81-fa5c-453b-afc8-a627ef11b06a",
         "date_posted": 1796332238,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796333786,
+        "url": "https://go.vansh.nyc/1RG",
+        "locations": [
+            "Essex Junction, VT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "GlobalFoundries",
+        "title": "Fab Systems Setup & Routing Intern",
+        "source": "vanshb03",
+        "id": "d810ded4-15af-4e30-9290-7124142d4227",
+        "date_posted": 1795237814,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
