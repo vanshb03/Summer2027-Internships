@@ -35729,13 +35729,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793253969,
+        "date_updated": 1796267420,
         "url": "https://go.vansh.nyc/YN",
         "locations": [
             "Waterdown, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "L3Harris Technologies",
         "title": "Software Engineering Co-op",
         "source": "vanshb03",
@@ -79620,5 +79620,40 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796267233,
+        "url": "https://go.vansh.nyc/1PM",
+        "locations": [
+            "Palo Alto, CA",
+            "Irvine, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rivian and Volkswagen Group Technologies",
+        "title": "Software Engineer Intern, Connected Systems",
+        "source": "vanshb03",
+        "id": "daa1afa4-3e81-48ff-8786-1111ec6928d4",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796267233,
+        "url": "https://go.vansh.nyc/1PN",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "GoFundMe",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "1517cccc-6bdf-49db-a370-b25502e4210b",
+        "date_posted": 1796261089,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
