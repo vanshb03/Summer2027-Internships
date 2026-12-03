@@ -67575,13 +67575,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794949865,
+        "date_updated": 1796323255,
         "url": "https://go.vansh.nyc/1Bs",
         "locations": [
             "Chanhassen, MN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineer Intern, Real Time Aviation Data",
         "source": "vanshb03",
@@ -77179,13 +77179,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1796085478,
+        "date_updated": 1796323255,
         "url": "https://go.vansh.nyc/1N7",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zynga",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -77196,13 +77196,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796085478,
+        "date_updated": 1796323255,
         "url": "https://go.vansh.nyc/1N8",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zynga",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -81299,6 +81299,74 @@
         "source": "vanshb03",
         "id": "f799cc9a-2bbe-4624-b004-038ed3fd2f10",
         "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796322943,
+        "url": "https://go.vansh.nyc/1Ru",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trane Technologies",
+        "title": "BrainBox AI Intern",
+        "source": "vanshb03",
+        "id": "699bc15d-f586-4016-8e15-98c07b7eb9ab",
+        "date_posted": 1796157487,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796322946,
+        "url": "https://go.vansh.nyc/1Rv",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Texas Capital Bank",
+        "title": "Technology Intern",
+        "source": "vanshb03",
+        "id": "1e2fba72-5e4e-4fcf-a0aa-cb584048990f",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796323127,
+        "url": "https://go.vansh.nyc/1Rw",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Los Alamos National Laboratory",
+        "title": "Earth System Modeling and Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "642fb1aa-e246-400c-bdfe-bcdb32c9f365",
+        "date_posted": 1796321228,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796323202,
+        "url": "https://go.vansh.nyc/1Rx",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CARIAD",
+        "title": "Engineer I Intern, VLA Data",
+        "source": "vanshb03",
+        "id": "3ba8125e-0393-479c-ad7a-269b541fd8bc",
+        "date_posted": 1796319965,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
