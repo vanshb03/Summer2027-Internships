@@ -11425,13 +11425,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792370268,
+        "date_updated": 1796337586,
         "url": "https://go.vansh.nyc/aV",
         "locations": [
             "Somerville, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "AgZen",
         "title": "Software Engineer Co-op",
         "source": "vanshb03",
@@ -52708,13 +52708,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793975933,
+        "date_updated": 1796337586,
         "url": "https://go.vansh.nyc/1kb",
         "locations": [
             "Niles, IL"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Shure",
         "title": "Application Software Development Intern",
         "source": "vanshb03",
@@ -81537,6 +81537,40 @@
         "source": "vanshb03",
         "id": "00d2bb5e-bfce-454a-a7b3-a2f64f2cbe25",
         "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796337364,
+        "url": "https://go.vansh.nyc/1RJ",
+        "locations": [
+            "Corvallis, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "HP Inc.",
+        "title": "Software and Engineering Intern, Imaging and Print",
+        "source": "vanshb03",
+        "id": "e05cd531-c4a3-4392-ae18-e8589783eb01",
+        "date_posted": 1794528000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796337368,
+        "url": "https://go.vansh.nyc/1RK",
+        "locations": [
+            "Bohemia, NY"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "GE Aerospace",
+        "title": "Digital Systems Engineering Intern",
+        "source": "vanshb03",
+        "id": "a2126184-9b7c-40cf-9c00-f5c6648c6d17",
+        "date_posted": 1794579659,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
