@@ -81574,5 +81574,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796339135,
+        "url": "https://go.vansh.nyc/1RL",
+        "locations": [
+            "Arlington, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CrowdStrike",
+        "title": "Intelligence Launch Intern",
+        "source": "vanshb03",
+        "id": "ffc27658-3a40-448c-8dbc-8abb6027664c",
+        "date_posted": 1794661631,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796339147,
+        "url": "https://go.vansh.nyc/1RM",
+        "locations": [
+            "Appleton, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Illinois Tool Works",
+        "title": "Software Engineering Intern, PWS",
+        "source": "vanshb03",
+        "id": "48cbcde8-167c-4936-bb5a-47843a045c18",
+        "date_posted": 1795176601,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
