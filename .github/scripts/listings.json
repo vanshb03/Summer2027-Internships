@@ -71832,13 +71832,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795449983,
+        "date_updated": 1796321379,
         "url": "https://go.vansh.nyc/1GQ",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "CesiumAstro",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
