@@ -81438,5 +81438,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796330469,
+        "url": "https://go.vansh.nyc/1RC",
+        "locations": [
+            "Harrisburg, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "JPL",
+        "title": "Interactive / Web Development Intern",
+        "source": "vanshb03",
+        "id": "b418565b-09dc-4f88-b603-e00a502892f6",
+        "date_posted": 1796330391,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
