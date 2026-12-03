@@ -10926,13 +10926,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1796310625,
         "url": "https://go.vansh.nyc/as",
         "locations": [
             "Des Moines, IA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wellmark",
         "title": "Software Engineer Intern, Technology Health Plan",
         "source": "vanshb03",
@@ -15738,13 +15738,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792717232,
+        "date_updated": 1796310625,
         "url": "https://go.vansh.nyc/eX",
         "locations": [
             "Cincinnati, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Western & Southern Financial Group",
         "title": "Enterprise Architecture Information Technology Intern",
         "source": "vanshb03",
@@ -60790,13 +60790,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375106,
+        "date_updated": 1796310625,
         "url": "https://go.vansh.nyc/1t6",
         "locations": [
             "Cary, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Epic Games",
         "title": "Engine Programmer Intern",
         "source": "vanshb03",
@@ -61184,13 +61184,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1796310625,
         "url": "https://go.vansh.nyc/1tt",
         "locations": [
             "Des Moines, IA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wellmark",
         "title": "Software Engineer Intern - Technology Healthcare Innovation",
         "source": "vanshb03",
@@ -81111,6 +81111,92 @@
         "source": "vanshb03",
         "id": "b8346cdc-5cbc-467d-8205-5b4420ef4bba",
         "date_posted": 1793404800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796310335,
+        "url": "https://go.vansh.nyc/1Ri",
+        "locations": [
+            "Sidney, OH",
+            "St. Louis, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Copeland",
+        "title": "Information Technology Intern",
+        "source": "vanshb03",
+        "id": "0ccb4caa-469c-410c-9565-7ed8c99d163b",
+        "date_posted": 1793671738,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796310353,
+        "url": "https://go.vansh.nyc/1Rj",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "FOX",
+        "title": "Technology Intern",
+        "source": "vanshb03",
+        "id": "65e50631-69fe-4ff2-bce9-aaa986ed19ad",
+        "date_posted": 1793689544,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796310356,
+        "url": "https://go.vansh.nyc/1Rk",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Midland States Bank",
+        "title": "Service Center Engineer Intern, I.A.M.",
+        "source": "vanshb03",
+        "id": "6a79ddd2-f9e9-4a3f-b75b-2fc01341dcd2",
+        "date_posted": 1793664000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796310368,
+        "url": "https://go.vansh.nyc/1Rl",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KLA",
+        "title": "Applications Engineering Intern",
+        "source": "vanshb03",
+        "id": "a18e2807-24b5-4383-b988-ca1a3a01362d",
+        "date_posted": 1793750400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796310560,
+        "url": "https://go.vansh.nyc/1Rm",
+        "locations": [
+            "Niles, IL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Shure",
+        "title": "Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "b21b8b21-b908-4fd9-a9b0-bee7b5280c83",
+        "date_posted": 1796310479,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
