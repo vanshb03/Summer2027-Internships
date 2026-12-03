@@ -39293,13 +39293,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796332404,
         "url": "https://go.vansh.nyc/133",
         "locations": [
             "Jacksonville, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intercontinental Exchange",
         "title": "Software Developer Intern",
         "source": "vanshb03",
@@ -40949,13 +40949,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793526799,
+        "date_updated": 1796332404,
         "url": "https://go.vansh.nyc/17r",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Amazon",
         "title": "Software Development Engineer Intern, Robotics",
         "source": "vanshb03",
@@ -68607,7 +68607,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795112042,
+        "date_updated": 1796332404,
         "url": "https://go.vansh.nyc/1CU",
         "locations": [
             "Reston, VA",
@@ -68615,7 +68615,7 @@
             "United States"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Scout Space",
         "title": "Embedded Firmware Engineering Intern",
         "source": "vanshb03",
@@ -73730,13 +73730,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795620940,
+        "date_updated": 1796332404,
         "url": "https://go.vansh.nyc/1Ja",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Noblis",
         "title": "AI/ML Research Intern",
         "source": "vanshb03",
@@ -81452,6 +81452,40 @@
         "source": "vanshb03",
         "id": "b418565b-09dc-4f88-b603-e00a502892f6",
         "date_posted": 1796330391,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796332210,
+        "url": "https://go.vansh.nyc/1RE",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Vertiv",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "7ce10688-d82f-498c-8432-a59160bab8d9",
+        "date_posted": 1796256610,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796332310,
+        "url": "https://go.vansh.nyc/1RF",
+        "locations": [
+            "Eden Prairie, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "STARKEY DE M\u00c9XICO S.A. DE C.V.",
+        "title": "Systems Engineering Intern",
+        "source": "vanshb03",
+        "id": "33f23b81-fa5c-453b-afc8-a627ef11b06a",
+        "date_posted": 1796332238,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
