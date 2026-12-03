@@ -68006,13 +68006,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794982223,
+        "date_updated": 1796278149,
         "url": "https://go.vansh.nyc/1C6",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Airbnb",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -79669,6 +79669,23 @@
         "source": "vanshb03",
         "id": "aa6eead8-a064-4025-a935-a0c72f9180c3",
         "date_posted": 1796260028,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796278068,
+        "url": "https://go.vansh.nyc/1PP",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "General Dynamics Mission Systems, Inc.",
+        "title": "Data Engineering and Analytics Intern",
+        "source": "vanshb03",
+        "id": "5008097b-8acc-4797-be53-34312f250b20",
+        "date_posted": 1796277992,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
