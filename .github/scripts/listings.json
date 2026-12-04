@@ -25045,13 +25045,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1796415045,
         "url": "https://go.vansh.nyc/IM",
         "locations": [
             "Calgary, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TRC Companies",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -68711,13 +68711,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795119187,
+        "date_updated": 1796415045,
         "url": "https://go.vansh.nyc/1D2",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "DocuSign",
         "title": "Product Data Science Intern",
         "source": "vanshb03",
