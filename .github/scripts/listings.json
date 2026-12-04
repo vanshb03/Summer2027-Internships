@@ -40115,13 +40115,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793505966,
+        "date_updated": 1796395235,
         "url": "https://go.vansh.nyc/13W",
         "locations": [
             "Fairport, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Keenfinity",
         "title": "Software Test Automation Co-op",
         "source": "vanshb03",
@@ -50924,13 +50924,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793873370,
+        "date_updated": 1796395235,
         "url": "https://go.vansh.nyc/1i4",
         "locations": [
             "Pittsburgh, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Innovative Systems",
         "title": "Software Engineering Co-op",
         "source": "vanshb03",
@@ -55490,13 +55490,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794200789,
+        "date_updated": 1796395235,
         "url": "https://go.vansh.nyc/1nn",
         "locations": [
             "Louisville, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Data Scientist Intern",
         "source": "vanshb03",
@@ -71337,13 +71337,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795251923,
+        "date_updated": 1796395235,
         "url": "https://go.vansh.nyc/1G9",
         "locations": [
             "Cleveland, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nottingham Spirk",
         "title": "Firmware Co-op",
         "source": "vanshb03",
