@@ -153,7 +153,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | ML Research Intern, Reconstruction | Toronto, Canada | <a href="https://go.vansh.nyc/1rl?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 10 |
 | NVIDIA | Performance Engineering Intern, Platform Performance and Power | Santa Clara, CA | <a href="https://go.vansh.nyc/1sd?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 10 |
 | Mantlebio | Computational Biology Research Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1qV?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 10 |
-| Magnet Forensics | Information Security Analyst Co-op | Waterloo, Canada</br>Ottawa, Canada | <a href="https://go.vansh.nyc/1se?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 10 |
 | Gastronomous Technologies | Full Stack Developer Co-op | Oakville, Canada | <a href="https://go.vansh.nyc/1vb?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 10 |
 | ↳ | Embedded Software Engineer Co-op | Oakville, Canada | <a href="https://go.vansh.nyc/1vc?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 10 |
 | Firefly Aerospace | Software Engineering Intern 🇺🇸 | Cedar Park, TX | <a href="https://go.vansh.nyc/1x0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 10 |
@@ -524,6 +523,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Optimum (Altice USA) | QA Automation Engineering Intern | Bethpage, NY | 🔒 | Nov 10 |
 | ↳ | Cloud Platform Engineering Intern | Bethpage, NY | 🔒 | Nov 10 |
 | ↳ | DevOps Toolchain Intern | Bethpage, NY | 🔒 | Nov 10 |
+| Magnet Forensics | Information Security Analyst Co-op | Waterloo, Canada</br>Ottawa, Canada | 🔒 | Nov 10 |
 | Hitachi | DevOps Analyst Intern | Toronto, Canada | 🔒 | Nov 10 |
 | Formlabs | Desktop Software Intern | Somerville, MA | 🔒 | Nov 10 |
 | Amgen | Undergraduate Software Engineer Co-op, Large Molecule Discovery Technology | Burnaby, Canada | 🔒 | Nov 10 |
