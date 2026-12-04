@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| WSP | Web Developer Intern | Vancouver, Canada | <a href="https://go.vansh.nyc/1RY?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | Mill | Data Infrastructure Intern 🛂 | San Bruno, CA | <a href="https://go.vansh.nyc/1Ry?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | TMEIC Corporation Americas | Applications, AI and Machine Learning Intern | Roanoke, VA | <a href="https://go.vansh.nyc/1Pr?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | SK hynix memory solutions America Inc. | ECC Design Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/1PL?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
