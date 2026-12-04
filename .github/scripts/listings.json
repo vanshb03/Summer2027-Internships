@@ -82297,5 +82297,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796427439,
+        "url": "https://go.vansh.nyc/1SC",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "McKinstry",
+        "title": "Software Development Intern, AI",
+        "source": "vanshb03",
+        "id": "648243e0-bf54-4678-bd22-22cc532b38a8",
+        "date_posted": 1796426657,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796427439,
+        "url": "https://go.vansh.nyc/1SD",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "McKinstry",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "02a422f0-4574-4b42-b600-9989cc30150f",
+        "date_posted": 1796426657,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796427478,
+        "url": "https://go.vansh.nyc/1SE",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
+        "source": "vanshb03",
+        "id": "7b037d74-b142-4429-ab23-dd038c7315f4",
+        "date_posted": 1796406300,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
