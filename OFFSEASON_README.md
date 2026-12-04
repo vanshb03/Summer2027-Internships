@@ -89,7 +89,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | GrayMatter Robotics | Robotics Engineering Intern, Systems & Applications | Carson, CA | <a href="https://go.vansh.nyc/1QT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
 | Southern Farm Bureau Life Insurance | Cyber Security Co-op | Jackson, MS | <a href="https://go.vansh.nyc/1G0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | ↳ | Applications Development Co-op | Jackson, MS | <a href="https://go.vansh.nyc/1Fv?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
-| Nottingham Spirk | Firmware Co-op | Cleveland, OH | <a href="https://go.vansh.nyc/1G9?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | Milliman | AI Product Engineer Intern | Brookfield, WI</br>Chicago, IL | <a href="https://go.vansh.nyc/1Fz?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | Mawer Investment Management | AI Engineer Student Intern | Calgary, Canada | <a href="https://go.vansh.nyc/1FQ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | ↳ | AI Orchestrator Student Intern | Calgary, Canada | <a href="https://go.vansh.nyc/1FR?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
@@ -425,7 +424,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Greenheck Group | Application Developer Co-op | Schofield, WI | <a href="https://go.vansh.nyc/Jy?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 24 |
 | Radiance Technologies | Software Engineer Intern | Dayton, OH | <a href="https://go.vansh.nyc/Ju?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 23 |
 | Keenfinity | Embedded Firmware Engineer Co-op | Fairport, NY | <a href="https://go.vansh.nyc/17B?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 23 |
-| ↳ | Software Test Automation Co-op | Fairport, NY | <a href="https://go.vansh.nyc/13W?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 23 |
 | Astranis | FPGA Intern | San Francisco, CA | <a href="https://go.vansh.nyc/Jv?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 23 |
 | Astranis | Flight Software Intern | San Francisco, CA | <a href="https://go.vansh.nyc/Jn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 22 |
 | Rivian | Software Engineer Co-op, Design Automation | Palo Alto, CA | <a href="https://go.vansh.nyc/Ja?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 21 |
@@ -491,6 +489,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Hitachi | Data and Business Intelligence Analyst Intern | Toronto, Canada | 🔒 | Nov 24 |
 | Kinaxis | Data Foundations Intern, Data & Analytics | Ottawa, Canada</br>Remote</br>Canada | 🔒 | Nov 23 |
 | CesiumAstro | Software Engineering Intern 🇺🇸 | Austin, TX | 🔒 | Nov 22 |
+| Nottingham Spirk | Firmware Co-op | Cleveland, OH | 🔒 | Nov 20 |
 | Lumentum | AI Engineer Co-op | Ottawa, Canada | 🔒 | Nov 20 |
 | Loblaw Companies | Software Development Co-op | Toronto, Canada | 🔒 | Nov 20 |
 | AON3D | Software Developer Intern | Montreal, Canada | 🔒 | Nov 20 |
@@ -844,6 +843,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Moment Energy | Data Scientist Co-op | Surrey, Canada | 🔒 | Sep 25 |
 | First Solar (US) | Data Analytics Intern | Perrysburg, OH | 🔒 | Sep 25 |
 | ↳ | Data Engineering Intern | Perrysburg, OH | 🔒 | Sep 25 |
+| Keenfinity | Software Test Automation Co-op | Fairport, NY | 🔒 | Sep 23 |
 | GE Aerospace | Data Science Co-op, Flight Analytics Platform | Austin, TX | 🔒 | Sep 20 |
 | Ciena | Client Co-op, ASIC IP | Rochester, NY | 🔒 | Sep 20 |
 | Together AI | Research Intern, Model Shaping | San Francisco, CA | 🔒 | Sep 18 |
