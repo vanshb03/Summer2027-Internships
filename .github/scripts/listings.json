@@ -13363,13 +13363,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792535307,
+        "date_updated": 1796416921,
         "url": "https://go.vansh.nyc/cK",
         "locations": [
             "Santa Clara, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Keysight Technologies",
         "title": "Software Engineer Intern, R&D",
         "source": "vanshb03",
@@ -17009,13 +17009,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792731778,
+        "date_updated": 1796416921,
         "url": "https://go.vansh.nyc/g8",
         "locations": [
             "North Reading, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Amazon",
         "title": "Embedded Firmware Co-op, Amazon Robotics",
         "source": "vanshb03",
@@ -82105,5 +82105,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796416827,
+        "url": "https://go.vansh.nyc/1So",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "University of South Florida",
+        "title": "IAE Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "c58004bb-7308-45e0-8ae1-bf76fb32985b",
+        "date_posted": 1794268800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
