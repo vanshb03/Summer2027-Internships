@@ -81984,5 +81984,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796402355,
+        "url": "https://go.vansh.nyc/1Sg",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "I 3 Corps",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "8f0bd390-d6a5-40bb-b59a-8abff2f4e536",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
