@@ -67768,13 +67768,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794960346,
+        "date_updated": 1796422283,
         "url": "https://go.vansh.nyc/1BI",
         "locations": [
             "Johnston, IA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lean TECHniques",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -82208,6 +82208,41 @@
         "source": "vanshb03",
         "id": "a4b1d9d0-89e9-45db-9a9c-d3cf7b21bbd8",
         "date_posted": 1796418418,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796422202,
+        "url": "https://go.vansh.nyc/1Sx",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chicago White Sox",
+        "title": "Research & Development Intern",
+        "source": "vanshb03",
+        "id": "48ba02c9-e72c-406d-8097-6b24b6c26a43",
+        "date_posted": 1796298641,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796422202,
+        "url": "https://go.vansh.nyc/1Sy",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rescale",
+        "title": "Software Engineer Intern, AI",
+        "source": "vanshb03",
+        "id": "125d3330-55a1-4b8f-b87f-b568b9bd9b97",
+        "date_posted": 1796342400,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
