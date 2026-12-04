@@ -34885,13 +34885,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793212558,
+        "date_updated": 1796413317,
         "url": "https://go.vansh.nyc/XL",
         "locations": [
             "Washington, DC"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "The Nuclear Company",
         "title": "Security Engineer Intern",
         "source": "vanshb03",
@@ -82017,6 +82017,91 @@
         "source": "vanshb03",
         "id": "5afefb2f-9f81-44e6-a7f8-21b01f6e8e27",
         "date_posted": 1796411281,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796412958,
+        "url": "https://go.vansh.nyc/1Si",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Integration Innovation (i3)",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "6b6f3783-758b-48b5-8644-a783895858af",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796412958,
+        "url": "https://go.vansh.nyc/1Sj",
+        "locations": [
+            "Ashburn, VA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Visa",
+        "title": "Associate Cybersecurity Engineer Intern",
+        "source": "vanshb03",
+        "id": "cef5ad86-d58b-4934-8760-63584a0aac32",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796412958,
+        "url": "https://go.vansh.nyc/1Sk",
+        "locations": [
+            "Little Rock, AR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Arkansas Blue Cross",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "1cbfcec9-673c-479d-a43d-50b2d213cb6e",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796412958,
+        "url": "https://go.vansh.nyc/1Sl",
+        "locations": [
+            "Little Rock, AR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Arkansas Blue Cross",
+        "title": "Data Integration Developer Intern",
+        "source": "vanshb03",
+        "id": "37b0d4d6-721e-4e47-b7c6-d33d3adb046d",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796412958,
+        "url": "https://go.vansh.nyc/1Sm",
+        "locations": [
+            "Little Rock, AR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Arkansas Blue Cross",
+        "title": "Enterprise System Team Developer Intern",
+        "source": "vanshb03",
+        "id": "e4b38071-d5e3-49bc-a96b-15375363d2d9",
+        "date_posted": 1796342400,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
