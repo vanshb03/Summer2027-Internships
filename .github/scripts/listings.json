@@ -50177,13 +50177,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793835375,
+        "date_updated": 1796364615,
         "url": "https://go.vansh.nyc/1hc",
         "locations": [
             "Irving, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "GM Financial",
         "title": "Cloud Engineer Intern",
         "source": "vanshb03",
@@ -79433,13 +79433,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796256421,
+        "date_updated": 1796364615,
         "url": "https://go.vansh.nyc/1Pz",
         "locations": [
             "Santa Clara, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Qualitest",
         "title": "AI & Data Center of Excellence Intern",
         "source": "vanshb03",
@@ -81782,13 +81782,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796342872,
+        "date_updated": 1796364615,
         "url": "https://go.vansh.nyc/1RY",
         "locations": [
             "Vancouver, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "WSP",
         "title": "Web Developer Intern",
         "source": "vanshb03",
