@@ -74059,13 +74059,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795641435,
+        "date_updated": 1796418680,
         "url": "https://go.vansh.nyc/1Jw",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cantor Fitzgerald",
         "title": "Technology Intern, Development",
         "source": "vanshb03",
@@ -74454,13 +74454,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795659457,
+        "date_updated": 1796418680,
         "url": "https://go.vansh.nyc/1K2",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cantor Fitzgerald",
         "title": "Technology Infrastructure & Automation Intern",
         "source": "vanshb03",
@@ -82122,5 +82122,60 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796418537,
+        "url": "https://go.vansh.nyc/1Sp",
+        "locations": [
+            "Atlanta, GA",
+            "Boston, MA",
+            "Cincinnati, OH",
+            "Dayton, OH",
+            "Fredericksburg, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Cryptic Vector",
+        "title": "Cyber Engineering Intern",
+        "source": "vanshb03",
+        "id": "e323a013-0fb3-4b74-a693-e27f93b48ba7",
+        "date_posted": 1796151324,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796418537,
+        "url": "https://go.vansh.nyc/1Sq",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Colorfuel",
+        "title": "Software Developer Intern",
+        "source": "vanshb03",
+        "id": "499ec492-4f55-461e-98e8-cb50d5679120",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796418537,
+        "url": "https://go.vansh.nyc/1Sr",
+        "locations": [
+            "Wilmington, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ATSG",
+        "title": "Cybersecurity Intern, ATG",
+        "source": "vanshb03",
+        "id": "94842cdb-1dd4-434e-a1ac-632a830b3d28",
+        "date_posted": 1796418418,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
