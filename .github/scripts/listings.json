@@ -81797,5 +81797,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796344793,
+        "url": "https://go.vansh.nyc/1S0",
+        "locations": [
+            "Marlborough, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "Research and Development Intern",
+        "source": "vanshb03",
+        "id": "e176546c-47c2-4401-ba5b-42c91f4679ef",
+        "date_posted": 1796342230,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796344955,
+        "url": "https://go.vansh.nyc/1S1",
+        "locations": [
+            "Mukilteo, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pacific Defense",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "758ede4c-6c65-47e0-b31d-9a21138f7419",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
