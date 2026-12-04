@@ -31513,13 +31513,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793033120,
+        "date_updated": 1796409642,
         "url": "https://go.vansh.nyc/Sl",
         "locations": [
             "South San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zipline",
         "title": "Software Systems Validation Intern",
         "source": "vanshb03",
