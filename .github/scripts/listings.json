@@ -82246,5 +82246,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796423967,
+        "url": "https://go.vansh.nyc/1Sz",
+        "locations": [
+            "Niles, IL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Reyes Beverage Group",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "b1028269-fbd4-477a-93b1-d96a82054a2f",
+        "date_posted": 1796422086,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796423967,
+        "url": "https://go.vansh.nyc/1SA",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Reyes Beverage Group",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "3a54dabe-5732-4c1c-8123-e7332e108dd9",
+        "date_posted": 1796422086,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796423967,
+        "url": "https://go.vansh.nyc/1SB",
+        "locations": [
+            "Denver, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lux Aeterna",
+        "title": "Software Engineering Intern, Ground & Operations",
+        "source": "vanshb03",
+        "id": "570df400-fa24-4f61-a1fa-1e33a8a4d6e3",
+        "date_posted": 1796423860,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
