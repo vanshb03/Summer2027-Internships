@@ -63038,13 +63038,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794470729,
+        "date_updated": 1796357425,
         "url": "https://go.vansh.nyc/1wb",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nasdaq",
         "title": "Back End Software Developer Co-op",
         "source": "vanshb03",
