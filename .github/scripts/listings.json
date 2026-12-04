@@ -17180,13 +17180,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792731778,
+        "date_updated": 1796398896,
         "url": "https://go.vansh.nyc/gi",
         "locations": [
             "Overland Park, KS"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Propio",
         "title": "Product Manager Intern",
         "source": "vanshb03",
@@ -60012,14 +60012,14 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1794352087,
+        "date_updated": 1796398896,
         "url": "https://go.vansh.nyc/1se",
         "locations": [
             "Waterloo, Canada",
             "Ottawa, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Magnet Forensics",
         "title": "Information Security Analyst Co-op",
         "source": "vanshb03",
@@ -68643,13 +68643,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795113792,
+        "date_updated": 1796398896,
         "url": "https://go.vansh.nyc/1CW",
         "locations": [
             "Beaverton, OR"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Ralliant",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -81947,6 +81947,23 @@
         "source": "vanshb03",
         "id": "0f087466-ae81-4864-b093-1cc537b30262",
         "date_posted": 1796227667,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796398633,
+        "url": "https://go.vansh.nyc/1Se",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chick-fil-A",
+        "title": "Digital Transformation and Technology Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "5b10f4e7-60ad-42f0-b897-03f0ca231d1e",
+        "date_posted": 1796397965,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
