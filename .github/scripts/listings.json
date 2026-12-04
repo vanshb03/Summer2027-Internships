@@ -74059,13 +74059,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795641435,
+        "date_updated": 1796420457,
         "url": "https://go.vansh.nyc/1Jw",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cantor Fitzgerald",
         "title": "Technology Intern, Development",
         "source": "vanshb03",
@@ -74454,13 +74454,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795659457,
+        "date_updated": 1796420457,
         "url": "https://go.vansh.nyc/1K2",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cantor Fitzgerald",
         "title": "Technology Infrastructure & Automation Intern",
         "source": "vanshb03",
@@ -82122,5 +82122,94 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796420397,
+        "url": "https://go.vansh.nyc/1Ss",
+        "locations": [
+            "Atlanta, GA",
+            "Boston, MA",
+            "Cincinnati, OH",
+            "Dayton, OH",
+            "Fredericksburg, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Cryptic Vector",
+        "title": "Cyber Engineering Intern",
+        "source": "vanshb03",
+        "id": "799527ac-5db8-4564-adc4-dcc827c0c4a9",
+        "date_posted": 1796232879,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796420397,
+        "url": "https://go.vansh.nyc/1St",
+        "locations": [
+            "Superior Charter Township, MI"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Hyundai Motor Company",
+        "title": "Mobile App Validation Intern",
+        "source": "vanshb03",
+        "id": "a4fc528d-504f-4499-b069-095994574f2e",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796420397,
+        "url": "https://go.vansh.nyc/1Su",
+        "locations": [
+            "Windsor, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tolmar",
+        "title": "MF Data Analytics and Digital Transformation Intern",
+        "source": "vanshb03",
+        "id": "b231050e-c3ca-475e-8d13-89e11f262a0f",
+        "date_posted": 1796322576,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796420397,
+        "url": "https://go.vansh.nyc/1Sv",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Colorfuel",
+        "title": "Software Developer Intern",
+        "source": "vanshb03",
+        "id": "99c96886-dd1d-429c-abed-5020ace3dcd4",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796420397,
+        "url": "https://go.vansh.nyc/1Sw",
+        "locations": [
+            "Wilmington, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ATSG",
+        "title": "Cybersecurity Intern, ATG",
+        "source": "vanshb03",
+        "id": "a4b1d9d0-89e9-45db-9a9c-d3cf7b21bbd8",
+        "date_posted": 1796418418,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
