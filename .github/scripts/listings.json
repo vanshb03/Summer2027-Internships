@@ -71286,13 +71286,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795234616,
+        "date_updated": 1796368185,
         "url": "https://go.vansh.nyc/1G6",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "Spatial Computing Intern",
         "source": "vanshb03",
