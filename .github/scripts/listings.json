@@ -80241,13 +80241,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796285141,
+        "date_updated": 1796361065,
         "url": "https://go.vansh.nyc/1Qr",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DP World",
         "title": "AI & Analytics Intern, Talent Management",
         "source": "vanshb03",
