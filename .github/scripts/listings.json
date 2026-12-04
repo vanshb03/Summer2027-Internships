@@ -81933,5 +81933,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796385946,
+        "url": "https://go.vansh.nyc/1Sc",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Relex Solutions",
+        "title": "Technical Analyst Intern",
+        "source": "vanshb03",
+        "id": "0f087466-ae81-4864-b093-1cc537b30262",
+        "date_posted": 1796227667,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
