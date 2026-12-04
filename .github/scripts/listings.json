@@ -81746,5 +81746,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796342849,
+        "url": "https://go.vansh.nyc/1RW",
+        "locations": [
+            "Mukilteo, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pacific Defense",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "afeb4bca-5484-4341-8de5-3d3451917a88",
+        "date_posted": 1796337687,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796342872,
+        "url": "https://go.vansh.nyc/1RX",
+        "locations": [
+            "Milford, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Waters",
+        "title": "IT Intern, AI Center of Excellence",
+        "source": "vanshb03",
+        "id": "c6db50ba-3e20-484a-a89b-6f514813cbe9",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796342872,
+        "url": "https://go.vansh.nyc/1RY",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "WSP",
+        "title": "Web Developer Intern",
+        "source": "vanshb03",
+        "id": "e1d21e44-d758-44b5-8186-17bb2cae4bf9",
+        "date_posted": 1796341333,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
