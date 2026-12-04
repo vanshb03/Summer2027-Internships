@@ -3027,13 +3027,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1779501433,
+        "date_updated": 1796411474,
         "url": "https://go.vansh.nyc/35",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Aquatic Capital",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -31598,13 +31598,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793033120,
+        "date_updated": 1796411474,
         "url": "https://go.vansh.nyc/Sq",
         "locations": [
             "Bloomington, MN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Seagate Technology",
         "title": "Software and Data Analytics Development Intern, AFM",
         "source": "vanshb03",
@@ -31615,13 +31615,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793033120,
+        "date_updated": 1796411474,
         "url": "https://go.vansh.nyc/Sr",
         "locations": [
             "Bloomington, MN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Seagate Technology",
         "title": "Machine Learning for Corporate Strategy Intern",
         "source": "vanshb03",
@@ -31632,13 +31632,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793033120,
+        "date_updated": 1796411474,
         "url": "https://go.vansh.nyc/Ss",
         "locations": [
             "Longmont, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Seagate Technology",
         "title": "Embedded Software Engineer Intern",
         "source": "vanshb03",
@@ -81998,6 +81998,25 @@
         "source": "vanshb03",
         "id": "8f0bd390-d6a5-40bb-b59a-8abff2f4e536",
         "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796411391,
+        "url": "https://go.vansh.nyc/1Sh",
+        "locations": [
+            "San Francisco, CA",
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capcom",
+        "title": "Data Science & Business Analytics Intern",
+        "source": "vanshb03",
+        "id": "5afefb2f-9f81-44e6-a7f8-21b01f6e8e27",
+        "date_posted": 1796411281,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
