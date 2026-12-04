@@ -79244,7 +79244,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796247516,
+        "date_updated": 1796400667,
         "url": "https://go.vansh.nyc/1Pm",
         "locations": [
             "Atlanta, GA",
@@ -79252,7 +79252,7 @@
             "United States"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "PrizePicks",
         "title": "Data Science Intern",
         "source": "vanshb03",
@@ -81202,13 +81202,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796313968,
+        "date_updated": 1796400667,
         "url": "https://go.vansh.nyc/1Ro",
         "locations": [
             "Albuquerque, NM"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Space Dynamics Laboratory",
         "title": "Applied Scientific AI and Machine Learning Intern",
         "source": "vanshb03",
@@ -81964,6 +81964,23 @@
         "source": "vanshb03",
         "id": "5b10f4e7-60ad-42f0-b897-03f0ca231d1e",
         "date_posted": 1796397965,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796400491,
+        "url": "https://go.vansh.nyc/1Sf",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chick-fil-A",
+        "title": "Digital Transformation & Technology Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "7b5cde4d-2fe6-42ff-af77-f871d8c25662",
+        "date_posted": 1796400404,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
