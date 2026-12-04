@@ -42468,13 +42468,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793538336,
+        "date_updated": 1796406009,
         "url": "https://go.vansh.nyc/18S",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Sycamore",
         "title": "Member of Technical Staff Intern",
         "source": "vanshb03",
