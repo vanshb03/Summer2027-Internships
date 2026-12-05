@@ -82485,5 +82485,142 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796430932,
+        "url": "https://go.vansh.nyc/1ST",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DLH Corporation",
+        "title": "AI & Technology Support Intern",
+        "source": "vanshb03",
+        "id": "735b631a-63df-483c-a4e4-2f3269aab08b",
+        "date_posted": 1796408233,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796430932,
+        "url": "https://go.vansh.nyc/1SU",
+        "locations": [
+            "Tualatin, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teradyne",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "70db6464-de61-45b6-862e-fda3e027ecde",
+        "date_posted": 1796317032,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796430933,
+        "url": "https://go.vansh.nyc/1SV",
+        "locations": [
+            "Stamford, CT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "W J Deutsch & Sons",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "0162316e-f835-410c-9598-01a38e2057ae",
+        "date_posted": 1796308409,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796430933,
+        "url": "https://go.vansh.nyc/1SW",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teza Technologies",
+        "title": "Quantitative Research Intern",
+        "source": "vanshb03",
+        "id": "2ca307b1-217e-4d30-ad4c-71905d29b9de",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796431020,
+        "url": "https://go.vansh.nyc/1SX",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TerraPower",
+        "title": "AI Developer Intern, HR Technology and Workforce Intelligence",
+        "source": "vanshb03",
+        "id": "ea0741b4-f46e-4660-b74d-4d41fc44ac42",
+        "date_posted": 1796419292,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796431020,
+        "url": "https://go.vansh.nyc/1SY",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TerraPower",
+        "title": "Digital Twin Developer Intern",
+        "source": "vanshb03",
+        "id": "c9d1afa9-6e31-4915-abf7-4c2d0ae46c3b",
+        "date_posted": 1796421579,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796431043,
+        "url": "https://go.vansh.nyc/1SZ",
+        "locations": [
+            "Charlotte, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Skanska",
+        "title": "Data Intern",
+        "source": "vanshb03",
+        "id": "befc849d-cf9f-49da-aa4f-74d9606cc977",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796431043,
+        "url": "https://go.vansh.nyc/1T0",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TerraPower",
+        "title": "AI Developer Intern, Finance",
+        "source": "vanshb03",
+        "id": "332e25c7-22e5-43ab-96ce-41d06b7e6c0e",
+        "date_posted": 1796420948,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
