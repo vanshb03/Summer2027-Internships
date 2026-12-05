@@ -82707,5 +82707,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796443523,
+        "url": "https://go.vansh.nyc/1T6",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "North Carolina's Electric Cooperatives",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "0f4de317-1233-42d7-8033-1e6ace6cc4ec",
+        "date_posted": 1796429335,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796443621,
+        "url": "https://go.vansh.nyc/1T7",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "aa3cf5c8-f69f-4450-b101-0f18691bff7f",
+        "date_posted": 1796425833,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
