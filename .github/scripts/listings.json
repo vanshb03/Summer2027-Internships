@@ -82639,5 +82639,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796436452,
+        "url": "https://go.vansh.nyc/1T2",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "e1ccdd9a-f65a-4b43-837e-850e17110ccc",
+        "date_posted": 1796425832,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
