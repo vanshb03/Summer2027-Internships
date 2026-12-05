@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Preference Model | Research Fellow, Alignment & Safety | San Francisco, CA | <a href="https://go.vansh.nyc/1Tb?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | Hammond Power Solutions | Simulation Platform Developer Co-op | Guelph, Canada | <a href="https://go.vansh.nyc/1SO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | ↳ | Software Developer Co-op, AI | Guelph, Canada | <a href="https://go.vansh.nyc/1SP?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | Rescale | Agentic AI Solutions Intern | Remote</br>United States | <a href="https://go.vansh.nyc/1SH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
@@ -71,7 +72,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ABB | Software Intern | Dorval, Canada | <a href="https://go.vansh.nyc/1Kd?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | Vitesco Technologies | Cyber Security Co-op | Deer Park, TX | <a href="https://go.vansh.nyc/1Ko?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | The Home Depot | Product & Engineering Co-op | Atlanta, GA | <a href="https://go.vansh.nyc/1LX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| Super | Data Engineering Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1IL?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | State Street | Software Engineer Intern | Boston, MA | <a href="https://go.vansh.nyc/1LI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | QuEra Computing | Site Reliability Engineer Co-op | Boston, MA | <a href="https://go.vansh.nyc/1If?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | PCL Construction | Cybersecurity Intern | Edmonton, Canada | <a href="https://go.vansh.nyc/1In?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
@@ -485,6 +485,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Ricoh | Software Developer Co-op | Kitchener, Canada | 🔒 | Nov 30 |
 | Wyvern | Data Science Intern | Remote</br>Canada | 🔒 | Nov 26 |
 | Noblis | AI/ML Research Intern | United States | 🔒 | Nov 25 |
+| Super | Data Engineering Intern | Toronto, Canada | 🔒 | Nov 24 |
 | Hitachi | Data and Business Intelligence Analyst Intern | Toronto, Canada | 🔒 | Nov 24 |
 | Kinaxis | Data Foundations Intern, Data & Analytics | Ottawa, Canada</br>Remote</br>Canada | 🔒 | Nov 23 |
 | CesiumAstro | Software Engineering Intern 🇺🇸 | Austin, TX | 🔒 | Nov 22 |
