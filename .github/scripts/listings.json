@@ -82826,5 +82826,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796490406,
+        "url": "https://go.vansh.nyc/1Td",
+        "locations": [
+            "Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Home Depot",
+        "title": "AI Machine Learning Developer Intern",
+        "source": "vanshb03",
+        "id": "e152e38f-0595-4dae-82a0-2a5eef6638b4",
+        "date_posted": 1796428800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
