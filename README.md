@@ -46,6 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Seven Research | Machine Learning Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/1Tc?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 05 |
 | University Corporation for Atmospheric Research | NSF Unidata Student Intern | Boulder, CO | <a href="https://go.vansh.nyc/1T9?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | TerraPower | AI Developer Intern, Finance | Bellevue, WA | <a href="https://go.vansh.nyc/1T0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | ↳ | AI Developer Intern, HR Technology and Workforce Intelligence | Bellevue, WA | <a href="https://go.vansh.nyc/1SX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
