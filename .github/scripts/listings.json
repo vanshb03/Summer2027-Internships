@@ -69191,13 +69191,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795131814,
+        "date_updated": 1796505114,
         "url": "https://go.vansh.nyc/1Dy",
         "locations": [
             "Cary, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "SAS",
         "title": "Cybersecurity Compliance and AI Automation Intern",
         "source": "vanshb03",
@@ -82843,5 +82843,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796505011,
+        "url": "https://go.vansh.nyc/1Te",
+        "locations": [
+            "Niles, IL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Reyes Coca-Cola Bottling",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "e995a2da-41a1-48d2-9ce9-18ca8bda6ec3",
+        "date_posted": 1796388056,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796505011,
+        "url": "https://go.vansh.nyc/1Tf",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Reyes Coca-Cola Bottling",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "2b73542c-f5bc-415d-adb2-fcffe1bdd787",
+        "date_posted": 1796388056,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796505011,
+        "url": "https://go.vansh.nyc/1Tg",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chick-fil-A",
+        "title": "Digital Transformation & Technology Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "8084daef-c83e-4c3a-b3d1-b846bd3ae5b9",
+        "date_posted": 1796395134,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
