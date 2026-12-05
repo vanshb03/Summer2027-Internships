@@ -82297,5 +82297,193 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796429264,
+        "url": "https://go.vansh.nyc/1SH",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rescale",
+        "title": "Agentic AI Solutions Intern",
+        "source": "vanshb03",
+        "id": "ac52a2c8-e472-400f-b22b-df73bcd16a85",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796429264,
+        "url": "https://go.vansh.nyc/1SI",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ambiq",
+        "title": "Verification Engineer Intern",
+        "source": "vanshb03",
+        "id": "7b92d913-9732-400c-9f6c-339db8f768c9",
+        "date_posted": 1796403123,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796429264,
+        "url": "https://go.vansh.nyc/1SJ",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
+        "source": "vanshb03",
+        "id": "bd0264e9-8960-4962-aa03-98da46fda3bf",
+        "date_posted": 1796406300,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796429264,
+        "url": "https://go.vansh.nyc/1SK",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tactile Medical",
+        "title": "Digital Firmware Engineer Intern",
+        "source": "vanshb03",
+        "id": "8bc759b0-3a33-4a47-bfbb-15edb4c58ace",
+        "date_posted": 1796422719,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796429264,
+        "url": "https://go.vansh.nyc/1SL",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "McKinstry",
+        "title": "Software Development Intern, AI",
+        "source": "vanshb03",
+        "id": "deeabf00-f6d2-4c46-9c5e-590061c84544",
+        "date_posted": 1796426657,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796429264,
+        "url": "https://go.vansh.nyc/1SM",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "McKinstry",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "2077f389-a16a-4b67-a4f5-6e1109431066",
+        "date_posted": 1796426657,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796429287,
+        "url": "https://go.vansh.nyc/1SN",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tactile Medical",
+        "title": "Salesforce Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "3cc8c13c-25da-4bdc-b48b-be668a4f9cbb",
+        "date_posted": 1796423443,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796429287,
+        "url": "https://go.vansh.nyc/1SO",
+        "locations": [
+            "Guelph, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hammond Power Solutions",
+        "title": "Simulation Platform Developer Co-op",
+        "source": "vanshb03",
+        "id": "4832b503-b30d-4ee7-a747-1f88598dfc75",
+        "date_posted": 1796428251,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796429287,
+        "url": "https://go.vansh.nyc/1SP",
+        "locations": [
+            "Guelph, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hammond Power Solutions",
+        "title": "Software Developer Co-op, AI",
+        "source": "vanshb03",
+        "id": "3124ddae-abd8-4d9c-8889-d151a03a4f8b",
+        "date_posted": 1796428252,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796429437,
+        "url": "https://go.vansh.nyc/1SQ",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "McKinstry",
+        "title": "AI Software Development Intern",
+        "source": "vanshb03",
+        "id": "0044e35d-1862-40da-a7d1-c57105f5f975",
+        "date_posted": 1796429335,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796429437,
+        "url": "https://go.vansh.nyc/1SR",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "North Carolina's Electric Cooperatives",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "b1511c46-658f-47a1-bbd6-ae7a7a50df58",
+        "date_posted": 1796429335,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
