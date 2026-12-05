@@ -5149,13 +5149,13 @@
         "season": "Fall"
     },
     {
-        "date_updated": 1785180627,
+        "date_updated": 1796440319,
         "url": "https://go.vansh.nyc/53",
         "locations": [
             "Falls Church, VA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Mathtech",
         "title": "Web Application Developer Intern",
         "source": "vanshb03",
@@ -36121,13 +36121,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793297249,
+        "date_updated": 1796440319,
         "url": "https://go.vansh.nyc/Zi",
         "locations": [
             "Greenville, SC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Current Lighting Employee Co",
         "title": "AI Co-op",
         "source": "vanshb03",
@@ -82653,6 +82653,57 @@
         "source": "vanshb03",
         "id": "e1ccdd9a-f65a-4b43-837e-850e17110ccc",
         "date_posted": 1796425832,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796440069,
+        "url": "https://go.vansh.nyc/1T3",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "4b2d1348-494e-466e-b69b-028e54c64512",
+        "date_posted": 1796425833,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796440069,
+        "url": "https://go.vansh.nyc/1T4",
+        "locations": [
+            "Tukwila, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Starfish Space",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f074ceb8-41f2-4a73-ac0d-4c36d3b0a304",
+        "date_posted": 1796428800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796440238,
+        "url": "https://go.vansh.nyc/1T5",
+        "locations": [
+            "Manchester, NH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Air Combat Effectiveness Consulting Group",
+        "title": "AI Application Developer Intern",
+        "source": "vanshb03",
+        "id": "bb6845af-5dcb-4537-adde-6a73b86628ab",
+        "date_posted": 1796342400,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
