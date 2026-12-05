@@ -56743,13 +56743,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794240540,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1oy",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Media Tech: Product & Engineering Intern",
         "source": "vanshb03",
@@ -56777,13 +56777,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1794242234,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1oA",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -56794,13 +56794,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794242234,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1oB",
         "locations": [
             "Universal City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -56811,13 +56811,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794242234,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1oC",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Cybersecurity, Governance & Security Engineering Intern, Media Tech",
         "source": "vanshb03",
@@ -56828,13 +56828,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794242234,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1oD",
         "locations": [
             "Universal City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Data, AI & Machine Learning Intern, Media Tech",
         "source": "vanshb03",
@@ -56845,13 +56845,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794242234,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1oE",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Data, AI & Machine Learning Intern, Media Tech",
         "source": "vanshb03",
@@ -56862,13 +56862,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794242234,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1oF",
         "locations": [
             "Universal City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Product & Engineering Intern, Media Tech",
         "source": "vanshb03",
@@ -57050,13 +57050,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794247714,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1oR",
         "locations": [
             "Indianapolis, IN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Citizens Energy Group",
         "title": "IT Security Intern",
         "source": "vanshb03",
@@ -62554,13 +62554,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794440119,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1vv",
         "locations": [
             "Universal City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "NBCUniversal",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -72924,13 +72924,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795527892,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1I6",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "Infrastructure Data Integration & Risk-Informed Maintenance Pilot Intern",
         "source": "vanshb03",
@@ -73388,13 +73388,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795569270,
+        "date_updated": 1796461940,
         "url": "https://go.vansh.nyc/1IL",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Super",
         "title": "Data Engineering Intern",
         "source": "vanshb03",
@@ -82792,5 +82792,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796461644,
+        "url": "https://go.vansh.nyc/1Tb",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Preference Model",
+        "title": "Research Fellow, Alignment & Safety",
+        "source": "vanshb03",
+        "id": "266ec7a9-b48f-4c4d-8fb2-6e84dfe39927",
+        "date_posted": 1796428800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
