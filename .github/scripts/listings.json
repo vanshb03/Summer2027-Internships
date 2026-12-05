@@ -82741,5 +82741,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796447184,
+        "url": "https://go.vansh.nyc/1T8",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lazard",
+        "title": "Data Governance Intern",
+        "source": "vanshb03",
+        "id": "3b639eb7-4514-4935-bbe6-bb29da832c1b",
+        "date_posted": 1796428800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796447184,
+        "url": "https://go.vansh.nyc/1T9",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "University Corporation for Atmospheric Research",
+        "title": "NSF Unidata Student Intern",
+        "source": "vanshb03",
+        "id": "d2d08302-a154-490f-81b4-13a41e1d9666",
+        "date_posted": 1796428800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796447184,
+        "url": "https://go.vansh.nyc/1Ta",
+        "locations": [
+            "Windsor Mill, MD"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "General Dynamics Information Technology",
+        "title": "Security Technical Intern",
+        "source": "vanshb03",
+        "id": "14c21807-beeb-442c-b623-ed3382f76efc",
+        "date_posted": 1796428800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
