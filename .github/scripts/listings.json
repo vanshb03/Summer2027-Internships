@@ -82809,5 +82809,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796476062,
+        "url": "https://go.vansh.nyc/1Tc",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Seven Research",
+        "title": "Machine Learning Engineer Intern",
+        "source": "vanshb03",
+        "id": "ed510e5d-65f0-4980-82e6-15c5d94af7ea",
+        "date_posted": 1796468862,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
