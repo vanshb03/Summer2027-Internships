@@ -316,7 +316,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Agentic Development Intern 🛂 | Pittsburgh, PA | <a href="https://go.vansh.nyc/10D?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
 | Vestmark Internship Program | Cloud Engineer Co-op | Wakefield, MA | <a href="https://go.vansh.nyc/100?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 28 |
 | Lila Sciences | Structuring Scientific Data for Discovery Co-op | Cambridge, MA</br>San Francisco, CA | <a href="https://go.vansh.nyc/XH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 28 |
-| Current Lighting Employee Co | AI Co-op | Greenville, SC | <a href="https://go.vansh.nyc/Zi?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 28 |
 | Astera Labs | Firmware Engineer Co-op | Vancouver, Canada | <a href="https://go.vansh.nyc/1uW?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 28 |
 | Wabtec | Software Engineering Co-op | Schenectady, NY | <a href="https://go.vansh.nyc/X9?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 27 |
 | Valmont | AI and Data Engineering Intern | Omaha, NE | <a href="https://go.vansh.nyc/Yo?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 27 |
@@ -461,7 +460,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Yotta Labs | Research Engineer Intern | Remote | <a href="https://go.vansh.nyc/5V?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 04 |
 | Bot Auto | Deep Learning Engineer Intern | Houston, TX | <a href="https://go.vansh.nyc/5P?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 04 |
 | Touchdown Labs | Member of Technical Staff Intern | San Francisco, CA | <a href="https://go.vansh.nyc/5c?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jul 28 |
-| Mathtech | Web Application Developer Intern 🇺🇸 | Falls Church, VA | <a href="https://go.vansh.nyc/53?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jul 27 |
 | GRITT ROBOTICS INC | ML & Cloud Infrastructure Engineer Intern | South San Francisco, CA | <a href="https://go.vansh.nyc/54?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jul 27 |
 | Anthelion Capital | Quant Developer / Quant Research Intern 🇺🇸 | New York City, NY | <a href="https://go.vansh.nyc/4L?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jul 26 |
 | TransMarket Group | DevOps/SRE Intern | Chicago, IL | <a href="https://go.vansh.nyc/4B?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jul 24 |
@@ -644,6 +642,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Geotab | Data Analyst Intern | Burnaby, Canada</br>Oakville, Canada</br>Toronto, Canada | 🔒 | Oct 28 |
 | Genius AI | Software Engineer Intern | New York, NY | 🔒 | Oct 28 |
 | Federal Home Loan Bank of Dallas | Digital Transformation Intern | Irving, TX | 🔒 | Oct 28 |
+| Current Lighting Employee Co | AI Co-op | Greenville, SC | 🔒 | Oct 28 |
 | Ciena | Hardware Characterization Automation Co-op | Ottawa, Canada | 🔒 | Oct 28 |
 | ↳ | Embedded Software Engineer Co-op | Ottawa, Canada | 🔒 | Oct 28 |
 | CIBC | AI Developer Co-op, Bilingual | Montreal, Canada | 🔒 | Oct 28 |
@@ -936,6 +935,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Robert Bosch LLC | Software Engineer Intern, Autonomous Driving | Sunnyvale, CA | 🔒 | Jul 27 |
 | Nokia | Architecture AI Co-op 🇺🇸 | Naperville, IL | 🔒 | Jul 27 |
 | Nelnet | Agentic AI Intern | Lincoln, NE | 🔒 | Jul 27 |
+| Mathtech | Web Application Developer Intern 🇺🇸 | Falls Church, VA | 🔒 | Jul 27 |
 | Core & Main | AI/ML Data Engineering Intern 🛂 | St. Louis, MO | 🔒 | Jul 27 |
 | Atomic Semi | Software Engineer Intern, Chip Design Tools | San Francisco, CA | 🔒 | Jul 27 |
 | ↳ | Infrastructure Software Engineering Intern | San Francisco, CA</br>Austin, TX | 🔒 | Jul 27 |
