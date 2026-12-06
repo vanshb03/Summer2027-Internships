@@ -72447,13 +72447,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795477534,
+        "date_updated": 1796548236,
         "url": "https://go.vansh.nyc/1Hw",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "Digital Engineering Intern",
         "source": "vanshb03",
@@ -83016,6 +83016,75 @@
         "source": "vanshb03",
         "id": "137a6780-2fe9-4af0-bc21-c2776ff9df18",
         "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796547855,
+        "url": "https://go.vansh.nyc/1Tr",
+        "locations": [
+            "Creve Coeur, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RGA Reinsurance Company",
+        "title": "Global Technology Intern",
+        "source": "vanshb03",
+        "id": "a9ad9bcd-0d9b-4465-a147-4fb8ccdc6962",
+        "date_posted": 1796515200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796547912,
+        "url": "https://go.vansh.nyc/1Ts",
+        "locations": [
+            "San Antonio, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Frost",
+        "title": "Security Analyst Intern",
+        "source": "vanshb03",
+        "id": "9bbdfcdd-33e3-4810-bd45-8ece1a3bfe94",
+        "date_posted": 1796515200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796548144,
+        "url": "https://go.vansh.nyc/1Tt",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rescale",
+        "title": "HPC Engineer Intern, Services",
+        "source": "vanshb03",
+        "id": "996ded1a-7eac-4bc8-9c90-951c344ad89c",
+        "date_posted": 1796402174,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796548144,
+        "url": "https://go.vansh.nyc/1Tu",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intact Insurance Specialty Solutions",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "a8ee367b-eee0-43ca-9ee6-696302163d5d",
+        "date_posted": 1796417168,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
