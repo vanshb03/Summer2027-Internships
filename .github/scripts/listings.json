@@ -83139,5 +83139,90 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796591194,
+        "url": "https://go.vansh.nyc/1TB",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SemiAnalysis",
+        "title": "AI Tokenomics Intern",
+        "source": "vanshb03",
+        "id": "8d602929-a3ec-4d2d-922a-b5767f85031f",
+        "date_posted": 1796515200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796591420,
+        "url": "https://go.vansh.nyc/1TC",
+        "locations": [
+            "Kansas City, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Americo: We\u2019re in this for life!",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "a74c889b-7d8b-41b8-954c-7177432f7338",
+        "date_posted": 1796434595,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796591420,
+        "url": "https://go.vansh.nyc/1TD",
+        "locations": [
+            "Mason, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cintas",
+        "title": "IT Intern, Security, Governance, Risk, & Compliance",
+        "source": "vanshb03",
+        "id": "4755c249-000f-443e-86a6-f5c7abbfe5dd",
+        "date_posted": 1796457600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796591420,
+        "url": "https://go.vansh.nyc/1TE",
+        "locations": [
+            "Omaha, NE"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lindsay",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "c39518fc-71d3-476b-93c0-f0b68d64d33e",
+        "date_posted": 1796491591,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796591420,
+        "url": "https://go.vansh.nyc/1TF",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ProArch",
+        "title": "Cybersecurity Intern, Security Consulting",
+        "source": "vanshb03",
+        "id": "8f4b479f-4f01-4e34-a874-aec61b53d9fa",
+        "date_posted": 1796500744,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
