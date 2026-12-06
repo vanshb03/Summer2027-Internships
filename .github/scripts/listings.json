@@ -83088,5 +83088,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796562365,
+        "url": "https://go.vansh.nyc/1Tw",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Squarepoint Capital",
+        "title": "Software Developer Intern",
+        "source": "vanshb03",
+        "id": "3b3d3909-6efc-4f0a-a339-725887d0c889",
+        "date_posted": 1796515200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796562365,
+        "url": "https://go.vansh.nyc/1Tx",
+        "locations": [
+            "Harrisburg, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capital Blue Cross",
+        "title": "AI-Assisted Development Intern",
+        "source": "vanshb03",
+        "id": "f46b2b11-e0f2-4629-97b8-279cb480c244",
+        "date_posted": 1796515200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796562432,
+        "url": "https://go.vansh.nyc/1Ty",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Skyworks",
+        "title": "Database Intern",
+        "source": "vanshb03",
+        "id": "fb365953-10f4-4f2f-9dec-fca4e7bf85eb",
+        "date_posted": 1793052779,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
