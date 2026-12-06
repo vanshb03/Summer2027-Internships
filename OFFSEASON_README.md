@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| ProArch | Cybersecurity Intern, Security Consulting | Atlanta, GA | <a href="https://go.vansh.nyc/1TF?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 05 |
 | The Home Depot | AI Machine Learning Developer Intern | Canada | <a href="https://go.vansh.nyc/1Td?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | Rescale | HPC Engineer Intern, Services | Remote</br>United States | <a href="https://go.vansh.nyc/1Tt?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | Preference Model | Research Fellow, Alignment & Safety | San Francisco, CA | <a href="https://go.vansh.nyc/1Tb?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
