@@ -58216,13 +58216,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794308734,
+        "date_updated": 1796661608,
         "url": "https://go.vansh.nyc/1qe",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Selective Insurance",
         "title": "IT Information Management Intern",
         "source": "vanshb03",
@@ -83468,13 +83468,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796657917,
+        "date_updated": 1796661608,
         "url": "https://go.vansh.nyc/1TY",
         "locations": [
             "Reston, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "IDEMIA North America",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -83498,6 +83498,41 @@
         "source": "vanshb03",
         "id": "95e873c5-e88b-4bf2-afc9-13184af74421",
         "date_posted": 1796655984,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796661378,
+        "url": "https://go.vansh.nyc/1U0",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KLA",
+        "title": "AI and Machine Learning Engineering Intern, Multiple Teams",
+        "source": "vanshb03",
+        "id": "fb9ea0e1-f5a4-47c0-b611-b6e0c119d580",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796661378,
+        "url": "https://go.vansh.nyc/1U1",
+        "locations": [
+            "Hunt Valley, MD",
+            "Cockeysville, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Textron",
+        "title": "Software Engineer 1 Intern",
+        "source": "vanshb03",
+        "id": "71b70ff2-0a3c-4744-a663-a3a8b6777870",
+        "date_posted": 1796659206,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
