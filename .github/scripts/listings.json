@@ -83175,13 +83175,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796591420,
+        "date_updated": 1796656159,
         "url": "https://go.vansh.nyc/1TD",
         "locations": [
             "Mason, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cintas",
         "title": "IT Intern, Security, Governance, Risk, & Compliance",
         "source": "vanshb03",
@@ -83408,6 +83408,23 @@
         "source": "vanshb03",
         "id": "8dc90bfd-5ff2-4e40-8219-8f8740eee3f3",
         "date_posted": 1796515200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796656086,
+        "url": "https://go.vansh.nyc/1TV",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KPMG",
+        "title": "Cyber Security Intern, Risk Services",
+        "source": "vanshb03",
+        "id": "f55df163-f623-4704-9664-81e677f8ca59",
+        "date_posted": 1796655984,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
