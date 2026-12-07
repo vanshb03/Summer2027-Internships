@@ -10909,13 +10909,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1796679602,
         "url": "https://go.vansh.nyc/ar",
         "locations": [
             "Alpharetta, GA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Veeam Software",
         "title": "Data & Analytics Engineering Intern",
         "source": "vanshb03",
@@ -83653,6 +83653,40 @@
         "source": "vanshb03",
         "id": "8f54626a-f590-48a7-8b7a-d02e71c8edac",
         "date_posted": 1796663224,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796679400,
+        "url": "https://go.vansh.nyc/1Ua",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "iCapital Network",
+        "title": "Platform Infrastructure Intern",
+        "source": "vanshb03",
+        "id": "892a836f-2a57-4f47-8566-1df3d95054fb",
+        "date_posted": 1796677540,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796679523,
+        "url": "https://go.vansh.nyc/1Ub",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "GRVTY",
+        "title": "AI Scientist Intern",
+        "source": "vanshb03",
+        "id": "e335a9e1-e4b6-4be3-9c24-350f60612fca",
+        "date_posted": 1796668814,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
