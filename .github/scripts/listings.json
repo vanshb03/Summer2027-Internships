@@ -60252,13 +60252,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794357325,
+        "date_updated": 1796605942,
         "url": "https://go.vansh.nyc/1sx",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rambus",
         "title": "CAD Engineer Intern",
         "source": "vanshb03",
@@ -83221,6 +83221,74 @@
         "source": "vanshb03",
         "id": "8f4b479f-4f01-4e34-a874-aec61b53d9fa",
         "date_posted": 1796500744,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796605620,
+        "url": "https://go.vansh.nyc/1TH",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KLA",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "8922cf66-5e19-4511-a774-6b6132aef3a7",
+        "date_posted": 1796428800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796605800,
+        "url": "https://go.vansh.nyc/1TI",
+        "locations": [
+            "Calgary, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Black Diamond Group",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "7de0e120-3a6f-4932-a58c-0a6edc976fbe",
+        "date_posted": 1796437065,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796605800,
+        "url": "https://go.vansh.nyc/1TJ",
+        "locations": [
+            "Guelph, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hammond Power Solutions",
+        "title": "Software Developer Co-op, SharePoint & Automation",
+        "source": "vanshb03",
+        "id": "52e8d3ea-ef94-4304-b6d3-5f374adb255b",
+        "date_posted": 1796485539,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796605800,
+        "url": "https://go.vansh.nyc/1TK",
+        "locations": [
+            "Rochester, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ProArch",
+        "title": "Cybersecurity Intern, Security Consulting",
+        "source": "vanshb03",
+        "id": "54665150-b3c3-4bdd-ab75-b979a7d33e9d",
+        "date_posted": 1796605688,
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
