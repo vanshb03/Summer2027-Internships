@@ -83570,5 +83570,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796664978,
+        "url": "https://go.vansh.nyc/1U5",
+        "locations": [
+            "Dublin, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "OCLC",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "379b5fa8-c59b-4498-81ee-dd2c8e88812c",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
