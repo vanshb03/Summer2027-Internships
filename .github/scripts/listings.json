@@ -25079,13 +25079,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1796681363,
         "url": "https://go.vansh.nyc/IO",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Gemini",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -82317,13 +82317,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1796429264,
+        "date_updated": 1796681363,
         "url": "https://go.vansh.nyc/1SI",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Ambiq",
         "title": "Verification Engineer Intern",
         "source": "vanshb03",
@@ -83687,6 +83687,40 @@
         "source": "vanshb03",
         "id": "e335a9e1-e4b6-4be3-9c24-350f60612fca",
         "date_posted": 1796668814,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796681307,
+        "url": "https://go.vansh.nyc/1Ue",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Smartsheet Job Ads",
+        "title": "Software Engineering Intern, Table Team",
+        "source": "vanshb03",
+        "id": "3269bd29-533d-46f7-be68-8243e2716cca",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796681307,
+        "url": "https://go.vansh.nyc/1Uf",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Nebo",
+        "title": "Full Stack Engineering Intern",
+        "source": "vanshb03",
+        "id": "e5f06572-e6bb-4f0d-8f00-78bc1847fd76",
+        "date_posted": 1796679416,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
