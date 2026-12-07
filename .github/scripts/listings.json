@@ -3292,14 +3292,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1783638143,
+        "date_updated": 1796659809,
         "url": "https://go.vansh.nyc/3k",
         "locations": [
             "Chicago, IL",
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Jump Trading",
         "title": "Quantitative Trader Intern",
         "season": "Summer",
@@ -64048,13 +64048,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794512365,
+        "date_updated": 1796659809,
         "url": "https://go.vansh.nyc/1xn",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Selective Insurance Company of America",
         "title": "IT Information Management Intern",
         "source": "vanshb03",
@@ -70426,13 +70426,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795217744,
+        "date_updated": 1796659809,
         "url": "https://go.vansh.nyc/1F8",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mackenzie Investments",
         "title": "AI Program Intern",
         "source": "vanshb03",
@@ -81355,13 +81355,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796323202,
+        "date_updated": 1796659809,
         "url": "https://go.vansh.nyc/1Rx",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CARIAD",
         "title": "Engineer I Intern, VLA Data",
         "source": "vanshb03",
@@ -81663,13 +81663,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796341171,
+        "date_updated": 1796659809,
         "url": "https://go.vansh.nyc/1RR",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CARIAD",
         "title": "Engineer Intern, VLA Triage & Infrastructure Optimization",
         "source": "vanshb03",
@@ -83479,6 +83479,24 @@
         "title": "Software Engineering Intern",
         "source": "vanshb03",
         "id": "4844322e-6f01-44eb-86d4-0690e4b08829",
+        "date_posted": 1796655984,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796659710,
+        "url": "https://go.vansh.nyc/1TZ",
+        "locations": [
+            "Montreal, Canada",
+            "Quebec City, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KPMG",
+        "title": "Cybersecurity Incident Response Intern",
+        "source": "vanshb03",
+        "id": "95e873c5-e88b-4bf2-afc9-13184af74421",
         "date_posted": 1796655984,
         "company_url": "",
         "is_visible": true,
