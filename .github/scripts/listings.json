@@ -83639,5 +83639,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796673453,
+        "url": "https://go.vansh.nyc/1U9",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "State of North Carolina",
+        "title": "Application Development Intern",
+        "source": "vanshb03",
+        "id": "8f54626a-f590-48a7-8b7a-d02e71c8edac",
+        "date_posted": 1796663224,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
