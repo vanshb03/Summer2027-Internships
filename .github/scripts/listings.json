@@ -18696,13 +18696,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792812208,
+        "date_updated": 1796686894,
         "url": "https://go.vansh.nyc/hH",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Multiply Labs",
         "title": "Robotics Software Engineer Intern",
         "source": "vanshb03",
@@ -83755,6 +83755,58 @@
         "source": "vanshb03",
         "id": "eab22fcd-92a0-471c-bc8f-5e7b1aa6eee6",
         "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796686603,
+        "url": "https://go.vansh.nyc/1Uj",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Smartsheet",
+        "title": "Software Engineering Intern, Subscriptions Team",
+        "source": "vanshb03",
+        "id": "722c585a-a2c6-486c-964a-7d920cfc2839",
+        "date_posted": 1796671671,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796686603,
+        "url": "https://go.vansh.nyc/1Uk",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Milliman",
+        "title": "AI Product Engineer Intern, CMH Health",
+        "source": "vanshb03",
+        "id": "ab03e673-77eb-478d-8fc2-5b26a2c25413",
+        "date_posted": 1796685413,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796686693,
+        "url": "https://go.vansh.nyc/1Ul",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "XPENG Motors",
+        "title": "Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL",
+        "source": "vanshb03",
+        "id": "60e43aa2-a6f6-46f8-b0e1-8b76cdc3133b",
+        "date_posted": 1796684773,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
