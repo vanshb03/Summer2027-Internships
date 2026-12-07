@@ -60,7 +60,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Mill | Data Infrastructure Intern 🛂 | San Bruno, CA | <a href="https://go.vansh.nyc/1Ry?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | TMEIC Corporation Americas | Applications, AI and Machine Learning Intern | Roanoke, VA | <a href="https://go.vansh.nyc/1Pr?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | SK hynix memory solutions America Inc. | ECC Design Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/1PL?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
-| Boston Properties | IT Data Services Co-op | Boston, MA | <a href="https://go.vansh.nyc/1Pv?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Acceldata | Software Engineering Co-op | Kitchener, Canada | <a href="https://go.vansh.nyc/1PS?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Peripheral | ML Engineering Intern, Infrastructure | Toronto, Canada | <a href="https://go.vansh.nyc/1P4?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | ML Engineering Intern, Reconstruction | Toronto, Canada | <a href="https://go.vansh.nyc/1P5?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
@@ -489,6 +488,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | WSP | Web Developer Intern | Vancouver, Canada | 🔒 | Dec 03 |
 | L3Harris Technologies | Embedded Software Engineering Intern | Ottawa, Canada | 🔒 | Dec 03 |
 | PrizePicks | Data Science Intern 🛂 | Atlanta, GA</br>Remote</br>United States | 🔒 | Dec 02 |
+| Boston Properties | IT Data Services Co-op | Boston, MA | 🔒 | Dec 02 |
 | University of Maine - Presque Isle | Programmer Intern | United States | 🔒 | Nov 30 |
 | Ricoh | Software Developer Co-op | Kitchener, Canada | 🔒 | Nov 30 |
 | Wyvern | Data Science Intern | Remote</br>Canada | 🔒 | Nov 26 |
