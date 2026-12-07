@@ -48564,13 +48564,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793745535,
+        "date_updated": 1796667024,
         "url": "https://go.vansh.nyc/1fc",
         "locations": [
             "Davenport, IA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Arconic",
         "title": "Software Developer Intern",
         "source": "vanshb03",
@@ -52623,13 +52623,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793975933,
+        "date_updated": 1796667024,
         "url": "https://go.vansh.nyc/1k6",
         "locations": [
             "Jacksonville, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intercontinental Exchange, Inc.",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -54053,13 +54053,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794008153,
+        "date_updated": 1796667024,
         "url": "https://go.vansh.nyc/1lE",
         "locations": [
             "Atlanta, GA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intercontinental Exchange",
         "title": "Infrastructure Development & Automation Intern",
         "source": "vanshb03",
@@ -83584,6 +83584,58 @@
         "source": "vanshb03",
         "id": "379b5fa8-c59b-4498-81ee-dd2c8e88812c",
         "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796666768,
+        "url": "https://go.vansh.nyc/1U6",
+        "locations": [
+            "Perry, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Systems Planning and Analysis",
+        "title": "UI/UX Software Intern",
+        "source": "vanshb03",
+        "id": "d52b563f-baaa-4291-b895-ee71c4d3b361",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796666845,
+        "url": "https://go.vansh.nyc/1U7",
+        "locations": [
+            "San Francisco, CA",
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pinterest",
+        "title": "Software Engineer Intern, AI Enablement",
+        "source": "vanshb03",
+        "id": "7434a9f7-5039-4ccb-a43c-1b708febd930",
+        "date_posted": 1796663845,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796666967,
+        "url": "https://go.vansh.nyc/1U8",
+        "locations": [
+            "Cedar Park, TX"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Firefly Aerospace",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "d2d20a87-c898-4ab1-93bb-8cc2c5ac1174",
+        "date_posted": 1796666862,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
