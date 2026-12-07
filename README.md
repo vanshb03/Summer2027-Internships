@@ -46,7 +46,10 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
-| KPMG | Cyber Security Intern, Risk Services | Montreal, Canada | <a href="https://go.vansh.nyc/1TV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| Shure | Artificial Intelligence (AI) Engineering Intern 🛂 | Niles, IL | <a href="https://go.vansh.nyc/1TX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| KPMG | Cyber Security Intern | <details><summary>**5 locations**</summary>Montreal, Canada</br>Brossard, Canada</br>Mount Royal, Canada</br>Saint-Laurent, Canada</br>Terrebonne, Canada</details> | <a href="https://go.vansh.nyc/1TW?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| ↳ | Cyber Security Intern, Risk Services | Montreal, Canada | <a href="https://go.vansh.nyc/1TV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| IDEMIA North America | Software Engineering Intern | Reston, VA | <a href="https://go.vansh.nyc/1TY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | NCR Voyix | Software Engineer Intern | Atlanta, GA | <a href="https://go.vansh.nyc/1TP?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | CME Group | Data & Analytics Intern 🛂 | Chicago, IL | <a href="https://go.vansh.nyc/1TO?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | Clyde Companies | Enterprise Business Solutions Intern | Lindon, UT | <a href="https://go.vansh.nyc/1TM?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
