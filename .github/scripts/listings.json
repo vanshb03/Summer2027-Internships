@@ -26780,14 +26780,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1796652574,
         "url": "https://go.vansh.nyc/LE",
         "locations": [
             "Hunt Valley, MD",
             "Cockeysville, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Textron",
         "title": "Autonomy Engineer Intern, Air Systems",
         "source": "vanshb03",
@@ -36327,13 +36327,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793311629,
+        "date_updated": 1796652574,
         "url": "https://go.vansh.nyc/Zy",
         "locations": [
             "St. Louis, MO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Interco",
         "title": "Software Development Intern, React",
         "source": "vanshb03",
