@@ -21850,13 +21850,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796677853,
         "url": "https://go.vansh.nyc/EN",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Capstone Investment Advisors",
         "title": "Risk Tech Intern",
         "source": "vanshb03",
