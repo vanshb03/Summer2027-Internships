@@ -257,7 +257,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Tokio Marine North America Services | Information Technology Intern | Bala Cynwyd, PA | <a href="https://go.vansh.nyc/1NB?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Thrivent | Junior Associate Software Engineer Intern 🛂 | Remote</br>United States | <a href="https://go.vansh.nyc/1Mq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Thornton Tomasetti | AI & Computer Vision Intern | New York, NY | <a href="https://go.vansh.nyc/1MI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
-| Sundt | Support Group Intern, Data Engineering | Tempe, AZ | <a href="https://go.vansh.nyc/1Ol?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | State Street | Enterprise Risk Management Intern, Centralized Modeling, Analytics and Operations | Boston, MA | <a href="https://go.vansh.nyc/1NA?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Solidigm | AI Software Engineer Intern | San Jose, CA | <a href="https://go.vansh.nyc/1Na?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Signet Jewelers | AWS Developer Intern | Akron, OH | <a href="https://go.vansh.nyc/1MD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
@@ -2238,6 +2237,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Data Science & Analytics Engineering Intern | Sunnyvale, CA | 🔒 | Dec 01 |
 | ↳ | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA | 🔒 | Dec 01 |
 | Uber Freight | Software Engineer Intern | Chicago, IL | 🔒 | Nov 30 |
+| Sundt | Support Group Intern, Data Engineering | Tempe, AZ | 🔒 | Nov 30 |
 | Johns Hopkins Applied Physics Laboratory | Engineer/Analyst Intern, ISRT and BMC2 Applications | Laurel, MD | 🔒 | Nov 30 |
 | Nucor | Software Engineer Intern | Rock Hill, SC | 🔒 | Nov 29 |
 | Mariner Finance | .NET Developer Intern | Nottingham, MD | 🔒 | Nov 29 |
