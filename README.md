@@ -51,6 +51,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | KPMG | Cybersecurity Incident Response Intern | Montreal, Canada</br>Quebec City, Canada | <a href="https://go.vansh.nyc/1TZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | ↳ | Cyber Security Intern | <details><summary>**5 locations**</summary>Montreal, Canada</br>Brossard, Canada</br>Mount Royal, Canada</br>Saint-Laurent, Canada</br>Terrebonne, Canada</details> | <a href="https://go.vansh.nyc/1TW?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | ↳ | Cyber Security Intern, Risk Services | Montreal, Canada | <a href="https://go.vansh.nyc/1TV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| iCapital Network | Data Governance, Engineering and Analytics Intern | New York, NY | <a href="https://go.vansh.nyc/1U3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| HeartFlow | Information Security Analyst Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1U4?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | NCR Voyix | Software Engineer Intern | Atlanta, GA | <a href="https://go.vansh.nyc/1TP?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | KLA | AI and Machine Learning Engineering Intern, Multiple Teams | Milpitas, CA | <a href="https://go.vansh.nyc/1U0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | CME Group | Data & Analytics Intern 🛂 | Chicago, IL | <a href="https://go.vansh.nyc/1TO?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
@@ -211,11 +213,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | John Deere | Part-Time Student Intern, Data Science and Analytics | Urbandale, IA</br>Austin, TX | <a href="https://go.vansh.nyc/1P0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ISO New England | Student Intern, Market Analysis Tool 🛂 | Holyoke, MA | <a href="https://go.vansh.nyc/1OX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | IPConfigure | Quality Assurance Intern, Browser-based Video Surveillance System | Norfolk, VA | <a href="https://go.vansh.nyc/1OT?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
-| Intuitive | Software Engineering Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/1OA?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
-| ↳ | Embedded Software Engineering Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/1OB?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
-| ↳ | Data Science & Analytics Engineering Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/1OC?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
-| ↳ | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA | <a href="https://go.vansh.nyc/1OD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
-| ↳ | Product Analytics & Data Science Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/1O2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Integration Innovation (i3) | Cybersecurity Intern 🇺🇸 | Huntsville, AL | <a href="https://go.vansh.nyc/1OZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Hunton Group | Building Automation System Graphics Engineer Intern | Houston, TX | <a href="https://go.vansh.nyc/1Pd?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Hook Music | AI Music Research Intern | Remote</br>United States | <a href="https://go.vansh.nyc/1OQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
@@ -2235,6 +2232,11 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Mayo Clinic | Computational Pathology and AI Intern | Rochester, MN | 🔒 | Dec 02 |
 | Zynga | Machine Learning Engineer Intern | Toronto, Canada | 🔒 | Dec 01 |
 | Tensordyne | System Software Intern, Embedded | Sunnyvale, CA | 🔒 | Dec 01 |
+| Intuitive | Product Analytics & Data Science Intern | Sunnyvale, CA | 🔒 | Dec 01 |
+| ↳ | Software Engineering Intern | Sunnyvale, CA | 🔒 | Dec 01 |
+| ↳ | Embedded Software Engineering Intern | Sunnyvale, CA | 🔒 | Dec 01 |
+| ↳ | Data Science & Analytics Engineering Intern | Sunnyvale, CA | 🔒 | Dec 01 |
+| ↳ | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA | 🔒 | Dec 01 |
 | Uber Freight | Software Engineer Intern | Chicago, IL | 🔒 | Nov 30 |
 | Johns Hopkins Applied Physics Laboratory | Engineer/Analyst Intern, ISRT and BMC2 Applications | Laurel, MD | 🔒 | Nov 30 |
 | Nucor | Software Engineer Intern | Rock Hill, SC | 🔒 | Nov 29 |
