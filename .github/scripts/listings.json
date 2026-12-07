@@ -77986,13 +77986,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796161079,
+        "date_updated": 1796663407,
         "url": "https://go.vansh.nyc/1O2",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intuitive",
         "title": "Product Analytics & Data Science Intern",
         "source": "vanshb03",
@@ -78521,13 +78521,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796173677,
+        "date_updated": 1796663407,
         "url": "https://go.vansh.nyc/1OA",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intuitive",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -78538,13 +78538,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796173677,
+        "date_updated": 1796663407,
         "url": "https://go.vansh.nyc/1OB",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intuitive",
         "title": "Embedded Software Engineering Intern",
         "source": "vanshb03",
@@ -78555,13 +78555,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796173677,
+        "date_updated": 1796663407,
         "url": "https://go.vansh.nyc/1OC",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intuitive",
         "title": "Data Science & Analytics Engineering Intern",
         "source": "vanshb03",
@@ -78572,13 +78572,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796173677,
+        "date_updated": 1796663407,
         "url": "https://go.vansh.nyc/1OD",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intuitive",
         "title": "AI Solutions Engineering Intern, Global Operations",
         "source": "vanshb03",
@@ -83533,6 +83533,40 @@
         "source": "vanshb03",
         "id": "71b70ff2-0a3c-4744-a663-a3a8b6777870",
         "date_posted": 1796659206,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796663207,
+        "url": "https://go.vansh.nyc/1U3",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "iCapital Network",
+        "title": "Data Governance, Engineering and Analytics Intern",
+        "source": "vanshb03",
+        "id": "cf990b10-f954-4ea0-8be4-9a4952c68eba",
+        "date_posted": 1796662067,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796663348,
+        "url": "https://go.vansh.nyc/1U4",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "HeartFlow",
+        "title": "Information Security Analyst Intern",
+        "source": "vanshb03",
+        "id": "22c192db-ba59-440f-a9f1-62c883d0075e",
+        "date_posted": 1796660137,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
