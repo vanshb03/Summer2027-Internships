@@ -37408,13 +37408,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793385360,
+        "date_updated": 1796672320,
         "url": "https://go.vansh.nyc/10P",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Samsung Semiconductor",
         "title": "SRAM Design Engineer Intern",
         "source": "vanshb03",
