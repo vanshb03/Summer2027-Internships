@@ -83377,5 +83377,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796630709,
+        "url": "https://go.vansh.nyc/1TS",
+        "locations": [
+            "Baltimore, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Constellation Energy",
+        "title": "AI Analyst Co-op",
+        "source": "vanshb03",
+        "id": "bebef22d-3634-4318-b90c-358c7f4eeb98",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796630747,
+        "url": "https://go.vansh.nyc/1TT",
+        "locations": [
+            "Eagan, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Solventum",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "8dc90bfd-5ff2-4e40-8219-8f8740eee3f3",
+        "date_posted": 1796515200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
