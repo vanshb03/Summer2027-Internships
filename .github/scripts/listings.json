@@ -79382,13 +79382,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796254606,
+        "date_updated": 1796670549,
         "url": "https://go.vansh.nyc/1Pv",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Boston Properties",
         "title": "IT Data Services Co-op",
         "source": "vanshb03",
