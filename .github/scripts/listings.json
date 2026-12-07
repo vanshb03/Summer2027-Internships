@@ -78315,13 +78315,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796168643,
+        "date_updated": 1796675958,
         "url": "https://go.vansh.nyc/1Ol",
         "locations": [
             "Tempe, AZ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Sundt",
         "title": "Support Group Intern, Data Engineering",
         "source": "vanshb03",
