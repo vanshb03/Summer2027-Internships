@@ -11357,13 +11357,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792370268,
+        "date_updated": 1796684982,
         "url": "https://go.vansh.nyc/aR",
         "locations": [
             "Vancouver, BC, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Electronic Arts",
         "title": "Analytics Intern",
         "source": "vanshb03",
@@ -51060,13 +51060,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793873370,
+        "date_updated": 1796684982,
         "url": "https://go.vansh.nyc/1ic",
         "locations": [
             "Mississauga, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rodan Energy Solutions Inc.",
         "title": "AI Solutions Specialist Co-op",
         "source": "vanshb03",
@@ -83738,6 +83738,23 @@
         "source": "vanshb03",
         "id": "9e1d19d2-5cf0-40b0-842e-e249c9feda33",
         "date_posted": 1796673700,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796684905,
+        "url": "https://go.vansh.nyc/1Uh",
+        "locations": [
+            "McLean, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Iridium Communications",
+        "title": "Product Management (Sales & Marketing) Intern",
+        "source": "vanshb03",
+        "id": "eab22fcd-92a0-471c-bc8f-5e7b1aa6eee6",
+        "date_posted": 1796601600,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
