@@ -22620,14 +22620,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796683228,
         "url": "https://go.vansh.nyc/Fw",
         "locations": [
             "New York, NY",
             "Denver, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Judi Health",
         "title": "Data Engineer Intern",
         "source": "vanshb03",
@@ -38196,13 +38196,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793412414,
+        "date_updated": 1796683228,
         "url": "https://go.vansh.nyc/11X",
         "locations": [
             "Burlington, VT"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Benchmark Space Systems",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -76611,14 +76611,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796063898,
+        "date_updated": 1796683228,
         "url": "https://go.vansh.nyc/1Ms",
         "locations": [
             "New York, NY",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Gusto",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -83721,6 +83721,23 @@
         "source": "vanshb03",
         "id": "e5f06572-e6bb-4f0d-8f00-78bc1847fd76",
         "date_posted": 1796679416,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796683130,
+        "url": "https://go.vansh.nyc/1Ug",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Austin Sensing Company",
+        "title": "Software Test Engineer Intern",
+        "source": "vanshb03",
+        "id": "9e1d19d2-5cf0-40b0-842e-e249c9feda33",
+        "date_posted": 1796673700,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
