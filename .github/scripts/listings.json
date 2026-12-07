@@ -83343,5 +83343,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796623571,
+        "url": "https://go.vansh.nyc/1TO",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "CME Group",
+        "title": "Data & Analytics Intern",
+        "source": "vanshb03",
+        "id": "0a389fba-80b6-4f46-9a2f-5c6326187573",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796623571,
+        "url": "https://go.vansh.nyc/1TP",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NCR Voyix",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "c8b7dea5-95ac-4883-9772-77c102f69179",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
