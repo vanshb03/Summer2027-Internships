@@ -81952,13 +81952,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796398633,
+        "date_updated": 1796620512,
         "url": "https://go.vansh.nyc/1Se",
         "locations": [
             "Atlanta, GA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Chick-fil-A",
         "title": "Digital Transformation and Technology Software Engineer Intern",
         "source": "vanshb03",
@@ -82879,13 +82879,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796505011,
+        "date_updated": 1796620512,
         "url": "https://go.vansh.nyc/1Tg",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Chick-fil-A",
         "title": "Digital Transformation & Technology Software Engineer Intern",
         "source": "vanshb03",
@@ -83292,5 +83292,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796619904,
+        "url": "https://go.vansh.nyc/1TL",
+        "locations": [
+            "East Syracuse, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Saab",
+        "title": "Systems Engineering Co-op",
+        "source": "vanshb03",
+        "id": "51565fe5-e8cf-485a-b456-207d2c2c2db5",
+        "date_posted": 1796426981,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796619982,
+        "url": "https://go.vansh.nyc/1TM",
+        "locations": [
+            "Lindon, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Clyde Companies",
+        "title": "Enterprise Business Solutions Intern",
+        "source": "vanshb03",
+        "id": "e4c45978-95d9-45ba-9e84-d8cd054f10c9",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796620166,
+        "url": "https://go.vansh.nyc/1TN",
+        "locations": [
+            "Calgary, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Black Diamond Group",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "1adc0b15-5cf4-43fc-837b-ef8c82ff3a98",
+        "date_posted": 1796502899,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
