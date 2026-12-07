@@ -53,6 +53,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Cyber Security Intern, Risk Services | Montreal, Canada | <a href="https://go.vansh.nyc/1TV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | iCapital Network | Data Governance, Engineering and Analytics Intern | New York, NY | <a href="https://go.vansh.nyc/1U3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | HeartFlow | Information Security Analyst Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1U4?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| OCLC | Software Engineer Intern | Dublin, OH | <a href="https://go.vansh.nyc/1U5?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | NCR Voyix | Software Engineer Intern | Atlanta, GA | <a href="https://go.vansh.nyc/1TP?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | KLA | AI and Machine Learning Engineering Intern, Multiple Teams | Milpitas, CA | <a href="https://go.vansh.nyc/1U0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | CME Group | Data & Analytics Intern 🛂 | Chicago, IL | <a href="https://go.vansh.nyc/1TO?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
