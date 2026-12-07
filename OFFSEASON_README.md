@@ -400,7 +400,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Entrust | Firmware Engineer Co-op | Shakopee, MN | <a href="https://go.vansh.nyc/FH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 06 |
 | Coveo | Software Developer Intern, Solutions Engineering Core Team | Montreal, Canada | <a href="https://go.vansh.nyc/1nB?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 06 |
 | Rivian | Software Engineer Co-op, Embedded Software | Palo Alto, CA | <a href="https://go.vansh.nyc/ER?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 05 |
-| Judi Health | Data Engineer Intern | New York, NY</br>Denver, CO | <a href="https://go.vansh.nyc/Fw?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 05 |
 | Found Energy | Data Engineer Co-op | Cambridge, MA | <a href="https://go.vansh.nyc/EQ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 05 |
 | First Solar (US) | Data Science Intern, Device Characterization | Perrysburg, OH | <a href="https://go.vansh.nyc/H7?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 05 |
 | Astera Labs | Packaging Automation & Data Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/Fo?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 05 |
@@ -835,6 +834,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Firmware Engineering Co-op | Surrey, Canada | 🔒 | Oct 05 |
 | McKesson | Pharmaceutical Distribution Developer Intern | Montreal, Canada | 🔒 | Oct 05 |
 | Lumentum | Embedded Software Engineer Co-op | Ottawa, Canada | 🔒 | Oct 05 |
+| Judi Health | Data Engineer Intern | New York, NY</br>Denver, CO | 🔒 | Oct 05 |
 | Astera Labs | Platform Applications Engineer Co-op, Tools Development, COSMOS Platform Software | Vancouver, Canada | 🔒 | Oct 05 |
 | ↳ | Platform Applications Engineer Co-op, Tools & Validation Infrastructure | Vancouver, Canada | 🔒 | Oct 05 |
 | SOTI | Data Scientist Intern | Mississauga, Canada | 🔒 | Oct 04 |
