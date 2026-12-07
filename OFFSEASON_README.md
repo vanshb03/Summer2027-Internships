@@ -113,7 +113,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | REXA | Software Engineer Intern | Middleborough, MA | <a href="https://go.vansh.nyc/1Eg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
 | Peripheral | Software Engineering Intern, Viewer | Toronto, Canada | <a href="https://go.vansh.nyc/1CX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
 | MDA | Engineering Student Intern, AI/ML Specialist | Richmond, Canada | <a href="https://go.vansh.nyc/1DO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
-| Mackenzie Investments | AI Program Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1F8?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
 | LLNL | Computing Undergraduate Student Intern | Livermore, CA | <a href="https://go.vansh.nyc/1QN?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
 | EUNA Solutions | Associate AI-Enablement Developer Co-op | Oakville, Canada | <a href="https://go.vansh.nyc/1D7?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
 | Amazon | Front-End Engineer Intern | Seattle, WA | <a href="https://go.vansh.nyc/1Iu?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
@@ -503,6 +502,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Lumentum | AI Engineer Co-op | Ottawa, Canada | 🔒 | Nov 20 |
 | Loblaw Companies | Software Development Co-op | Toronto, Canada | 🔒 | Nov 20 |
 | AON3D | Software Developer Intern | Montreal, Canada | 🔒 | Nov 20 |
+| Mackenzie Investments | AI Program Intern | Toronto, Canada | 🔒 | Nov 19 |
 | Western Digital | Software Engineering Intern | Irvine, CA | 🔒 | Nov 18 |
 | Ribbon | Software Developer Co-op, Common Cloud Services | Canada | 🔒 | Nov 18 |
 | Gentuity | Software Engineer Co-op | Sudbury, MA | 🔒 | Nov 18 |
