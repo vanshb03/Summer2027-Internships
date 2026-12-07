@@ -9972,13 +9972,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1796668807,
         "url": "https://go.vansh.nyc/9y",
         "locations": [
             "San Mateo, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Skydio",
         "title": "Manufacturing Software Engineer Intern",
         "source": "vanshb03",
@@ -55814,14 +55814,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794207996,
+        "date_updated": 1796668807,
         "url": "https://go.vansh.nyc/1nG",
         "locations": [
             "San Francisco, CA",
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Sigma Computing",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
