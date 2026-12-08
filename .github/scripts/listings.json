@@ -6246,13 +6246,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853231,
+        "date_updated": 1796717344,
         "url": "https://go.vansh.nyc/64",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Offers Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Backend Software Engineer Intern, Product Infrastructure",
         "source": "vanshb03",
@@ -6416,13 +6416,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853281,
+        "date_updated": 1796717344,
         "url": "https://go.vansh.nyc/6e",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Software Engineer Intern, Growth Innovation",
         "source": "vanshb03",
@@ -6450,13 +6450,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853287,
+        "date_updated": 1796717344,
         "url": "https://go.vansh.nyc/6g",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Software Engineer Intern, TikTok-Social-Friending",
         "source": "vanshb03",
@@ -31324,13 +31324,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1796717344,
         "url": "https://go.vansh.nyc/RO",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Software Development Engineer in Test Intern, Testing",
         "source": "vanshb03",
@@ -41446,13 +41446,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793526799,
+        "date_updated": 1796717344,
         "url": "https://go.vansh.nyc/17U",
         "locations": [
             "Seattle, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Research Engineer Intern, Agentic Systems & AI Infrastructure - TikTok-Generalized Arch",
         "source": "vanshb03",
