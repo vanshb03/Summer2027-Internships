@@ -83879,5 +83879,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796688383,
+        "url": "https://go.vansh.nyc/1Uq",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marvell",
+        "title": "RTL Design Intern",
+        "source": "vanshb03",
+        "id": "80950243-e522-4142-990b-2510f9fb9a27",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796688442,
+        "url": "https://go.vansh.nyc/1Ur",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MerQube",
+        "title": "Financial Engineering Intern",
+        "source": "vanshb03",
+        "id": "bacf37b8-e41c-408e-bb1f-5a797d811c1c",
+        "date_posted": 1796683162,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
