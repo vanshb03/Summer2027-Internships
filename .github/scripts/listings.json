@@ -82487,14 +82487,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796430932,
+        "date_updated": 1796760598,
         "url": "https://go.vansh.nyc/1ST",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DLH Corporation",
         "title": "AI & Technology Support Intern",
         "source": "vanshb03",
@@ -84496,6 +84496,74 @@
         "source": "vanshb03",
         "id": "4dd33215-5f06-4cf9-a1a6-3b3c6ab958cd",
         "date_posted": 1796757606,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796760434,
+        "url": "https://go.vansh.nyc/1V7",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Samsung Research America Internship",
+        "title": "Computational Designer, 3D Specialist Intern",
+        "source": "vanshb03",
+        "id": "84bf8bf2-86de-48cf-ac7d-bbd411fdbf5d",
+        "date_posted": 1796757914,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796760434,
+        "url": "https://go.vansh.nyc/1V8",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Samsung Research America Internship",
+        "title": "Computational Designer Intern",
+        "source": "vanshb03",
+        "id": "e3ffdbd1-56f9-4691-9930-658bd06681c2",
+        "date_posted": 1796757854,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796760542,
+        "url": "https://go.vansh.nyc/1V9",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kensington",
+        "title": "FPGA Digital Design Engineering Intern",
+        "source": "vanshb03",
+        "id": "d3d5fdb9-c25d-45d7-a617-31fea9a73ee2",
+        "date_posted": 1790959879,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796760542,
+        "url": "https://go.vansh.nyc/1Va",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The American Housing Corporation",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "16ae4151-3fd1-4b2a-9fce-a5a6628a733e",
+        "date_posted": 1796750366,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
