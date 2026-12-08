@@ -84050,5 +84050,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796695766,
+        "url": "https://go.vansh.nyc/1UC",
+        "locations": [
+            "Laramie, WY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RAVE Aerospace",
+        "title": "Software Engineering Intern, Test Automation",
+        "source": "vanshb03",
+        "id": "ffaa4a44-7760-4c62-8ef6-9651084cea91",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796695766,
+        "url": "https://go.vansh.nyc/1UD",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ByteDance",
+        "title": "Software Engineer Intern, Infrastructure Distributed Storage",
+        "source": "vanshb03",
+        "id": "db94716d-9ddd-426f-893d-fb13708b3742",
+        "date_posted": 1796695633,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
