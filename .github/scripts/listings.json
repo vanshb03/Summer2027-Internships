@@ -79867,13 +79867,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796285119,
+        "date_updated": 1796753338,
         "url": "https://go.vansh.nyc/1Q5",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Arcesium",
         "title": "Enterprise Technology Engineer Intern",
         "source": "vanshb03",
