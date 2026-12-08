@@ -84137,5 +84137,90 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796702266,
+        "url": "https://go.vansh.nyc/1UH",
+        "locations": [
+            "Northville, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cooper Standard",
+        "title": "AI & Digital Tools Intern, Fluids Product Development",
+        "source": "vanshb03",
+        "id": "255781d5-edc4-4b1e-9d19-1bc65d20923e",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796702269,
+        "url": "https://go.vansh.nyc/1UI",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Northrop Grumman",
+        "title": "AI and Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "f80fdda6-e4cd-4ae5-a570-194d4b432350",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796702376,
+        "url": "https://go.vansh.nyc/1UJ",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AeroVironment",
+        "title": "Data Analytics and GenAI Intern",
+        "source": "vanshb03",
+        "id": "cbedb240-2c66-4d01-8642-b9ae23b491e1",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796702376,
+        "url": "https://go.vansh.nyc/1UK",
+        "locations": [
+            "Simi Valley, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AeroVironment",
+        "title": "Data Analytics and Generative AI Intern",
+        "source": "vanshb03",
+        "id": "34ac9534-5afc-4964-8b12-3e747b42c1d3",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796702543,
+        "url": "https://go.vansh.nyc/1UL",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ViaSat",
+        "title": "Cybersecurity Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "8c230c25-a9e1-4f29-b5cb-c6ed0c53ef58",
+        "date_posted": 1796702451,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
