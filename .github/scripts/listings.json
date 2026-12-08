@@ -17128,13 +17128,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792731778,
+        "date_updated": 1796749758,
         "url": "https://go.vansh.nyc/gf",
         "locations": [
             "Liberty Township, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cryptic Vector",
         "title": "Full Stack Developer Intern",
         "source": "vanshb03",
@@ -17282,13 +17282,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792731778,
+        "date_updated": 1796749758,
         "url": "https://go.vansh.nyc/go",
         "locations": [
             "Liberty Township, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cryptic Vector",
         "title": "Full Stack Developer Intern",
         "source": "vanshb03",
