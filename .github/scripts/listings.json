@@ -21500,14 +21500,14 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796765977,
         "url": "https://go.vansh.nyc/Et",
         "locations": [
             "Delaware, OH",
             "Fort Lauderdale, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Vertiv",
         "title": "Design Engineering Intern",
         "source": "vanshb03",
@@ -84598,6 +84598,41 @@
         "source": "vanshb03",
         "id": "b45805b0-7a4f-4d17-ae3b-6385377d1072",
         "date_posted": 1796760432,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796765831,
+        "url": "https://go.vansh.nyc/1Vd",
+        "locations": [
+            "New York, NY",
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mercury",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "b182c7a7-e103-4555-8a5e-deb496dbe785",
+        "date_posted": 1796762231,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796765916,
+        "url": "https://go.vansh.nyc/1Ve",
+        "locations": [
+            "Santa Rosa, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keysight Technologies",
+        "title": "AI and Business Analytics Intern",
+        "source": "vanshb03",
+        "id": "3d5110ba-6b8e-47b7-ad78-37c758e6b27e",
+        "date_posted": 1796765842,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
