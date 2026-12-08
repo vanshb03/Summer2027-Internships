@@ -84240,5 +84240,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796710041,
+        "url": "https://go.vansh.nyc/1UO",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Samsung Semiconductor",
+        "title": "Generative AI Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "1444e76d-1f91-4069-9c39-58e68600deca",
+        "date_posted": 1796708421,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
