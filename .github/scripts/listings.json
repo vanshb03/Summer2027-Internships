@@ -84222,5 +84222,23 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796706411,
+        "url": "https://go.vansh.nyc/1UN",
+        "locations": [
+            "Detroit, MI",
+            "Charlotte, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ally Financial",
+        "title": "Technology Intern, Software Engineering",
+        "source": "vanshb03",
+        "id": "de4d7d37-8517-4ec2-815b-dda53fef8f97",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
