@@ -21268,13 +21268,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796744399,
         "url": "https://go.vansh.nyc/Eg",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Engineer Co-op, Design-for-Test",
         "source": "vanshb03",
@@ -31252,13 +31252,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1796744399,
         "url": "https://go.vansh.nyc/RK",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Engineering Co-op, AI/ML ASIC CAD",
         "source": "vanshb03",
@@ -84307,6 +84307,58 @@
         "source": "vanshb03",
         "id": "3941e6e7-541e-4bfe-adea-31548d5eacaa",
         "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796744207,
+        "url": "https://go.vansh.nyc/1UT",
+        "locations": [
+            "Beverly, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Axcelis Technologies",
+        "title": "Data Scientist Co-op",
+        "source": "vanshb03",
+        "id": "8d5e50ef-c720-46f2-b7d6-162b916c8de5",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796744207,
+        "url": "https://go.vansh.nyc/1UU",
+        "locations": [
+            "Virginia Beach, VA",
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Noblis",
+        "title": "Computer Hardware Integration Intern",
+        "source": "vanshb03",
+        "id": "ec10e950-34df-490d-82c4-2e6b75930895",
+        "date_posted": 1796740140,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796744233,
+        "url": "https://go.vansh.nyc/1UV",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Medpace",
+        "title": "Software Development Co-op",
+        "source": "vanshb03",
+        "id": "ffec8bc2-ce6d-4403-99c9-d32dc0cbdce5",
+        "date_posted": 1796738580,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
