@@ -43,7 +43,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Noblis | Computer Hardware Integration Intern | Virginia Beach, VA</br>San Diego, CA | <a href="https://go.vansh.nyc/1UU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Milliman | AI Product Engineer Intern, CMH Health | Remote</br>United States | <a href="https://go.vansh.nyc/1Uk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| Axcelis Technologies | Data Scientist Co-op | Beverly, MA | <a href="https://go.vansh.nyc/1UT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | STV | Data Analyst Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1UB?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | ProArch | Cybersecurity Intern, Security Consulting | Rochester, NY | <a href="https://go.vansh.nyc/1TK?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | G2 | AI Engineering Intern | Chicago, IL | <a href="https://go.vansh.nyc/1Ut?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
@@ -371,7 +373,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Software Engineering Co-op, Enterprise Applications | Plymouth, MI | <a href="https://go.vansh.nyc/RH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | ↳ | Software Engineering Co-op, Embedded Software | Palo Alto, CA | <a href="https://go.vansh.nyc/RI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | ↳ | Software Engineering Co-op, Applied AI | Palo Alto, CA | <a href="https://go.vansh.nyc/RJ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
-| ↳ | Engineering Co-op, AI/ML ASIC CAD | Palo Alto, CA | <a href="https://go.vansh.nyc/RK?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | MDA | Software Engineering Intern | Brampton, Canada | <a href="https://go.vansh.nyc/Rk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | ↳ | Engineering Intern, DevOps | Montreal, Canada | <a href="https://go.vansh.nyc/Rl?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | ↳ | Engineering Intern, Python Test Data Processing | Montreal, Canada | <a href="https://go.vansh.nyc/Rm?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
@@ -413,7 +414,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Marvell | Firmware Engineer Intern | Ottawa, Canada | <a href="https://go.vansh.nyc/Ej?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 01 |
 | Rivian | Engineering Co-op, Machine Learning Hardware | Palo Alto, CA | <a href="https://go.vansh.nyc/E4?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
 | ↳ | Design Verification Co-op, Neural Engine | Palo Alto, CA | <a href="https://go.vansh.nyc/E5?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
-| ↳ | Engineer Co-op, Design-for-Test | Palo Alto, CA | <a href="https://go.vansh.nyc/Eg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
 | Peraton | Software Engineering Co-op | San Diego, CA | <a href="https://go.vansh.nyc/1o9?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
 | Plot Technologies | Applied AI Co-op | New York, NY | <a href="https://go.vansh.nyc/1eP?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 29 |
 | Honeywell | Artificial Intelligence/Machine Learning Co-op | United States | <a href="https://go.vansh.nyc/1o5?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 29 |
@@ -731,6 +731,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Amazon.com Services LLC | Hardware Development Engineer Intern | Bellevue, WA | 🔒 | Oct 19 |
 | ABB | Integrated Motor Drive Software Co-op | Greenville, SC | 🔒 | Oct 19 |
 | TMX Group | DevOps Intern | Montreal, Canada | 🔒 | Oct 18 |
+| Rivian | Engineering Co-op, AI/ML ASIC CAD | Palo Alto, CA | 🔒 | Oct 18 |
 | Manulife Financial | AI Intern | Toronto, ON, Canada | 🔒 | Oct 18 |
 | ↳ | AI Co-op | Toronto, ON, Canada | 🔒 | Oct 18 |
 | Manhattan Associates | A.I. Developer Co-op | Remote</br>United States | 🔒 | Oct 18 |
@@ -849,6 +850,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Mindex | Software Engineer Co-op | Rochester, NY | 🔒 | Oct 02 |
 | Regeneron Pharmaceuticals | Data Science & Digital Innovation Co-op, Preclinical Manufacturing & Research IT | Tarrytown, NY | 🔒 | Oct 01 |
 | Skyband Systems | Software Engineer Intern | Kirkland, WA | 🔒 | Sep 30 |
+| Rivian | Engineer Co-op, Design-for-Test | Palo Alto, CA | 🔒 | Sep 30 |
 | Cisco | Software Engineer II Co-op | Maynard, MA | 🔒 | Sep 30 |
 | ↳ | Software Engineer I Co-op | Maynard, MA | 🔒 | Sep 30 |
 | Cisco | Physical Design Engineer I Co-op | Maynard, MA | 🔒 | Sep 29 |
