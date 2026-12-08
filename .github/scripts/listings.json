@@ -39344,13 +39344,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796762368,
         "url": "https://go.vansh.nyc/136",
         "locations": [
             "Atlanta, GA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Intercontinental Exchange",
         "title": "Cybersecurity Architect Intern",
         "source": "vanshb03",
@@ -64677,13 +64677,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794526545,
+        "date_updated": 1796762368,
         "url": "https://go.vansh.nyc/1xZ",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Muon Space",
         "title": "Security Engineering Intern",
         "source": "vanshb03",
@@ -84564,6 +84564,23 @@
         "source": "vanshb03",
         "id": "16ae4151-3fd1-4b2a-9fce-a5a6628a733e",
         "date_posted": 1796750366,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796762229,
+        "url": "https://go.vansh.nyc/1Vb",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Waymo",
+        "title": "Machine Learning Engineer Intern",
+        "source": "vanshb03",
+        "id": "7e4b1b0e-7ae2-45e1-b7bb-e54f667a8f0d",
+        "date_posted": 1796760489,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
