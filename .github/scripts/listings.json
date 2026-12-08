@@ -84636,5 +84636,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796767652,
+        "url": "https://go.vansh.nyc/1Vf",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "LinkedIn",
+        "title": "Information Security Engineering Intern, Detection and Response",
+        "source": "vanshb03",
+        "id": "c2fe4a66-946b-43fc-a9d5-512042cd68d8",
+        "date_posted": 1796765552,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
