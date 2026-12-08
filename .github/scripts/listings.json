@@ -84584,5 +84584,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796764032,
+        "url": "https://go.vansh.nyc/1Vc",
+        "locations": [
+            "North Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AbbVie",
+        "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+        "source": "vanshb03",
+        "id": "b45805b0-7a4f-4d17-ae3b-6385377d1072",
+        "date_posted": 1796760432,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
