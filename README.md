@@ -90,6 +90,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | CME Group | Data & Analytics Intern 🛂 | Chicago, IL | <a href="https://go.vansh.nyc/1TO?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | Clyde Companies | Enterprise Business Solutions Intern | Lindon, UT | <a href="https://go.vansh.nyc/1TM?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | Bristol Myers Squibb | Agentic AI & Enterprise Workflow Automation Intern | Remote</br>United States</br>Princeton, NJ | <a href="https://go.vansh.nyc/1UG?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
+| Ally Financial | Technology Intern, Software Engineering | Detroit, MI</br>Charlotte, NC | <a href="https://go.vansh.nyc/1UN?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | AeroVironment | Data Analytics and GenAI Intern | Albuquerque, NM | <a href="https://go.vansh.nyc/1UJ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | ↳ | Data Analytics and Generative AI Intern | Simi Valley, CA | <a href="https://go.vansh.nyc/1UK?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | Squarepoint Capital | Software Developer Intern | Montreal, Canada | <a href="https://go.vansh.nyc/1Tw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 05 |
