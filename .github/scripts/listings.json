@@ -70634,13 +70634,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795218423,
+        "date_updated": 1796756984,
         "url": "https://go.vansh.nyc/1Fk",
         "locations": [
             "Ankeny, IA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mom's Meals",
         "title": "Software Quality Assurance (QA) Intern",
         "source": "vanshb03",
@@ -70929,13 +70929,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795220369,
+        "date_updated": 1796756984,
         "url": "https://go.vansh.nyc/1FE",
         "locations": [
             "Ankeny, IA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mom's Meals",
         "title": "Salesforce Developer Intern",
         "source": "vanshb03",
