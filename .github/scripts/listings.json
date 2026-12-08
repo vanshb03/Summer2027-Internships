@@ -39704,13 +39704,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796740758,
         "url": "https://go.vansh.nyc/13r",
         "locations": [
             "Montreal, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TobogganLabs",
         "title": "Data Science Intern",
         "source": "vanshb03",
@@ -55183,13 +55183,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794157597,
+        "date_updated": 1796740758,
         "url": "https://go.vansh.nyc/1mY",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ACLU Kentucky",
         "title": "Undergraduate Software Engineer Intern, Technology and Analytics (Educate Pod)",
         "source": "vanshb03",
