@@ -44,6 +44,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Noblis | Computer Hardware Integration Intern | Virginia Beach, VA</br>San Diego, CA | <a href="https://go.vansh.nyc/1UU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
+| HRL Laboratories, LLC | GNC Embedded Software Engineer Co-op | Malibu, CA | <a href="https://go.vansh.nyc/1V3?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Milliman | AI Product Engineer Intern, CMH Health | Remote</br>United States | <a href="https://go.vansh.nyc/1Uk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | Axcelis Technologies | Data Scientist Co-op | Beverly, MA | <a href="https://go.vansh.nyc/1UT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | STV | Data Analyst Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1UB?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
