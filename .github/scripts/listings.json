@@ -73475,13 +73475,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795572989,
+        "date_updated": 1796713782,
         "url": "https://go.vansh.nyc/1IQ",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "NSUF Agentic Workflow Development Intern",
         "source": "vanshb03",
