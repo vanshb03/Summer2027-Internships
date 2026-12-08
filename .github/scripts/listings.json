@@ -61321,13 +61321,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1796738961,
         "url": "https://go.vansh.nyc/1tB",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wing",
         "title": "Data Scientist Intern",
         "source": "vanshb03",
