@@ -33578,13 +33578,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793120876,
+        "date_updated": 1796751561,
         "url": "https://go.vansh.nyc/W2",
         "locations": [
             "San Diego, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Peraton",
         "title": "Cybersecurity Engineer Co-op",
         "source": "vanshb03",
@@ -82590,13 +82590,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796431043,
+        "date_updated": 1796751561,
         "url": "https://go.vansh.nyc/1SZ",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Skanska",
         "title": "Data Intern",
         "source": "vanshb03",
