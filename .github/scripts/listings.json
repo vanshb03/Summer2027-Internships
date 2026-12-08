@@ -21058,13 +21058,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796746272,
         "url": "https://go.vansh.nyc/E4",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Engineering Co-op, Machine Learning Hardware",
         "source": "vanshb03",
@@ -40064,13 +40064,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796746272,
         "url": "https://go.vansh.nyc/13M",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zus Health",
         "title": "Data Acquisition Software Engineering Co-op",
         "source": "vanshb03",
@@ -84359,6 +84359,41 @@
         "source": "vanshb03",
         "id": "ffec8bc2-ce6d-4403-99c9-d32dc0cbdce5",
         "date_posted": 1796738580,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796746006,
+        "url": "https://go.vansh.nyc/1UX",
+        "locations": [
+            "Mt Laurel, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Innovative Defense Technologies",
+        "title": "Tactical Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "663f0648-bdf7-4f0d-9794-0a37a8dc149a",
+        "date_posted": 1796739748,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796746006,
+        "url": "https://go.vansh.nyc/1UY",
+        "locations": [
+            "Mt Laurel, NJ",
+            "Arlington, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Innovative Defense Technologies",
+        "title": "AI Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f6832df3-3cd2-4b19-ab9f-095af9adbc4f",
+        "date_posted": 1796740187,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
