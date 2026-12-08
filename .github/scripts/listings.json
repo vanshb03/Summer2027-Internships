@@ -6212,13 +6212,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853224,
+        "date_updated": 1796717038,
         "url": "https://go.vansh.nyc/62",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Software Engineer Intern, Intelligent Creation-Camera",
         "source": "vanshb03",
@@ -6263,13 +6263,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853233,
+        "date_updated": 1796717038,
         "url": "https://go.vansh.nyc/65",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -6331,13 +6331,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853266,
+        "date_updated": 1796717038,
         "url": "https://go.vansh.nyc/69",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Software Engineer Intern, Shoot Experience Optimization",
         "source": "vanshb03",
@@ -6433,13 +6433,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853283,
+        "date_updated": 1796717038,
         "url": "https://go.vansh.nyc/6f",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Backend Software Engineer Intern, PGC-Digital Content Center",
         "source": "vanshb03",
@@ -6467,13 +6467,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853292,
+        "date_updated": 1796717038,
         "url": "https://go.vansh.nyc/6h",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Backend Software Engineer Intern, Search",
         "source": "vanshb03",
@@ -6586,13 +6586,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853325,
+        "date_updated": 1796717038,
         "url": "https://go.vansh.nyc/6o",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Offers Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Software Engineer Intern, Agentic Creation-Effect Platform",
         "source": "vanshb03",
@@ -6688,13 +6688,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853363,
+        "date_updated": 1796717038,
         "url": "https://go.vansh.nyc/6u",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Software Engineer Intern, TikTok-Agentic Creation-AIGC",
         "source": "vanshb03",
@@ -84254,6 +84254,23 @@
         "source": "vanshb03",
         "id": "1444e76d-1f91-4069-9c39-58e68600deca",
         "date_posted": 1796708421,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796716657,
+        "url": "https://go.vansh.nyc/1UP",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Takeda",
+        "title": "Process Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "c2742b71-b514-44cb-8683-3ea7452dde62",
+        "date_posted": 1796601600,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
