@@ -84704,5 +84704,92 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796772998,
+        "url": "https://go.vansh.nyc/1Vj",
+        "locations": [
+            "San Jose, CA",
+            "Carlsbad, CA",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ViaSat",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "1f5495d6-0c65-4563-9cc4-9b3fd5e4f1b4",
+        "date_posted": 1796765580,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796772998,
+        "url": "https://go.vansh.nyc/1Vk",
+        "locations": [
+            "Arden Hills, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Boston Scientific",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "31ae2fac-e997-4c7b-a312-d08fa19885b2",
+        "date_posted": 1796771212,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796773033,
+        "url": "https://go.vansh.nyc/1Vl",
+        "locations": [
+            "Louisville, KY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kentucky Farm Bureau",
+        "title": "Application Programmer Analyst Intern",
+        "source": "vanshb03",
+        "id": "5c4e352b-e843-46bd-a824-0f9763d777cc",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796773033,
+        "url": "https://go.vansh.nyc/1Vm",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "caa3cc04-709a-4d33-9828-0be87a69c859",
+        "date_posted": 1796771225,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796773176,
+        "url": "https://go.vansh.nyc/1Vn",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Absci",
+        "title": "AI Research Intern, Antibody Design",
+        "source": "vanshb03",
+        "id": "3cb8c108-a3c3-45fc-b1b9-16b5df3f723d",
+        "date_posted": 1796761101,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
