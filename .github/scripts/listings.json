@@ -69295,13 +69295,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795134922,
+        "date_updated": 1796688155,
         "url": "https://go.vansh.nyc/1DI",
         "locations": [
             "Newark, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lucid Motors",
         "title": "AI & Data Intern, Applied AI/Machine Learning",
         "source": "vanshb03",
@@ -83807,6 +83807,75 @@
         "source": "vanshb03",
         "id": "60e43aa2-a6f6-46f8-b0e1-8b76cdc3133b",
         "date_posted": 1796684773,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796687851,
+        "url": "https://go.vansh.nyc/1Um",
+        "locations": [
+            "San Jose, CA",
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Lanteris Space",
+        "title": "Quality Engineering Intern, AI Integration & Data Analytics",
+        "source": "vanshb03",
+        "id": "df98b38c-6065-4600-ba4f-767efb5d26d4",
+        "date_posted": 1796681205,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796687918,
+        "url": "https://go.vansh.nyc/1Un",
+        "locations": [
+            "Dublin, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "OCLC",
+        "title": "Security Engineer Intern",
+        "source": "vanshb03",
+        "id": "f350ee0f-4f36-4d11-a7a8-3a4126839e81",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796687918,
+        "url": "https://go.vansh.nyc/1Uo",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marvell",
+        "title": "Synthesis and STA Intern",
+        "source": "vanshb03",
+        "id": "e17d8df5-f00a-437e-8b55-1c35bd2aab7e",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796687991,
+        "url": "https://go.vansh.nyc/1Up",
+        "locations": [
+            "Colorado Springs, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trace3",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "e756ef43-5306-4f4c-be4e-23e2a60f92e6",
+        "date_posted": 1796687211,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
