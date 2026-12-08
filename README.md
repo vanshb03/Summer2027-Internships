@@ -47,6 +47,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Waymo | Machine Learning Engineer Intern | Mountain View, CA | <a href="https://go.vansh.nyc/1Vb?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
+| ViaSat | Software Engineer Intern | San Jose, CA</br>Carlsbad, CA</br>New York, NY | <a href="https://go.vansh.nyc/1Vj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | The American Housing Corporation | Software Engineering Intern | Austin, TX | <a href="https://go.vansh.nyc/1Va?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Smartsheet Job Ads | Software Engineering Intern, Knowledge Graph | Bellevue, WA | <a href="https://go.vansh.nyc/1V5?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Samsung Research America Internship | Computational Designer, 3D Specialist Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1V7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
@@ -59,6 +60,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Innovative Defense Technologies | Tactical Software Engineer Intern | Mt Laurel, NJ | <a href="https://go.vansh.nyc/1UX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | ↳ | AI Software Engineer Intern | Mt Laurel, NJ</br>Arlington, VA | <a href="https://go.vansh.nyc/1UY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Geoprobe Systems | Software Development Intern | Salina, KS | <a href="https://go.vansh.nyc/1Vh?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
+| Boston Scientific | Software Engineer Intern | Arden Hills, MN | <a href="https://go.vansh.nyc/1Vk?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
+| Amazon | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1Vm?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
+| Absci | AI Research Intern, Antibody Design | New York, NY | <a href="https://go.vansh.nyc/1Vn?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL | <a href="https://go.vansh.nyc/1Vc?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | XPENG Motors | Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA | <a href="https://go.vansh.nyc/1Ul?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | ViaSat | Cybersecurity Software Engineer Intern | Carlsbad, CA | <a href="https://go.vansh.nyc/1UL?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
@@ -81,6 +85,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | KPMG | Cybersecurity Incident Response Intern | Montreal, Canada</br>Quebec City, Canada | <a href="https://go.vansh.nyc/1TZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | ↳ | Cyber Security Intern | <details><summary>**5 locations**</summary>Montreal, Canada</br>Brossard, Canada</br>Mount Royal, Canada</br>Saint-Laurent, Canada</br>Terrebonne, Canada</details> | <a href="https://go.vansh.nyc/1TW?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | ↳ | Cyber Security Intern, Risk Services | Montreal, Canada | <a href="https://go.vansh.nyc/1TV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| Kentucky Farm Bureau | Application Programmer Analyst Intern | Louisville, KY | <a href="https://go.vansh.nyc/1Vl?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | IDT | AI Software Engineer Intern | Mount Laurel, NJ | <a href="https://go.vansh.nyc/1Vg?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | iCapital Network | Platform Infrastructure Intern | New York, NY | <a href="https://go.vansh.nyc/1Ua?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | ↳ | Data Governance, Engineering and Analytics Intern | New York, NY | <a href="https://go.vansh.nyc/1U3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
