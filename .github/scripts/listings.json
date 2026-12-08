@@ -84274,5 +84274,24 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796717529,
+        "url": "https://go.vansh.nyc/1UQ",
+        "locations": [
+            "Bartlesville, OK",
+            "Houston, TX",
+            "Anchorage, AK"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ConocoPhillips",
+        "title": "Information Technology Intern",
+        "source": "vanshb03",
+        "id": "94d7923d-ceaa-4984-a532-9206a27753c5",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
