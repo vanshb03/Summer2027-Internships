@@ -45,6 +45,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Milliman | AI Product Engineer Intern, CMH Health | Remote</br>United States | <a href="https://go.vansh.nyc/1Uk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | ProArch | Cybersecurity Intern, Security Consulting | Rochester, NY | <a href="https://go.vansh.nyc/1TK?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
+| G2 | AI Engineering Intern | Chicago, IL | <a href="https://go.vansh.nyc/1Ut?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | Constellation Energy | AI Analyst Co-op | Baltimore, MD | <a href="https://go.vansh.nyc/1TS?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | ProArch | Cybersecurity Intern, Security Consulting | Atlanta, GA | <a href="https://go.vansh.nyc/1TF?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 05 |
 | Hammond Power Solutions | Software Developer Co-op, SharePoint & Automation | Guelph, Canada | <a href="https://go.vansh.nyc/1TJ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 05 |
