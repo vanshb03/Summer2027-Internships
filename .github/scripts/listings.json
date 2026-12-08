@@ -48031,14 +48031,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793743743,
+        "date_updated": 1796748007,
         "url": "https://go.vansh.nyc/1eD",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "M3USA",
         "title": "AI Engineering Intern",
         "source": "vanshb03",
@@ -61064,14 +61064,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1796748007,
         "url": "https://go.vansh.nyc/1tm",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "M3 USA",
         "title": "AI Engineering Intern (Remote)",
         "source": "vanshb03",
@@ -84394,6 +84394,40 @@
         "source": "vanshb03",
         "id": "f6832df3-3cd2-4b19-ab9f-095af9adbc4f",
         "date_posted": 1796740187,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796747809,
+        "url": "https://go.vansh.nyc/1UZ",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marmon Holdings",
+        "title": "ERP Data Reporting Intern",
+        "source": "vanshb03",
+        "id": "76eab1c3-a62a-46ab-bd56-491094fade6e",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796747809,
+        "url": "https://go.vansh.nyc/1V0",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marmon Holdings",
+        "title": "AI Development Intern, Data Services",
+        "source": "vanshb03",
+        "id": "06f10081-d5ab-4a8e-8acd-572763593691",
+        "date_posted": 1796688000,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
