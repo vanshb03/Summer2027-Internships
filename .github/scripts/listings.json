@@ -80430,13 +80430,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796285203,
+        "date_updated": 1796771426,
         "url": "https://go.vansh.nyc/1QC",
         "locations": [
             "Orem, UT"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Clyde Companies",
         "title": "Business Intelligence Intern",
         "source": "vanshb03",
@@ -84650,6 +84650,57 @@
         "source": "vanshb03",
         "id": "c2fe4a66-946b-43fc-a9d5-512042cd68d8",
         "date_posted": 1796765552,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796771167,
+        "url": "https://go.vansh.nyc/1Vg",
+        "locations": [
+            "Mount Laurel, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "IDT",
+        "title": "AI Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "9eb894b7-b46a-472a-ac84-b4d1a109a3c5",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796771233,
+        "url": "https://go.vansh.nyc/1Vh",
+        "locations": [
+            "Salina, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Geoprobe Systems",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "6e2dc91f-9213-447a-8c86-7e8f6215eb24",
+        "date_posted": 1796769388,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796771375,
+        "url": "https://go.vansh.nyc/1Vi",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Internships",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "33acb032-6399-46c5-8c65-de88d920d8f0",
+        "date_posted": 1796613672,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
