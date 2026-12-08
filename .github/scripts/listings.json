@@ -84465,5 +84465,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796758637,
+        "url": "https://go.vansh.nyc/1V4",
+        "locations": [
+            "Newark, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lucid Motors",
+        "title": "IT AI Engineering Intern",
+        "source": "vanshb03",
+        "id": "092c6058-8f2c-415c-83e0-9ab10bdeb275",
+        "date_posted": 1796756057,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796758753,
+        "url": "https://go.vansh.nyc/1V5",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Smartsheet Job Ads",
+        "title": "Software Engineering Intern, Knowledge Graph",
+        "source": "vanshb03",
+        "id": "4dd33215-5f06-4cf9-a1a6-3b3c6ab958cd",
+        "date_posted": 1796757606,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
