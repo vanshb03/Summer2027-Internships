@@ -84293,5 +84293,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796731504,
+        "url": "https://go.vansh.nyc/1UR",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Haskell",
+        "title": "System Analytics Intern",
+        "source": "vanshb03",
+        "id": "3941e6e7-541e-4bfe-adea-31548d5eacaa",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
