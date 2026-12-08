@@ -84033,5 +84033,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796692006,
+        "url": "https://go.vansh.nyc/1UB",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "STV",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "3af83312-dcc6-43a0-916a-28bd92b52b72",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
