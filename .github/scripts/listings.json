@@ -84995,5 +84995,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796803600,
+        "url": "https://go.vansh.nyc/1VG",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Emerson Electric",
+        "title": "Cloud Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "65951898-2f27-4f40-a92b-14565f42549e",
+        "date_posted": 1796802064,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
