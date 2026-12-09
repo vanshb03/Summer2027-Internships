@@ -53323,13 +53323,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793993919,
+        "date_updated": 1796782305,
         "url": "https://go.vansh.nyc/1kV",
         "locations": [
             "Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nuclear Promise X",
         "title": "Software Developer Intern",
         "source": "vanshb03",
@@ -84941,6 +84941,23 @@
         "source": "vanshb03",
         "id": "2cc8e764-2e39-4400-852f-a9daecd7b30e",
         "date_posted": 1796773324,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796782000,
+        "url": "https://go.vansh.nyc/1Vz",
+        "locations": [
+            "Chantilly, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Aerospace Corporation",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "2e6733af-7aed-48ea-abc9-e435c32f3550",
+        "date_posted": 1796688000,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
