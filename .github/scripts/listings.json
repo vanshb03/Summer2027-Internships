@@ -68352,13 +68352,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795043460,
+        "date_updated": 1796848896,
         "url": "https://go.vansh.nyc/1Cw",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Samsung Semiconductor",
         "title": "LLM Inference Acceleration Architecture Intern, Distributed Memory-Centric Accelerators",
         "source": "vanshb03",
@@ -85369,6 +85369,40 @@
         "source": "vanshb03",
         "id": "1566d4bb-88d5-49bb-8c6f-2c47837447fd",
         "date_posted": 1796845664,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796848817,
+        "url": "https://go.vansh.nyc/1Wa",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lanteris Space",
+        "title": "Flight Software Intern, Integrated Computer Unit (ICU)",
+        "source": "vanshb03",
+        "id": "451b1316-c18a-49aa-bf06-fbfee20a6d50",
+        "date_posted": 1796843309,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796848817,
+        "url": "https://go.vansh.nyc/1Wb",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lanteris Space",
+        "title": "Flight Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "7cf36d71-5dac-4013-b7bd-28cd0a78d17a",
+        "date_posted": 1796843309,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
