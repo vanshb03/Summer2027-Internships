@@ -12936,14 +12936,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792511227,
+        "date_updated": 1796778582,
         "url": "https://go.vansh.nyc/cl",
         "locations": [
             "SF",
             "NYC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Patreon",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -39568,13 +39568,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796778582,
         "url": "https://go.vansh.nyc/13j",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Patreon",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -72720,13 +72720,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795496744,
+        "date_updated": 1796778582,
         "url": "https://go.vansh.nyc/1HR",
         "locations": [
             "Redondo Beach, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Impulse Space",
         "title": "Information Security Intern",
         "source": "vanshb03",
