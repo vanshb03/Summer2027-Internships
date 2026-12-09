@@ -24822,13 +24822,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1796841749,
         "url": "https://go.vansh.nyc/Iz",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Decagon",
         "title": "Engineering Intern",
         "source": "vanshb03",
@@ -66808,13 +66808,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794872118,
+        "date_updated": 1796841749,
         "url": "https://go.vansh.nyc/1Ay",
         "locations": [
             "Redondo Beach, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Impulse Space",
         "title": "Digital Design Engineering Intern, FPGA/ASIC",
         "source": "vanshb03",
@@ -84776,13 +84776,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796773176,
+        "date_updated": 1796841749,
         "url": "https://go.vansh.nyc/1Vn",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Absci",
         "title": "AI Research Intern, Antibody Design",
         "source": "vanshb03",
@@ -85317,6 +85317,41 @@
         "source": "vanshb03",
         "id": "fda286a8-118f-4781-9a4d-9eb2eaa93f40",
         "date_posted": 1796836121,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796841584,
+        "url": "https://go.vansh.nyc/1W5",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "title": "Security Analyst Intern",
+        "source": "vanshb03",
+        "id": "1f312634-8c4c-450e-a94f-46080559f20e",
+        "date_posted": 1796765842,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796841690,
+        "url": "https://go.vansh.nyc/1W6",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bayesian Health",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "ba7fab37-e53f-4de1-9619-188635c92295",
+        "date_posted": 1796836488,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
