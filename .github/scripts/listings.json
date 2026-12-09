@@ -84876,5 +84876,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796774753,
+        "url": "https://go.vansh.nyc/1Vu",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "T-Mobile",
+        "title": "Software Engineering Intern, AI & Data Intelligence",
+        "source": "vanshb03",
+        "id": "f0c64c57-2f0c-4cb4-bcde-f1a8385f1c4a",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796774860,
+        "url": "https://go.vansh.nyc/1Vv",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ambiq",
+        "title": "Physical Design Intern",
+        "source": "vanshb03",
+        "id": "416c33b1-cc7e-4083-9b1e-84c101ca00fd",
+        "date_posted": 1796766804,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796774874,
+        "url": "https://go.vansh.nyc/1Vw",
+        "locations": [
+            "Melbourne, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "L3Harris Technologies",
+        "title": "Software/Cloud Engineer Intern",
+        "source": "vanshb03",
+        "id": "b46f0536-eade-4c30-9e1f-eac6ac676f34",
+        "date_posted": 1796773324,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796774874,
+        "url": "https://go.vansh.nyc/1Vx",
+        "locations": [
+            "Exton, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "DME Intern",
+        "source": "vanshb03",
+        "id": "2cc8e764-2e39-4400-852f-a9daecd7b30e",
+        "date_posted": 1796773324,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
