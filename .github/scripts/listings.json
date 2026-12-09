@@ -5268,13 +5268,13 @@
         "season": "Fall"
     },
     {
-        "date_updated": 1785180883,
+        "date_updated": 1796845238,
         "url": "https://go.vansh.nyc/5a",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Chicago Trading Company",
         "title": "Quant Trading Intern",
         "source": "vanshb03",
@@ -6888,13 +6888,13 @@
         "season": "Fall"
     },
     {
-        "date_updated": 1786024271,
+        "date_updated": 1796845238,
         "url": "https://go.vansh.nyc/6E",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Chicago Trading Company",
         "title": "Quant Trading Intern",
         "source": "vanshb03",
@@ -9257,13 +9257,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1796845238,
         "url": "https://go.vansh.nyc/8S",
         "locations": [
             "Delaware, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Vertiv",
         "title": "UI/UX Design Intern",
         "source": "vanshb03",
@@ -38882,13 +38882,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1796845238,
         "url": "https://go.vansh.nyc/12F",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Capstone Investment Advisors",
         "title": "Execution Tech Intern",
         "source": "vanshb03",
@@ -82368,13 +82368,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796429264,
+        "date_updated": 1796845238,
         "url": "https://go.vansh.nyc/1SL",
         "locations": [
             "Seattle, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "McKinstry",
         "title": "Software Development Intern, AI",
         "source": "vanshb03",
@@ -82453,13 +82453,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1796429437,
+        "date_updated": 1796845238,
         "url": "https://go.vansh.nyc/1SQ",
         "locations": [
             "Seattle, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "McKinstry",
         "title": "AI Software Development Intern",
         "source": "vanshb03",
