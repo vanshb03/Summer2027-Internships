@@ -85012,5 +85012,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796807333,
+        "url": "https://go.vansh.nyc/1VH",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Medpace",
+        "title": "Information Security Intern",
+        "source": "vanshb03",
+        "id": "1011e2e9-b8dc-4e67-b3fc-1064af9640a2",
+        "date_posted": 1796803662,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
