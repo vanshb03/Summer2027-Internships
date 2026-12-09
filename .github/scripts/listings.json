@@ -49202,13 +49202,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793772517,
+        "date_updated": 1796839804,
         "url": "https://go.vansh.nyc/1fY",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Viam",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -85282,6 +85282,40 @@
         "title": "Information Security Intern",
         "source": "vanshb03",
         "id": "6cdd4552-7fd1-42c0-b429-ee3657f44d74",
+        "date_posted": 1796836121,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796839737,
+        "url": "https://go.vansh.nyc/1W3",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Gd Ais",
+        "title": "Software Engineer Intern, Crypto and Cross Domain Solutions",
+        "source": "vanshb03",
+        "id": "baf20065-6b00-4150-8e85-5dab5d9fdf7e",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796839737,
+        "url": "https://go.vansh.nyc/1W4",
+        "locations": [
+            "Chandler, AZ"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Iridium",
+        "title": "Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "fda286a8-118f-4781-9a4d-9eb2eaa93f40",
         "date_posted": 1796836121,
         "company_url": "",
         "is_visible": true,
