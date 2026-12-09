@@ -55,7 +55,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Lanteris Space | Flight Software Intern, Integrated Computer Unit (ICU) | Palo Alto, CA | <a href="https://go.vansh.nyc/1Wa?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Flight Software Engineering Intern | Palo Alto, CA | <a href="https://go.vansh.nyc/1Wb?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Iridium | Data Engineering Intern 🇺🇸 | Chandler, AZ | <a href="https://go.vansh.nyc/1W4?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
-| iCapital Network | Post-Investments Technology Intern | New York, NY | <a href="https://go.vansh.nyc/1VQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| iCapital Network | AI Intern | New York, NY | <a href="https://go.vansh.nyc/1Wf?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| ↳ | Post-Investments Technology Intern | New York, NY | <a href="https://go.vansh.nyc/1VQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Hypercubic | Founding Software Engineer Intern, Backend 🛂 | San Francisco, CA | <a href="https://go.vansh.nyc/1Wd?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Goaly | Applied AI Engineer Intern | Palo Alto, CA | <a href="https://go.vansh.nyc/1We?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Forward Networks | AI Engineering Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/1W0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
