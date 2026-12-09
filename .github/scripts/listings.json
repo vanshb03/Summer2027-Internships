@@ -54532,13 +54532,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794071313,
+        "date_updated": 1796774592,
         "url": "https://go.vansh.nyc/1mc",
         "locations": [
             "Ottawa, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Kinaxis",
         "title": "Full Stack Developer Intern, C#",
         "source": "vanshb03",
@@ -83311,13 +83311,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796619982,
+        "date_updated": 1796774592,
         "url": "https://go.vansh.nyc/1TM",
         "locations": [
             "Lindon, UT"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Clyde Companies",
         "title": "Enterprise Business Solutions Intern",
         "source": "vanshb03",
@@ -84788,6 +84788,91 @@
         "source": "vanshb03",
         "id": "3cb8c108-a3c3-45fc-b1b9-16b5df3f723d",
         "date_posted": 1796761101,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796774280,
+        "url": "https://go.vansh.nyc/1Vp",
+        "locations": [
+            "Cedar Park, TX"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Firefly Aerospace",
+        "title": "Guidance, Navigation, & Controls (GNC) Intern",
+        "source": "vanshb03",
+        "id": "c7062769-9e61-484f-b00e-9b2f47450bab",
+        "date_posted": 1796666590,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796774283,
+        "url": "https://go.vansh.nyc/1Vq",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Proofpoint",
+        "title": "AI Platform Engineer Intern, Enterprise AI Enablement",
+        "source": "vanshb03",
+        "id": "20bd4844-3c35-4952-be2f-f61202d20fb6",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796774368,
+        "url": "https://go.vansh.nyc/1Vr",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Leidos",
+        "title": "Site Reliability Engineering Metrics Analyst Intern",
+        "source": "vanshb03",
+        "id": "e679bb5d-627a-47cf-b919-ae1e8d798d0b",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796774368,
+        "url": "https://go.vansh.nyc/1Vs",
+        "locations": [
+            "Pontiac, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Williams International",
+        "title": "Full Stack Developer Intern",
+        "source": "vanshb03",
+        "id": "9abfaa01-f438-4cee-83aa-9071f3af277e",
+        "date_posted": 1796772316,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796774532,
+        "url": "https://go.vansh.nyc/1Vt",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Scout AI",
+        "title": "Embedded Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "1c565613-a701-4841-a5e1-3d3a2293905f",
+        "date_posted": 1796770145,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
