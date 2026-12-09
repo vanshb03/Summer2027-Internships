@@ -85457,5 +85457,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796855911,
+        "url": "https://go.vansh.nyc/1Wf",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "iCapital Network",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "e41c8c64-13fc-45d8-97af-f8eb282affb3",
+        "date_posted": 1796852911,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
