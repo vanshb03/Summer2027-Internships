@@ -61269,13 +61269,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1796854217,
         "url": "https://go.vansh.nyc/1ty",
         "locations": [
             "Des Moines, IA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wellmark",
         "title": "Security Analyst Intern",
         "source": "vanshb03",
@@ -85403,6 +85403,57 @@
         "source": "vanshb03",
         "id": "7cf36d71-5dac-4013-b7bd-28cd0a78d17a",
         "date_posted": 1796843309,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796854140,
+        "url": "https://go.vansh.nyc/1Wc",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Smartsheet Job Ads",
+        "title": "Software Engineering Intern, Agent Engineering",
+        "source": "vanshb03",
+        "id": "b112d39a-3e59-4af5-8635-86047986d60e",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796854140,
+        "url": "https://go.vansh.nyc/1Wd",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Hypercubic",
+        "title": "Founding Software Engineer Intern, Backend",
+        "source": "vanshb03",
+        "id": "db815d13-7700-4162-b3e9-ffc72e5e0a0d",
+        "date_posted": 1796844869,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796854140,
+        "url": "https://go.vansh.nyc/1We",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Goaly",
+        "title": "Applied AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "4ce23bb6-8245-4e29-a587-d85f69e97048",
+        "date_posted": 1796847441,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
