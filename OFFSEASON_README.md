@@ -44,7 +44,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA | <a href="https://go.vansh.nyc/1VT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
-| Persona AI | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | <a href="https://go.vansh.nyc/1VU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| Persona AI | Reinforcement Learning Engineer Intern | Houston, TX</br>Pensacola, FL | <a href="https://go.vansh.nyc/1VX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| ↳ | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | <a href="https://go.vansh.nyc/1VU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Data Collection Engineer Intern | Houston, TX | <a href="https://go.vansh.nyc/1VV?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Noblis | Computer Hardware Integration Intern | Virginia Beach, VA</br>San Diego, CA | <a href="https://go.vansh.nyc/1UU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | HRL Laboratories, LLC | GNC Embedded Software Engineer Co-op | Malibu, CA | <a href="https://go.vansh.nyc/1V3?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
