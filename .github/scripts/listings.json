@@ -85080,5 +85080,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796830630,
+        "url": "https://go.vansh.nyc/1VQ",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "iCapital Network",
+        "title": "Post-Investments Technology Intern",
+        "source": "vanshb03",
+        "id": "8c16a9aa-e19f-431a-9acd-0b07d005c259",
+        "date_posted": 1796826017,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796830645,
+        "url": "https://go.vansh.nyc/1VR",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Schneider Electric",
+        "title": "Firmware/Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "88f43feb-cf25-4a1d-8661-2326888add6d",
+        "date_posted": 1796825100,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
