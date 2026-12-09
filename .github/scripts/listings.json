@@ -84961,5 +84961,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796789206,
+        "url": "https://go.vansh.nyc/1VC",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Generac",
+        "title": "Software Engineer Co-op",
+        "source": "vanshb03",
+        "id": "14344e55-d8c3-4bd5-a2e2-4b7f81e9a5c3",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796789349,
+        "url": "https://go.vansh.nyc/1VD",
+        "locations": [
+            "Menlo Park, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Autonomique",
+        "title": "Robotics/Physical AI Manipulation Intern",
+        "source": "vanshb03",
+        "id": "1da967f0-7a5b-4bb3-962b-ca1abf65a5a7",
+        "date_posted": 1796789267,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
