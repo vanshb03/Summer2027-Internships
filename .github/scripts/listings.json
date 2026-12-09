@@ -33012,13 +33012,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793099227,
+        "date_updated": 1796776800,
         "url": "https://go.vansh.nyc/Vl",
         "locations": [
             "Boulder, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Ricoh",
         "title": "Software Engineer Intern, Graphic Communications",
         "source": "vanshb03",
