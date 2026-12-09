@@ -100,7 +100,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Ahold Delhaize | Software Engineer Distribution & Transportation Co-op | United States | <a href="https://go.vansh.nyc/1Kp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Advanced Energy | Firmware Engineer Intern | Fort Collins, CO | <a href="https://go.vansh.nyc/1IO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Paccar | Vehicle Software Integration Engineer Intern | Denton, TX</br>Sunnyvale, CA | <a href="https://go.vansh.nyc/1Hr?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
-| Exowatt | Software & AI Intern | Austin, TX | <a href="https://go.vansh.nyc/1Hs?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 | Entegris | Cyber Threat Analyst Co-op | Chaska, MN | <a href="https://go.vansh.nyc/1I2?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 | Canadian Tire Corporation, Limited | Software Development Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Hf?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 | Boston Scientific | Software Test Engineer Co-op 🛂 | Waltham, MA | <a href="https://go.vansh.nyc/1HM?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
@@ -494,6 +493,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Super | Data Engineering Intern | Toronto, Canada | 🔒 | Nov 24 |
 | Hitachi | Data and Business Intelligence Analyst Intern | Toronto, Canada | 🔒 | Nov 24 |
 | Kinaxis | Data Foundations Intern, Data & Analytics | Ottawa, Canada</br>Remote</br>Canada | 🔒 | Nov 23 |
+| Exowatt | Software & AI Intern | Austin, TX | 🔒 | Nov 23 |
 | CesiumAstro | Software Engineering Intern 🇺🇸 | Austin, TX | 🔒 | Nov 22 |
 | Nottingham Spirk | Firmware Co-op | Cleveland, OH | 🔒 | Nov 20 |
 | Lumentum | AI Engineer Co-op | Ottawa, Canada | 🔒 | Nov 20 |
