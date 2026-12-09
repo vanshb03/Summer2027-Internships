@@ -52674,13 +52674,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793975933,
+        "date_updated": 1796823589,
         "url": "https://go.vansh.nyc/1k9",
         "locations": [
             "Cincinnati, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Western & Southern Financial Group",
         "title": "Software Developer Intern, Agency Systems",
         "source": "vanshb03",
@@ -85060,6 +85060,23 @@
         "source": "vanshb03",
         "id": "83e4a30f-b01b-4a09-9a71-9b47b8fd5b68",
         "date_posted": 1796679002,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796823515,
+        "url": "https://go.vansh.nyc/1VL",
+        "locations": [
+            "Andover, MA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Schneider Electric",
+        "title": "Security Analyst Co-op",
+        "source": "vanshb03",
+        "id": "cfb9ac2e-0968-4582-9521-64842b98f8fd",
+        "date_posted": 1796601600,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
