@@ -85046,5 +85046,22 @@
         "date_posted": 1796815067,
         "company_url": "",
         "is_visible": true
+    },
+    {
+        "date_updated": 1796818163,
+        "url": "https://go.vansh.nyc/1VK",
+        "locations": [
+            "Plano, TX"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Ericsson",
+        "title": "Integration Engineer Intern",
+        "source": "vanshb03",
+        "id": "83e4a30f-b01b-4a09-9a71-9b47b8fd5b68",
+        "date_posted": 1796679002,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
