@@ -84086,13 +84086,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796699226,
+        "date_updated": 1796850727,
         "url": "https://go.vansh.nyc/1UE",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartsheet Job Ads",
         "title": "Software Engineer Intern, Find Team",
         "source": "vanshb03",
