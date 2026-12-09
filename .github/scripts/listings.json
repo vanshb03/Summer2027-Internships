@@ -18628,13 +18628,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792812208,
+        "date_updated": 1796827197,
         "url": "https://go.vansh.nyc/hD",
         "locations": [
             "Cranberry Township, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "MSA Safety",
         "title": "AI Engineer Co-op",
         "source": "vanshb03",
@@ -78589,14 +78589,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796173766,
+        "date_updated": 1796827197,
         "url": "https://go.vansh.nyc/1OE",
         "locations": [
             "Orlando, FL",
             "Glendale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Disney",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
