@@ -85355,5 +85355,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796846864,
+        "url": "https://go.vansh.nyc/1W7",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Waymo",
+        "title": "Infrastructure Software Engineer Intern, Simulation",
+        "source": "vanshb03",
+        "id": "1566d4bb-88d5-49bb-8c6f-2c47837447fd",
+        "date_posted": 1796845664,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
