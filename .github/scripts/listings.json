@@ -85474,5 +85474,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796859474,
+        "url": "https://go.vansh.nyc/1Wg",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Stifel",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "654b8f60-a5e7-4f2b-88ee-e98bd52e3375",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796859682,
+        "url": "https://go.vansh.nyc/1Wh",
+        "locations": [
+            "Las Vegas, NV"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Redapt, Inc.",
+        "title": "Artificial Intelligence (AI) Intern",
+        "source": "vanshb03",
+        "id": "2464d3ee-972f-4fa5-8661-e4ef0552360c",
+        "date_posted": 1796848867,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
