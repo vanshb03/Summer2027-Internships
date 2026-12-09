@@ -34780,13 +34780,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793198120,
+        "date_updated": 1796834460,
         "url": "https://go.vansh.nyc/Xz",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Infleqtion",
         "title": "Quantum Software Intern",
         "source": "vanshb03",
@@ -85163,6 +85163,41 @@
         "source": "vanshb03",
         "id": "19cf62f7-0982-4467-84c5-467b7da5548e",
         "date_posted": 1796831330,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796834134,
+        "url": "https://go.vansh.nyc/1VW",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keysight Technologies",
+        "title": "Process AI Automation Intern",
+        "source": "vanshb03",
+        "id": "c679f2a9-7c63-4cb7-be92-33faaea11d25",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796834263,
+        "url": "https://go.vansh.nyc/1VX",
+        "locations": [
+            "Houston, TX",
+            "Pensacola, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Persona AI",
+        "title": "Reinforcement Learning Engineer Intern",
+        "source": "vanshb03",
+        "id": "4dbfb318-2c50-4d79-8fc8-d79e33ef913f",
+        "date_posted": 1796831984,
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
