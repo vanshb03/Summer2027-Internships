@@ -20818,13 +20818,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796832698,
         "url": "https://go.vansh.nyc/DQ",
         "locations": [
             "Allen, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "onsemi",
         "title": "Integrated Circuit Design Engineer Intern",
         "source": "vanshb03",
@@ -85114,5 +85114,57 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796832452,
+        "url": "https://go.vansh.nyc/1VT",
+        "locations": [
+            "Alexandria, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Systems Planning and Analysis",
+        "title": "Full Stack AI Developer Intern",
+        "source": "vanshb03",
+        "id": "d8cbfdc8-d3e7-4eae-bb6c-c032002beb29",
+        "date_posted": 1796827560,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796832530,
+        "url": "https://go.vansh.nyc/1VU",
+        "locations": [
+            "Pensacola, FL",
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Persona AI",
+        "title": "Perception Engineer Intern",
+        "source": "vanshb03",
+        "id": "5527ae30-bbac-4649-a225-98a20764d865",
+        "date_posted": 1796831390,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796832530,
+        "url": "https://go.vansh.nyc/1VV",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Persona AI",
+        "title": "Data Collection Engineer Intern",
+        "source": "vanshb03",
+        "id": "19cf62f7-0982-4467-84c5-467b7da5548e",
+        "date_posted": 1796831330,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
