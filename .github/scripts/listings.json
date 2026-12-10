@@ -85661,5 +85661,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796863024,
+        "url": "https://go.vansh.nyc/1Wu",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DFX5",
+        "title": "AWS Developer Intern",
+        "source": "vanshb03",
+        "id": "28c88916-dc2d-4d1e-a0d6-7481015fc20a",
+        "date_posted": 1796861207,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796863056,
+        "url": "https://go.vansh.nyc/1Wv",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ViaSat",
+        "title": "Full-Stack Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "5677a080-0063-4446-b45d-e009fcb9cc81",
+        "date_posted": 1796857020,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796863217,
+        "url": "https://go.vansh.nyc/1Ww",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Emerson Collective",
+        "title": "Technology Intern, Cyber Operations",
+        "source": "vanshb03",
+        "id": "e098f5f9-8e77-4e0b-ad9f-1e96459e66d2",
+        "date_posted": 1795555566,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
