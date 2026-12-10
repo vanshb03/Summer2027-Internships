@@ -3886,13 +3886,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1784881161,
+        "date_updated": 1796922638,
         "url": "https://go.vansh.nyc/3R",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Offers Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Radix Trading",
         "title": "Quantitative Technologist Intern, C++",
         "season": "Summer",
@@ -4924,14 +4924,14 @@
         "season": "Fall"
     },
     {
-        "date_updated": 1785124708,
+        "date_updated": 1796922638,
         "url": "https://go.vansh.nyc/4Q",
         "locations": [
             "Austin, TX",
             "New York"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Virtu Financial",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -22244,13 +22244,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1796922638,
         "url": "https://go.vansh.nyc/Fa",
         "locations": [
             "Rochester, MN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mayo Clinic",
         "title": "AI/ML Intern, Radiation Oncology",
         "source": "vanshb03",
@@ -85544,13 +85544,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796861226,
+        "date_updated": 1796922638,
         "url": "https://go.vansh.nyc/1Wl",
         "locations": [
             "Camas, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "nLIGHT",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -85816,13 +85816,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796875730,
+        "date_updated": 1796922638,
         "url": "https://go.vansh.nyc/1WI",
         "locations": [
             "Camas, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "nLIGHT",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -86071,6 +86071,41 @@
         "source": "vanshb03",
         "id": "2a4723d3-2e3f-4180-82b8-9ecf1fbd5129",
         "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796922403,
+        "url": "https://go.vansh.nyc/1WZ",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Draper",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "8f1f5c73-2b49-4804-8bf0-87db3dc99038",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796922495,
+        "url": "https://go.vansh.nyc/1X0",
+        "locations": [
+            "San Francisco, CA",
+            "Bellevue, WA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Salesforce",
+        "title": "DevOps Engineer Intern, Security & Government",
+        "source": "vanshb03",
+        "id": "70bae963-9812-44cf-8407-256e00eb5c8f",
+        "date_posted": 1796921715,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
