@@ -85904,5 +85904,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796882976,
+        "url": "https://go.vansh.nyc/1WN",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teradyne",
+        "title": "Software Engineering Co-op",
+        "source": "vanshb03",
+        "id": "e33d900e-d58a-4e1f-91a6-0047869824d7",
+        "date_posted": 1796719024,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
