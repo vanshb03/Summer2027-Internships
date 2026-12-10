@@ -53,6 +53,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Salesforce | DevOps Engineer Intern, Security & Government 🇺🇸 | San Francisco, CA</br>Bellevue, WA | <a href="https://go.vansh.nyc/1X0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Port Authority NY NJ | Regional Planning Intern | New York, NY | <a href="https://go.vansh.nyc/1WX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Menasha Corporation | Data Analytics Intern | Neenah, WI | <a href="https://go.vansh.nyc/1X4?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
+| General Dynamics Mission Systems, Inc. | Software Test Engineering Intern | Dedham, MA | <a href="https://go.vansh.nyc/1Xb?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Capital One | Data Scientist Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1WR?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | ↳ | Data Analytics Engineering Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1WS?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Bosch | A.I. Integration Intern | Albion, IN | <a href="https://go.vansh.nyc/1X8?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
@@ -78,6 +79,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | iCapital Network | AI Intern | New York, NY | <a href="https://go.vansh.nyc/1Wf?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Post-Investments Technology Intern | New York, NY | <a href="https://go.vansh.nyc/1VQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Hypercubic | Founding Software Engineer Intern, Backend 🛂 | San Francisco, CA | <a href="https://go.vansh.nyc/1Wd?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| Humble Robotics | Autonomy Engineer Intern, Data | San Francisco, CA | <a href="https://go.vansh.nyc/1Xa?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Goaly | Applied AI Engineer Intern | Palo Alto, CA | <a href="https://go.vansh.nyc/1We?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/1Wj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | AI Engineering Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/1W0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
