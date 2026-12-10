@@ -49,6 +49,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | <a href="https://go.vansh.nyc/1VU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Data Collection Engineer Intern | Houston, TX | <a href="https://go.vansh.nyc/1VV?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Halyard | AI Operator Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/1Wt?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| Teradyne | Software Engineering Co-op | North Reading, MA | <a href="https://go.vansh.nyc/1WN?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Noblis | Computer Hardware Integration Intern | Virginia Beach, VA</br>San Diego, CA | <a href="https://go.vansh.nyc/1UU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Motorola Solutions | Software Engineer Co-op | Gatineau, Canada | <a href="https://go.vansh.nyc/1Wq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | HRL Laboratories, LLC | GNC Embedded Software Engineer Co-op | Malibu, CA | <a href="https://go.vansh.nyc/1V3?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
