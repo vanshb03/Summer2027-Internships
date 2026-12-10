@@ -67,7 +67,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/1Wj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | AI Engineering Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/1W0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Software Engineer Intern, Java Apps Team | Santa Clara, CA | <a href="https://go.vansh.nyc/1W1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
-| DFX5 | AWS Developer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Wu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| DFX5 | AI Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Wx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| ↳ | AWS Developer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Wu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Bayesian Health | Data Science Intern | Remote</br>United States | <a href="https://go.vansh.nyc/1W6?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Amazon | Robotics Software Development Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Ws?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Williams International | Full Stack Developer Intern | Pontiac, MI | <a href="https://go.vansh.nyc/1Vs?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
