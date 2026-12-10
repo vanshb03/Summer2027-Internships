@@ -16765,13 +16765,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792731778,
+        "date_updated": 1796944264,
         "url": "https://go.vansh.nyc/fU",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Muon Space",
         "title": "Software Engineering Intern, GNC",
         "source": "vanshb03",
@@ -19197,14 +19197,14 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792917865,
+        "date_updated": 1796944264,
         "url": "https://go.vansh.nyc/BF",
         "locations": [
             "San Francisco, CA",
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Notion",
         "title": "Software Engineer Intern, Mobile",
         "season": "Winter",
