@@ -57495,14 +57495,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794267387,
+        "date_updated": 1796929823,
         "url": "https://go.vansh.nyc/1po",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Tonic",
         "title": "Forward Deployed Engineer Co-op, Data De-Identification",
         "source": "vanshb03",
@@ -63621,13 +63621,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794512365,
+        "date_updated": 1796929823,
         "url": "https://go.vansh.nyc/1wY",
         "locations": [
             "Holyoke, MA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "ISO New England",
         "title": "Cyber Adversary Defense Optimization Intern",
         "source": "vanshb03",
@@ -64354,13 +64354,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794525009,
+        "date_updated": 1796929823,
         "url": "https://go.vansh.nyc/1xG",
         "locations": [
             "Holyoke, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ISO New England",
         "title": "Operations Process Automation Developer Intern",
         "source": "vanshb03",
@@ -86123,6 +86123,23 @@
         "source": "vanshb03",
         "id": "fe73c859-dfa5-4818-b72d-026cf8e60766",
         "date_posted": 1796924239,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796929763,
+        "url": "https://go.vansh.nyc/1X3",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Winklevoss Capital",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "9033b9cd-11ea-4d1e-a604-db4e2a97ea0e",
+        "date_posted": 1796918356,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
