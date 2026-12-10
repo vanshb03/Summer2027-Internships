@@ -86194,5 +86194,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796938700,
+        "url": "https://go.vansh.nyc/1X8",
+        "locations": [
+            "Albion, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bosch",
+        "title": "A.I. Integration Intern",
+        "source": "vanshb03",
+        "id": "4bd059cd-bd84-4b19-ad9d-966baa779913",
+        "date_posted": 1796937080,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796938790,
+        "url": "https://go.vansh.nyc/1X9",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Smartsheet Job Ads",
+        "title": "Software Engineering Intern, Resource Management Team",
+        "source": "vanshb03",
+        "id": "9d8fc6d7-48be-45c0-9acd-e08647c3d610",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
