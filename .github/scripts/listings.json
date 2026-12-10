@@ -85938,5 +85938,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796893716,
+        "url": "https://go.vansh.nyc/1WQ",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Morgan Street",
+        "title": "Security Intern",
+        "source": "vanshb03",
+        "id": "39f121f5-59bc-4da3-bf85-c6b47dece1bb",
+        "date_posted": 1796708298,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
