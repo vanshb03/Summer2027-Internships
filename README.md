@@ -51,7 +51,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | State of North Carolina | From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction | United States | <a href="https://go.vansh.nyc/1X1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Salesforce | DevOps Engineer Intern, Security & Government 🇺🇸 | San Francisco, CA</br>Bellevue, WA | <a href="https://go.vansh.nyc/1X0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Port Authority NY NJ | Regional Planning Intern | New York, NY | <a href="https://go.vansh.nyc/1WX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| ClearEdge | Software Engineer Intern, Artificial Intelligence/Machine Learning | Annapolis Junction, MD | <a href="https://go.vansh.nyc/1WV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Capital One | Data Scientist Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1WR?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | ↳ | Data Analytics Engineering Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1WS?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Zotec Partners | Information Security Intern | Carmel, IN | <a href="https://go.vansh.nyc/1W2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
@@ -2260,6 +2259,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | BlinqLABS | Java Web Development Intern | Remote</br>United States | <a href="https://go.vansh.nyc/Qw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Feb 2021 |
 | Barkback | Software Intern | Santa Barbara, CA | <a href="https://go.vansh.nyc/Qv?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 2016 |
 | Northwestern Mutual | Application Development Intern | Milwaukee, WI | <a href="https://go.vansh.nyc/Qu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 2015 |
+| ClearEdge | Software Engineer Intern, Artificial Intelligence/Machine Learning | Annapolis Junction, MD | 🔒 | Dec 10 |
 | ViaSat | Full-Stack Software Engineer Intern | Carlsbad, CA | 🔒 | Dec 09 |
 | nLIGHT | Software Engineer Intern | Camas, WA | 🔒 | Dec 09 |
 | ↳ | Software Engineering Intern | Camas, WA | 🔒 | Dec 09 |
