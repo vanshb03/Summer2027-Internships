@@ -18990,13 +18990,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792903493,
+        "date_updated": 1796917220,
         "url": "https://go.vansh.nyc/hY",
         "locations": [
             "Montreal, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "KRAFTON",
         "title": "UI Programming Intern",
         "source": "vanshb03",
@@ -37099,13 +37099,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793372716,
+        "date_updated": 1796917220,
         "url": "https://go.vansh.nyc/10v",
         "locations": [
             "Cincinnati, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Fussball Club Cincinnati LLC (\u201cFC Cincinnati\u201d)",
         "title": "Data Analyst Intern",
         "source": "vanshb03",
@@ -41120,13 +41120,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793526799,
+        "date_updated": 1796917220,
         "url": "https://go.vansh.nyc/17B",
         "locations": [
             "Fairport, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Keenfinity",
         "title": "Embedded Firmware Engineer Co-op",
         "source": "vanshb03",
@@ -65104,13 +65104,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794550155,
+        "date_updated": 1796917220,
         "url": "https://go.vansh.nyc/1yv",
         "locations": [
             "Tredyffrin, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Jobs at UHS",
         "title": "Information Security Analyst Intern",
         "source": "vanshb03",
@@ -85986,6 +85986,23 @@
         "source": "vanshb03",
         "id": "f32c3fa3-0071-4f23-96a4-f968e8000aca",
         "date_posted": 1796913453,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796917158,
+        "url": "https://go.vansh.nyc/1WU",
+        "locations": [
+            "Bethesda, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "United Educators",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "8b1bf5f4-ec5e-4898-a6a2-9047fd5019ef",
+        "date_posted": 1796910737,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
