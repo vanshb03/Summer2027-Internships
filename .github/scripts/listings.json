@@ -85814,5 +85814,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796875730,
+        "url": "https://go.vansh.nyc/1WI",
+        "locations": [
+            "Camas, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "nLIGHT",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "7597ac24-1828-47fd-8c03-ba14b9b94c6f",
+        "date_posted": 1796868473,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
