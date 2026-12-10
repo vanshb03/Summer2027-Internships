@@ -86319,5 +86319,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796945827,
+        "url": "https://go.vansh.nyc/1Xh",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RTX",
+        "title": "Networking Research Engineer Intern",
+        "source": "vanshb03",
+        "id": "ee037ea4-7253-4857-ab6d-1b59e103a459",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796945827,
+        "url": "https://go.vansh.nyc/1Xi",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Legend Biotech",
+        "title": "Data Science Intern, Omics",
+        "source": "vanshb03",
+        "id": "6f1d3d16-7b9f-434d-9da8-fa02a560685d",
+        "date_posted": 1796932659,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796946056,
+        "url": "https://go.vansh.nyc/1Xj",
+        "locations": [
+            "Little Rock, AR"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Southwest Power Pool",
+        "title": "Programmer/Developer Intern, IT Corporate Applications",
+        "source": "vanshb03",
+        "id": "e5dc22b5-61a8-48bd-988c-3937137b1f7a",
+        "date_posted": 1796944104,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796946107,
+        "url": "https://go.vansh.nyc/1Xk",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Asana",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "155f647d-b3b6-4f51-b724-6cdbb1fdb860",
+        "date_posted": 1796934291,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
