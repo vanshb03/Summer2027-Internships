@@ -84535,13 +84535,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796760542,
+        "date_updated": 1796933971,
         "url": "https://go.vansh.nyc/1V9",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Kensington",
         "title": "FPGA Digital Design Engineering Intern",
         "source": "vanshb03",
@@ -86174,6 +86174,23 @@
         "source": "vanshb03",
         "id": "88c8c890-40f4-4bf1-ae75-b6726ab1676c",
         "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796933672,
+        "url": "https://go.vansh.nyc/1X6",
+        "locations": [
+            "King of Prussia, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Universal Health Services",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "2c2810a1-2aa0-4e4d-b13a-bda36579b30f",
+        "date_posted": 1796914620,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
