@@ -54566,13 +54566,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794071313,
+        "date_updated": 1796928051,
         "url": "https://go.vansh.nyc/1me",
         "locations": [
             "Middleton, WI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Springs Window Fashions",
         "title": "Textile Engineering Analytics & Software Intern",
         "source": "vanshb03",
