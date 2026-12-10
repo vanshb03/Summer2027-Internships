@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| UntilLabs | Robotics & Software Intern | United States | <a href="https://go.vansh.nyc/1WA?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA | <a href="https://go.vansh.nyc/1VT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Persona AI | Reinforcement Learning Engineer Intern | Houston, TX</br>Pensacola, FL | <a href="https://go.vansh.nyc/1VX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | <a href="https://go.vansh.nyc/1VU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
