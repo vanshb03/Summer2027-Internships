@@ -126,6 +126,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Proofpoint | AI Platform Engineer Intern, Enterprise AI Enablement | Sunnyvale, CA | <a href="https://go.vansh.nyc/1Vq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | Pinterest | Software Engineer Intern, AI Enablement | San Francisco, CA</br>Seattle, WA | <a href="https://go.vansh.nyc/1U7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | Nebo | Full Stack Engineering Intern | Atlanta, GA | <a href="https://go.vansh.nyc/1Uf?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
+| Morgan Street | Security Intern | Chicago, IL | <a href="https://go.vansh.nyc/1WQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | MerQube | Financial Engineering Intern | New York, NY | <a href="https://go.vansh.nyc/1Ur?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | Marmon Holdings | ERP Data Reporting Intern | Chicago, IL | <a href="https://go.vansh.nyc/1UZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | ↳ | AI Development Intern, Data Services | Chicago, IL | <a href="https://go.vansh.nyc/1V0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
