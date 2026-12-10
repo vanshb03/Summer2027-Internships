@@ -85712,5 +85712,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796864806,
+        "url": "https://go.vansh.nyc/1Wx",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DFX5",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "3d1aaa2f-fc4d-4d3a-884e-91cbf5843558",
+        "date_posted": 1796861207,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
