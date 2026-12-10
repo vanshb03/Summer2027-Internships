@@ -85921,5 +85921,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796886534,
+        "url": "https://go.vansh.nyc/1WP",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Troon",
+        "title": "Information Technology Intern, Security",
+        "source": "vanshb03",
+        "id": "a96bb7bc-1aa7-4355-921b-82b526a0dc76",
+        "date_posted": 1796752780,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
