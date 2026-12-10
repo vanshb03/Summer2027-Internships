@@ -20232,13 +20232,13 @@
         "season": "Fall"
     },
     {
-        "date_updated": 1793013503,
+        "date_updated": 1796933467,
         "url": "https://go.vansh.nyc/CI",
         "locations": [
             "Ottawa, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nokia",
         "title": "Embedded Software Developer Co-op, C/C++",
         "source": "vanshb03",
@@ -86140,6 +86140,40 @@
         "source": "vanshb03",
         "id": "9033b9cd-11ea-4d1e-a604-db4e2a97ea0e",
         "date_posted": 1796918356,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796933298,
+        "url": "https://go.vansh.nyc/1X4",
+        "locations": [
+            "Neenah, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Menasha Corporation",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "2e4896f1-c6dd-454a-8870-ea3ace01283c",
+        "date_posted": 1796932458,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796933404,
+        "url": "https://go.vansh.nyc/1X5",
+        "locations": [
+            "Idaho Falls, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Idaho National Laboratory",
+        "title": "Large Language Models (LLM) Testing and Analysis Intern",
+        "source": "vanshb03",
+        "id": "88c8c890-40f4-4bf1-ae75-b6726ab1676c",
+        "date_posted": 1796860800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
