@@ -33182,13 +33182,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793109981,
+        "date_updated": 1796913608,
         "url": "https://go.vansh.nyc/VD",
         "locations": [
             "Cambridge, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lila Sciences",
         "title": "Robot Perception & State Estimation Co-op",
         "source": "vanshb03",
@@ -85952,6 +85952,40 @@
         "source": "vanshb03",
         "id": "39f121f5-59bc-4da3-bf85-c6b47dece1bb",
         "date_posted": 1796708298,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796913547,
+        "url": "https://go.vansh.nyc/1WR",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capital One",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "546b880d-3783-4da0-9568-e6837c7ac3da",
+        "date_posted": 1796913453,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796913547,
+        "url": "https://go.vansh.nyc/1WS",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capital One",
+        "title": "Data Analytics Engineering Intern",
+        "source": "vanshb03",
+        "id": "f32c3fa3-0071-4f23-96a4-f968e8000aca",
+        "date_posted": 1796913453,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
