@@ -85508,5 +85508,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796861209,
+        "url": "https://go.vansh.nyc/1Wj",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Forward Networks",
+        "title": "Productivity Engineering Intern",
+        "source": "vanshb03",
+        "id": "a6f56d3e-c742-4c4e-94db-f2544eb9d542",
+        "date_posted": 1796836985,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796861226,
+        "url": "https://go.vansh.nyc/1Wk",
+        "locations": [
+            "Dedham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "General Dynamics Mission Systems",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "6e71fec6-e8ea-481f-893f-8d0c58867c27",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796861226,
+        "url": "https://go.vansh.nyc/1Wl",
+        "locations": [
+            "Camas, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "nLIGHT",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "48003fd8-bfbf-4125-b61e-6e0079a9023b",
+        "date_posted": 1796859028,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
