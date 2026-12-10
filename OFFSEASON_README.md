@@ -43,12 +43,14 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Etched | Datapath Architecture Intern | San Jose, CA | <a href="https://go.vansh.nyc/1Xg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | UntilLabs | Robotics & Software Intern | United States | <a href="https://go.vansh.nyc/1WA?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA | <a href="https://go.vansh.nyc/1VT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Persona AI | Reinforcement Learning Engineer Intern | Houston, TX</br>Pensacola, FL | <a href="https://go.vansh.nyc/1VX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | <a href="https://go.vansh.nyc/1VU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Data Collection Engineer Intern | Houston, TX | <a href="https://go.vansh.nyc/1VV?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Halyard | AI Operator Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/1Wt?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| Excellus BCBS | AI Engineering College Intern | <details><summary>**6 locations**</summary>Rochester, NY</br>Buffalo, NY</br>Utica, NY</br>DeWitt, NY</br>Binghamton, NY</br>Albany, NY</details> | <a href="https://go.vansh.nyc/1Xf?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Teradyne | Software Engineering Co-op | North Reading, MA | <a href="https://go.vansh.nyc/1WN?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Noblis | Computer Hardware Integration Intern | Virginia Beach, VA</br>San Diego, CA | <a href="https://go.vansh.nyc/1UU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Motorola Solutions | Software Engineer Co-op | Gatineau, Canada | <a href="https://go.vansh.nyc/1Wq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
