@@ -86008,13 +86008,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796918804,
+        "date_updated": 1796931573,
         "url": "https://go.vansh.nyc/1WV",
         "locations": [
             "Annapolis Junction, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ClearEdge",
         "title": "Software Engineer Intern, Artificial Intelligence/Machine Learning",
         "source": "vanshb03",
