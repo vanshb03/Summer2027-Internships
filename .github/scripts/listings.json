@@ -85882,5 +85882,27 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796879335,
+        "url": "https://go.vansh.nyc/1WM",
+        "locations": [
+            "Fort Worth, TX",
+            "Orlando, FL",
+            "Owego, NY",
+            "Littleton, CO",
+            "Middlebury, CT",
+            "Arlington, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "AI Intern, IT Health Digital Solutions",
+        "source": "vanshb03",
+        "id": "05a2faaa-dc57-44a1-ac09-9b54de80320a",
+        "date_posted": 1796879251,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
