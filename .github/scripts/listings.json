@@ -85729,5 +85729,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796868382,
+        "url": "https://go.vansh.nyc/1Wy",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Post Holdings",
+        "title": "Applied Analytics Intern",
+        "source": "vanshb03",
+        "id": "28dfdda6-3fdb-47b4-806d-a6a300ad39ba",
+        "date_posted": 1796838600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796868382,
+        "url": "https://go.vansh.nyc/1Wz",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Skyworks",
+        "title": "RISC-5 Processing Intern",
+        "source": "vanshb03",
+        "id": "b85161cd-27e2-488c-b09e-88a693aa3d31",
+        "date_posted": 1796859547,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796868574,
+        "url": "https://go.vansh.nyc/1WA",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "UntilLabs",
+        "title": "Robotics & Software Intern",
+        "source": "vanshb03",
+        "id": "8ca99daa-5461-4b0b-a93a-3ca940f87320",
+        "date_posted": 1796863032,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
