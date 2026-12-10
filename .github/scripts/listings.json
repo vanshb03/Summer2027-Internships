@@ -14598,13 +14598,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792629614,
+        "date_updated": 1796924388,
         "url": "https://go.vansh.nyc/dU",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Aon",
         "title": "IT/AI Engineer Intern",
         "source": "vanshb03",
@@ -71985,13 +71985,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795457138,
+        "date_updated": 1796924388,
         "url": "https://go.vansh.nyc/1H4",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Aon",
         "title": "IT / Cybersecurity Engineer Intern",
         "source": "vanshb03",
@@ -77213,13 +77213,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796085478,
+        "date_updated": 1796924388,
         "url": "https://go.vansh.nyc/1N9",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zynga",
         "title": "Product Management Intern",
         "source": "vanshb03",
@@ -86106,6 +86106,23 @@
         "source": "vanshb03",
         "id": "70bae963-9812-44cf-8407-256e00eb5c8f",
         "date_posted": 1796921715,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796924321,
+        "url": "https://go.vansh.nyc/1X1",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "State of North Carolina",
+        "title": "From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction",
+        "source": "vanshb03",
+        "id": "fe73c859-dfa5-4818-b72d-026cf8e60766",
+        "date_posted": 1796924239,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
