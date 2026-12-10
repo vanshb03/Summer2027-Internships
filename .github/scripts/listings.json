@@ -85288,13 +85288,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796839737,
+        "date_updated": 1796919063,
         "url": "https://go.vansh.nyc/1W3",
         "locations": [
             "Scottsdale, AZ"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Gd Ais",
         "title": "Software Engineer Intern, Crypto and Cross Domain Solutions",
         "source": "vanshb03",
@@ -86003,6 +86003,23 @@
         "source": "vanshb03",
         "id": "8b1bf5f4-ec5e-4898-a6a2-9047fd5019ef",
         "date_posted": 1796910737,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796918804,
+        "url": "https://go.vansh.nyc/1WV",
+        "locations": [
+            "Annapolis Junction, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ClearEdge",
+        "title": "Software Engineer Intern, Artificial Intelligence/Machine Learning",
+        "source": "vanshb03",
+        "id": "4eb05f64-a219-4b6d-884d-b05a958b1239",
+        "date_posted": 1796917590,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
