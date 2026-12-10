@@ -85680,13 +85680,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796863056,
+        "date_updated": 1796872288,
         "url": "https://go.vansh.nyc/1Wv",
         "locations": [
             "Carlsbad, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ViaSat",
         "title": "Full-Stack Software Engineer Intern",
         "source": "vanshb03",
@@ -85780,5 +85780,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796871992,
+        "url": "https://go.vansh.nyc/1WF",
+        "locations": [
+            "Lawton, OK"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Leidos",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "c301bc19-7ca4-4d63-ad64-78fa2609e345",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796872167,
+        "url": "https://go.vansh.nyc/1WG",
+        "locations": [
+            "Greer, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Proterra",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "3a5e2197-002f-451b-bc93-7d5247461064",
+        "date_posted": 1796705963,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
