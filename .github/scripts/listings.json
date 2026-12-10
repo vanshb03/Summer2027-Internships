@@ -62503,13 +62503,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794438504,
+        "date_updated": 1796920826,
         "url": "https://go.vansh.nyc/1vs",
         "locations": [
             "Carmel, IN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zotec Partners",
         "title": "Database Engineer Intern",
         "source": "vanshb03",
@@ -86020,6 +86020,57 @@
         "source": "vanshb03",
         "id": "4eb05f64-a219-4b6d-884d-b05a958b1239",
         "date_posted": 1796917590,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796920614,
+        "url": "https://go.vansh.nyc/1WW",
+        "locations": [
+            "Glendale, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Johnson Controls",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f3db2e43-0e92-4e12-bd0c-77007f13bdc9",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796920614,
+        "url": "https://go.vansh.nyc/1WX",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Regional Planning Intern",
+        "source": "vanshb03",
+        "id": "75e4a099-026c-4727-b891-d01cca8c9820",
+        "date_posted": 1796918763,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796920633,
+        "url": "https://go.vansh.nyc/1WY",
+        "locations": [
+            "Schaumburg, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Motorola Solutions",
+        "title": "Embedded Software Intern",
+        "source": "vanshb03",
+        "id": "2a4723d3-2e3f-4180-82b8-9ecf1fbd5129",
+        "date_posted": 1796860800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
