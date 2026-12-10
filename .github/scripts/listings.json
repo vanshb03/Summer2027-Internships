@@ -25497,13 +25497,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1796940638,
         "url": "https://go.vansh.nyc/Jc",
         "locations": [
             "Plymouth, MI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineer Co-op, Enterprise Applications",
         "source": "vanshb03",
@@ -31201,13 +31201,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1796940638,
         "url": "https://go.vansh.nyc/RH",
         "locations": [
             "Plymouth, MI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineering Co-op, Enterprise Applications",
         "source": "vanshb03",
@@ -86225,6 +86225,40 @@
         "source": "vanshb03",
         "id": "9d8fc6d7-48be-45c0-9acd-e08647c3d610",
         "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796940576,
+        "url": "https://go.vansh.nyc/1Xa",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Humble Robotics",
+        "title": "Autonomy Engineer Intern, Data",
+        "source": "vanshb03",
+        "id": "19d29336-62a3-4d51-a0bf-33662133fe69",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796940576,
+        "url": "https://go.vansh.nyc/1Xb",
+        "locations": [
+            "Dedham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "General Dynamics Mission Systems, Inc.",
+        "title": "Software Test Engineering Intern",
+        "source": "vanshb03",
+        "id": "c5fe58b3-94ce-4ee8-9525-f4b0277aebd6",
+        "date_posted": 1796940502,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
