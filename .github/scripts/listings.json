@@ -80824,13 +80824,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796285424,
+        "date_updated": 1796904574,
         "url": "https://go.vansh.nyc/1QZ",
         "locations": [
             "Rosemont, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "PricewaterhouseCoopers",
         "title": "Data Engineering Intern, State and Local Tax (SALT)",
         "source": "vanshb03",
