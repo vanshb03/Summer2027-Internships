@@ -86262,5 +86262,62 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796942162,
+        "url": "https://go.vansh.nyc/1Xe",
+        "locations": [
+            "Urbandale, IA",
+            "Ames, IA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "John Deere",
+        "title": "Data Science and Engineering Student Intern",
+        "source": "vanshb03",
+        "id": "a219f0ab-9047-4812-a930-022f3bb0ebd4",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796942162,
+        "url": "https://go.vansh.nyc/1Xf",
+        "locations": [
+            "Rochester, NY",
+            "Buffalo, NY",
+            "Utica, NY",
+            "DeWitt, NY",
+            "Binghamton, NY",
+            "Albany, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Excellus BCBS",
+        "title": "AI Engineering College Intern",
+        "source": "vanshb03",
+        "id": "4a372d44-bb3a-4ff4-918c-0efd794c0d4a",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1796942354,
+        "url": "https://go.vansh.nyc/1Xg",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Etched",
+        "title": "Datapath Architecture Intern",
+        "source": "vanshb03",
+        "id": "a391c9f3-3648-46b0-b30f-3f59e5b51e00",
+        "date_posted": 1796940794,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
