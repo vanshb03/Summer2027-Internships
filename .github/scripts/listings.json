@@ -52094,13 +52094,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793918323,
+        "date_updated": 1796861933,
         "url": "https://go.vansh.nyc/1jq",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins APL",
         "title": "Maritime Software Development Intern, Ocean Systems and Engineering",
         "source": "vanshb03",
@@ -85559,5 +85559,107 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796861643,
+        "url": "https://go.vansh.nyc/1Wo",
+        "locations": [
+            "Newark, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lucid Motors",
+        "title": "IT Salesforce Engineering Intern",
+        "source": "vanshb03",
+        "id": "0aae1f38-2a09-418f-895c-abcbaba57f29",
+        "date_posted": 1796849091,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796861723,
+        "url": "https://go.vansh.nyc/1Wp",
+        "locations": [
+            "Plantation, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Motorola Solutions",
+        "title": "Edge AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "e0cfeb76-0112-4fad-bbea-f238bdd598ea",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796861723,
+        "url": "https://go.vansh.nyc/1Wq",
+        "locations": [
+            "Gatineau, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Motorola Solutions",
+        "title": "Software Engineer Co-op",
+        "source": "vanshb03",
+        "id": "2ce85267-3685-498a-83fb-5020fc0c8af2",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796861723,
+        "url": "https://go.vansh.nyc/1Wr",
+        "locations": [
+            "Tysons, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "M.C. Dean",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "3f20abed-29ec-4efb-a290-6e03ce9c3dd0",
+        "date_posted": 1796837580,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796861723,
+        "url": "https://go.vansh.nyc/1Ws",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Robotics Software Development Engineer Intern",
+        "source": "vanshb03",
+        "id": "dd11e697-e3f0-4050-b124-06d1f630d950",
+        "date_posted": 1796858738,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796861723,
+        "url": "https://go.vansh.nyc/1Wt",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Halyard",
+        "title": "AI Operator Co-op",
+        "source": "vanshb03",
+        "id": "6431fc56-309b-4c9f-be58-ee52ad5732e2",
+        "date_posted": 1796860060,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
