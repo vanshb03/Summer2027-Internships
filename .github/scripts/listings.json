@@ -21921,13 +21921,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1797025227,
         "url": "https://go.vansh.nyc/ER",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineer Co-op, Embedded Software",
         "source": "vanshb03",
@@ -31218,13 +31218,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1797025227,
         "url": "https://go.vansh.nyc/RI",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineering Co-op, Embedded Software",
         "source": "vanshb03",
@@ -74076,13 +74076,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795644907,
+        "date_updated": 1797025227,
         "url": "https://go.vansh.nyc/1Jx",
         "locations": [
             "Burlingame, CA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Xona Space",
         "title": "Software Engineering Intern, Engineering Productivity",
         "source": "vanshb03",
