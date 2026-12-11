@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1Yn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Hologic, Inc. | Software Engineer Co-op | Marlborough, MA | <a href="https://go.vansh.nyc/1XC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Etched | Datapath Architecture Intern | San Jose, CA | <a href="https://go.vansh.nyc/1Xg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | VITALL | Software QA Intern | Remote</br>Canada</br>Toronto, Canada | <a href="https://go.vansh.nyc/1Y0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
