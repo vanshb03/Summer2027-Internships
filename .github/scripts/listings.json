@@ -86625,5 +86625,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796954881,
+        "url": "https://go.vansh.nyc/1XA",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Planet",
+        "title": "Software Engineer Intern, Enterprise AI",
+        "source": "vanshb03",
+        "id": "ddbde182-330e-4f87-bb02-f80b08c46fe7",
+        "date_posted": 1796952181,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796955004,
+        "url": "https://go.vansh.nyc/1XB",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Software Engineer Intern, Simulation",
+        "source": "vanshb03",
+        "id": "e02a52f5-0bda-4707-8066-06d818790a22",
+        "date_posted": 1796951296,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796955111,
+        "url": "https://go.vansh.nyc/1XC",
+        "locations": [
+            "Marlborough, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hologic, Inc.",
+        "title": "Software Engineer Co-op",
+        "source": "vanshb03",
+        "id": "4a896fd3-b2a8-4e7f-bbc8-7ab9d1b256f3",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
