@@ -427,6 +427,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | NVIDIA | Deep Learning Software Engineer Intern | Toronto, Canada</br>Remote</br>Canada | <a href="https://go.vansh.nyc/1Pe?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | NJM Insurance Group | IT Workday Technical Intern | Trenton, NJ | <a href="https://go.vansh.nyc/1Mh?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Nightwing | Cyber Engineering Intern 🇺🇸 | Greenville, SC | <a href="https://go.vansh.nyc/1Mj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| Lockheed Martin | Software Engineer Intern, OOP 🇺🇸 | Huntsville, AL | <a href="https://go.vansh.nyc/1Yb?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | KPMG | AI Builder Co-op | <details><summary>**4 locations**</summary>Montreal, Canada</br>Toronto, Canada</br>Calgary, Canada</br>Vancouver, Canada</details> | <a href="https://go.vansh.nyc/1MQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Koch Industries | Molex Digital Intern | Lisle, IL | <a href="https://go.vansh.nyc/1OJ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Keysight Technologies | Applied AI Intern, RAG & Agents | Santa Rosa, CA | <a href="https://go.vansh.nyc/1MR?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
