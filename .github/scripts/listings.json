@@ -86829,5 +86829,75 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796979934,
+        "url": "https://go.vansh.nyc/1XR",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "title": "Security Analyst Intern",
+        "source": "vanshb03",
+        "id": "4ad2ba94-8f09-4cbf-ac79-f7cffdca1648",
+        "date_posted": 1796823712,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796979935,
+        "url": "https://go.vansh.nyc/1XS",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Deloitte",
+        "title": "Cyber Co-op, T&T",
+        "source": "vanshb03",
+        "id": "2994d306-2d0f-4b5d-828d-31bfc13b7572",
+        "date_posted": 1796951296,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1796979974,
+        "url": "https://go.vansh.nyc/1XT",
+        "locations": [
+            "Remote",
+            "United States",
+            "Fort Worth, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "BNSF Railway",
+        "title": "Tech Intern",
+        "source": "vanshb03",
+        "id": "e591c6b4-0079-43a9-82b2-73a464bc245d",
+        "date_posted": 1796976149,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796980220,
+        "url": "https://go.vansh.nyc/1XU",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo",
+        "source": "vanshb03",
+        "id": "9d6c18e1-096b-4bd8-a10b-d4762649ac8b",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
