@@ -86574,5 +86574,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796951187,
+        "url": "https://go.vansh.nyc/1Xw",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "Hardware-Assisted Verification & Agentic AI Intern",
+        "source": "vanshb03",
+        "id": "17e30284-8378-4451-8a58-ef21d0b9b123",
+        "date_posted": 1796945421,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796951398,
+        "url": "https://go.vansh.nyc/1Xx",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Classified Cyber Security Intern",
+        "source": "vanshb03",
+        "id": "3df2980e-71c4-4513-8796-afe84af6cd44",
+        "date_posted": 1796951296,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796951398,
+        "url": "https://go.vansh.nyc/1Xy",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Seagate Technology",
+        "title": "Software Engineering Intern, Edge Engineering Client Software",
+        "source": "vanshb03",
+        "id": "e7a60a61-d04f-41d7-bc4f-253b300a50ee",
+        "date_posted": 1796951296,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
