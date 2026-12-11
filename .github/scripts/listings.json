@@ -86934,5 +86934,58 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796987161,
+        "url": "https://go.vansh.nyc/1XY",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Atlas Copco Group",
+        "title": "Applications Engineer Intern, AI",
+        "source": "vanshb03",
+        "id": "f4e7660f-27e1-4e96-a6a7-02be29ac77de",
+        "date_posted": 1796984299,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796987199,
+        "url": "https://go.vansh.nyc/1XZ",
+        "locations": [
+            "Rock Hill, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Atlas Copco Group",
+        "title": "Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "24c2041d-5c21-4855-93f6-16ab937bed61",
+        "date_posted": 1796984283,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796987450,
+        "url": "https://go.vansh.nyc/1Y0",
+        "locations": [
+            "Remote",
+            "Canada",
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "VITALL",
+        "title": "Software QA Intern",
+        "source": "vanshb03",
+        "id": "26307248-c09c-41b3-831d-9e9fbfcb9abc",
+        "date_posted": 1796877128,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
