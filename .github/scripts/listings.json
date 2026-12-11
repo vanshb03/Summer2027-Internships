@@ -25463,13 +25463,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1796947846,
         "url": "https://go.vansh.nyc/Ja",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineer Co-op, Design Automation",
         "source": "vanshb03",
@@ -31167,13 +31167,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1796947846,
         "url": "https://go.vansh.nyc/RF",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineering Co-op, Design Automation",
         "source": "vanshb03",
@@ -31235,13 +31235,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1796947846,
         "url": "https://go.vansh.nyc/RJ",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineering Co-op, Applied AI",
         "source": "vanshb03",
@@ -86384,6 +86384,40 @@
         "source": "vanshb03",
         "id": "155f647d-b3b6-4f51-b724-6cdbb1fdb860",
         "date_posted": 1796934291,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796947788,
+        "url": "https://go.vansh.nyc/1Xl",
+        "locations": [
+            "Hopkins, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Post Holdings",
+        "title": "SAP Programming/ABAP Intern",
+        "source": "vanshb03",
+        "id": "c5d2da95-eaff-4943-84c5-f47028327b12",
+        "date_posted": 1796838840,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796947788,
+        "url": "https://go.vansh.nyc/1Xm",
+        "locations": [
+            "Mansfield, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mouser",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "62ff02ab-284a-446e-bbd9-b9be1d745515",
+        "date_posted": 1796860800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
