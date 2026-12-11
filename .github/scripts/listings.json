@@ -87157,5 +87157,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797005158,
+        "url": "https://go.vansh.nyc/1Yc",
+        "locations": [
+            "Holladay, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Passive Logic",
+        "title": "Embedded Systems Engineer Intern, Wireless Product",
+        "source": "vanshb03",
+        "id": "d08699ef-9589-41d5-89ce-73985ce42ed5",
+        "date_posted": 1796980276,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797005158,
+        "url": "https://go.vansh.nyc/1Yd",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Alayacare",
+        "title": "Fullstack Developer Intern",
+        "source": "vanshb03",
+        "id": "ce5a861b-2b06-42ac-b246-cc50590d9dad",
+        "date_posted": 1796998589,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
