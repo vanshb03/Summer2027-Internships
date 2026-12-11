@@ -86710,5 +86710,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796962233,
+        "url": "https://go.vansh.nyc/1XH",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TikTok",
+        "title": "Machine Learning Engineer Intern, Global Monetization Product and Technology",
+        "source": "vanshb03",
+        "id": "965e21f4-e577-4919-9d6f-559ea65439a8",
+        "date_posted": 1796958501,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
