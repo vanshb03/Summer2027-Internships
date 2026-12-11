@@ -87140,5 +87140,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797003597,
+        "url": "https://go.vansh.nyc/1Yb",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Software Engineer Intern, OOP",
+        "source": "vanshb03",
+        "id": "f7e6fc37-aa12-4ef3-8070-3a07f7dbfb8c",
+        "date_posted": 1796086208,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
