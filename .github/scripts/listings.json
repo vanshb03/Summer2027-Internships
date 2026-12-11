@@ -87208,5 +87208,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797007169,
+        "url": "https://go.vansh.nyc/1Yf",
+        "locations": [
+            "Tredyffrin, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Universal Health Services",
+        "title": "Information Security Analyst Intern",
+        "source": "vanshb03",
+        "id": "90d5a843-34f1-46a2-a189-55a67e3d860a",
+        "date_posted": 1796914680,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
