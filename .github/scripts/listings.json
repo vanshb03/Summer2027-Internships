@@ -87259,5 +87259,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797010646,
+        "url": "https://go.vansh.nyc/1Yi",
+        "locations": [
+            "Long Beach, CA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Rocket Lab",
+        "title": "Flight Software Intern",
+        "source": "vanshb03",
+        "id": "a60525e9-5c24-4d09-a5a1-6950be7a0b72",
+        "date_posted": 1797009206,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
