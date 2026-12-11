@@ -60842,13 +60842,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375106,
+        "date_updated": 1797023443,
         "url": "https://go.vansh.nyc/1t9",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Stand Together",
         "title": "Analytics Intern",
         "source": "vanshb03",
