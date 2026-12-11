@@ -86676,5 +86676,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1796958653,
+        "url": "https://go.vansh.nyc/1XD",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mackenzie Investments",
+        "title": "Data Engineering Intern, Pod Data Enablement",
+        "source": "vanshb03",
+        "id": "0edc421d-eabf-404a-a424-1c604aefe599",
+        "date_posted": 1796951296,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796958653,
+        "url": "https://go.vansh.nyc/1XE",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "ViaSat",
+        "title": "System Test Automation Engineer Intern",
+        "source": "vanshb03",
+        "id": "bb9b8b6a-84f2-45f8-9581-47ed7395b15b",
+        "date_posted": 1796958501,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
