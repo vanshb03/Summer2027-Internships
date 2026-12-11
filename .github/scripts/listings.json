@@ -78813,13 +78813,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796195149,
+        "date_updated": 1797014573,
         "url": "https://go.vansh.nyc/1OU",
         "locations": [
             "Greenwich, CT"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "AQR Capital Management",
         "title": "Arbitrage Micro-Intern",
         "source": "vanshb03",
