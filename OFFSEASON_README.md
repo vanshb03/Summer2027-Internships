@@ -44,6 +44,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
 | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1Yn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| Eulerity | Web Development Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/1Yp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Hologic, Inc. | Software Engineer Co-op | Marlborough, MA | <a href="https://go.vansh.nyc/1XC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Etched | Datapath Architecture Intern | San Jose, CA | <a href="https://go.vansh.nyc/1Xg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | VITALL | Software QA Intern | Remote</br>Canada</br>Toronto, Canada | <a href="https://go.vansh.nyc/1Y0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
@@ -430,7 +431,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Astranis | FPGA Intern | San Francisco, CA | <a href="https://go.vansh.nyc/Jv?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 23 |
 | Astranis | Flight Software Intern | San Francisco, CA | <a href="https://go.vansh.nyc/Jn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 22 |
 | Rivian | Software Engineer Co-op, Product Lifecycle Management | Palo Alto, CA | <a href="https://go.vansh.nyc/Jb?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 21 |
-| ↳ | Software Engineer Co-op, Enterprise Applications | Normal, IL | <a href="https://go.vansh.nyc/Jd?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 21 |
 | ↳ | Software Engineer Co-op, Product Development Portal | Palo Alto, CA | <a href="https://go.vansh.nyc/Je?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 21 |
 | Insulet Corporation | DevOps Engineer Co-op 🛂 | Acton, MA | <a href="https://go.vansh.nyc/JX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 21 |
 | Amazon | Security Engineer Intern | Seattle, WA | <a href="https://go.vansh.nyc/1yo?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 21 |
@@ -877,7 +877,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Data Engineering Intern | Perrysburg, OH | 🔒 | Sep 25 |
 | Keenfinity | Embedded Firmware Engineer Co-op | Fairport, NY | 🔒 | Sep 23 |
 | ↳ | Software Test Automation Co-op | Fairport, NY | 🔒 | Sep 23 |
-| Rivian | Software Engineer Co-op, Design Automation | Palo Alto, CA | 🔒 | Sep 21 |
+| Rivian | Software Engineer Co-op, Enterprise Applications | Normal, IL | 🔒 | Sep 21 |
+| ↳ | Software Engineer Co-op, Design Automation | Palo Alto, CA | 🔒 | Sep 21 |
 | ↳ | Software Engineer Co-op, Enterprise Applications | Plymouth, MI | 🔒 | Sep 21 |
 | GE Aerospace | Data Science Co-op, Flight Analytics Platform | Austin, TX | 🔒 | Sep 20 |
 | Ciena | Client Co-op, ASIC IP | Rochester, NY | 🔒 | Sep 20 |
