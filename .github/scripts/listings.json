@@ -86506,5 +86506,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796949430,
+        "url": "https://go.vansh.nyc/1Xs",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "General Dynamics Information Technology",
+        "title": "Artificial Intelligence/Machine Learning Intern, Defense Agencies",
+        "source": "vanshb03",
+        "id": "00f410f1-2514-4631-896e-64677657dd6e",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796949430,
+        "url": "https://go.vansh.nyc/1Xt",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Proofpoint",
+        "title": "AI Integration Intern",
+        "source": "vanshb03",
+        "id": "53e60f5c-d65a-4bc4-9d38-e54a8d0ad9eb",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796949564,
+        "url": "https://go.vansh.nyc/1Xu",
+        "locations": [
+            "Newark, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lucid Motors",
+        "title": "ADAS Product Benchmarking & Analytics Intern",
+        "source": "vanshb03",
+        "id": "bbd7455d-e3ec-4ec2-af8e-6e08c901c47b",
+        "date_posted": 1796947704,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796949671,
+        "url": "https://go.vansh.nyc/1Xv",
+        "locations": [
+            "Hillsboro, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Skyworks",
+        "title": "Validation Automation Intern",
+        "source": "vanshb03",
+        "id": "e67d6081-8d95-474a-85e7-4d7af7e4e1fb",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
