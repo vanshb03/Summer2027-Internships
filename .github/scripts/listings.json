@@ -87106,5 +87106,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796996172,
+        "url": "https://go.vansh.nyc/1Y9",
+        "locations": [
+            "Madison, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "American Family Insurance Group",
+        "title": "Application Billing Center Developer Intern",
+        "source": "vanshb03",
+        "id": "5a4e74eb-4c5b-4930-b2ec-b198a057bd07",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796996236,
+        "url": "https://go.vansh.nyc/1Ya",
+        "locations": [
+            "Richmond, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Allianz",
+        "title": "Digital Platforms Intern",
+        "source": "vanshb03",
+        "id": "6a6488a2-309f-4ad7-928f-7daf19fa36b7",
+        "date_posted": 1796985738,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
