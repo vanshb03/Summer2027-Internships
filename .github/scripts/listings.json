@@ -60996,13 +60996,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375107,
+        "date_updated": 1796969522,
         "url": "https://go.vansh.nyc/1ti",
         "locations": [
             "Philadelphia, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Philadelphia Gas Works",
         "title": "Data and Analytics Intern",
         "source": "vanshb03",
@@ -82334,13 +82334,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796429264,
+        "date_updated": 1796969522,
         "url": "https://go.vansh.nyc/1SJ",
         "locations": [
             "Laurel, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
         "source": "vanshb03",
@@ -85612,13 +85612,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1796861723,
+        "date_updated": 1796969522,
         "url": "https://go.vansh.nyc/1Wr",
         "locations": [
             "Tysons, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "M.C. Dean",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
