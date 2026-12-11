@@ -84295,13 +84295,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796731504,
+        "date_updated": 1796991907,
         "url": "https://go.vansh.nyc/1UR",
         "locations": [
             "Atlanta, GA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Haskell",
         "title": "System Analytics Intern",
         "source": "vanshb03",
@@ -85168,13 +85168,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1796834134,
+        "date_updated": 1796991907,
         "url": "https://go.vansh.nyc/1VW",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Keysight Technologies",
         "title": "Process AI Automation Intern",
         "source": "vanshb03",
@@ -86831,13 +86831,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1796979934,
+        "date_updated": 1796991907,
         "url": "https://go.vansh.nyc/1XR",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "title": "Security Analyst Intern",
         "source": "vanshb03",
@@ -86848,13 +86848,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796979935,
+        "date_updated": 1796991907,
         "url": "https://go.vansh.nyc/1XS",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Deloitte",
         "title": "Cyber Co-op, T&T",
         "source": "vanshb03",
@@ -87006,13 +87006,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796991309,
+        "date_updated": 1796991907,
         "url": "https://go.vansh.nyc/1Y3",
         "locations": [
             "Boucherville, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Dana",
         "title": "Electrical Design and Embedded Software Intern",
         "source": "vanshb03",
