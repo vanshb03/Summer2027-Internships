@@ -25514,13 +25514,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1797021637,
         "url": "https://go.vansh.nyc/Jd",
         "locations": [
             "Normal, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineer Co-op, Enterprise Applications",
         "source": "vanshb03",
@@ -87379,5 +87379,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797021431,
+        "url": "https://go.vansh.nyc/1Yp",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Eulerity",
+        "title": "Web Development Engineer Intern",
+        "source": "vanshb03",
+        "id": "ab4cae61-656b-43af-a0f4-aaf560c94568",
+        "date_posted": 1797018911,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
