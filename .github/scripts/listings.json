@@ -41208,13 +41208,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793526799,
+        "date_updated": 1797032477,
         "url": "https://go.vansh.nyc/17G",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Samsung Semiconductor",
         "title": "Systems Software Engineering Intern",
         "source": "vanshb03",
