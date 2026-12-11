@@ -87396,5 +87396,40 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1797026954,
+        "url": "https://go.vansh.nyc/1Yq",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rescale",
+        "title": "Software Engineer Intern, Agent Platform",
+        "source": "vanshb03",
+        "id": "29ba1a98-6cc9-4375-94d7-4790902231b3",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797026954,
+        "url": "https://go.vansh.nyc/1Yr",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "title": "Software Development Intern, Multi-Mission Planning Development",
+        "source": "vanshb03",
+        "id": "fca16235-d3bb-482a-9aa5-77d1fffc7e6e",
+        "date_posted": 1797026810,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
