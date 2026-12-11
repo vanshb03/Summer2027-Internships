@@ -47980,13 +47980,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793743743,
+        "date_updated": 1797019832,
         "url": "https://go.vansh.nyc/1eA",
         "locations": [
             "Erlanger, KY"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Dynamic Catholic",
         "title": "Front-End UX Intern",
         "source": "vanshb03",
@@ -57186,13 +57186,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794251311,
+        "date_updated": 1797019832,
         "url": "https://go.vansh.nyc/1p0",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "SeatGeek",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -87325,6 +87325,57 @@
         "source": "vanshb03",
         "id": "5e2aade9-ffaa-4caf-8854-b099879b54f8",
         "date_posted": 1797016035,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797019773,
+        "url": "https://go.vansh.nyc/1Ym",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Smartsheet Job Ads",
+        "title": "Software Engineering Intern, AI Experience Team",
+        "source": "vanshb03",
+        "id": "b159d740-5a42-44ca-af73-9528d1b4b623",
+        "date_posted": 1797016627,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797019773,
+        "url": "https://go.vansh.nyc/1Yn",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "North Carolina's Electric Cooperatives",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "106acd7d-2481-4014-9512-e6e2f59aefbc",
+        "date_posted": 1797019624,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1797019773,
+        "url": "https://go.vansh.nyc/1Yo",
+        "locations": [
+            "Holstein, IA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "VT Industries",
+        "title": "Software QA Intern",
+        "source": "vanshb03",
+        "id": "6b19233c-dc73-4b52-a905-ab93bc0b323a",
+        "date_posted": 1797019624,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
