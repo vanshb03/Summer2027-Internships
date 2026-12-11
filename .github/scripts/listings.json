@@ -86761,5 +86761,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796972772,
+        "url": "https://go.vansh.nyc/1XM",
+        "locations": [
+            "Chantilly, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "General Dynamics Information Technology",
+        "title": "Data Analytics Associate Intern",
+        "source": "vanshb03",
+        "id": "b014cba4-3022-467d-b9c2-788d8252aafc",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
