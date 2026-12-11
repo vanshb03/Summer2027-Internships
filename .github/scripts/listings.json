@@ -34850,14 +34850,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793210767,
+        "date_updated": 1797018056,
         "url": "https://go.vansh.nyc/XH",
         "locations": [
             "Cambridge, MA",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lila Sciences",
         "title": "Structuring Scientific Data for Discovery Co-op",
         "source": "vanshb03",
@@ -87307,6 +87307,23 @@
         "title": "Data & AI Intern",
         "source": "vanshb03",
         "id": "9b9b6685-06b1-443d-95ac-d0c05014b933",
+        "date_posted": 1797016035,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797017985,
+        "url": "https://go.vansh.nyc/1Yl",
+        "locations": [
+            "Winston-Salem, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Clearing House",
+        "title": "Infrastructure Intern, Windows & Unix Security Vulnerability Management",
+        "source": "vanshb03",
+        "id": "5e2aade9-ffaa-4caf-8854-b099879b54f8",
         "date_posted": 1797016035,
         "company_url": "",
         "is_visible": true,
