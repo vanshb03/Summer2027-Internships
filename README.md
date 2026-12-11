@@ -51,7 +51,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | BNSF Railway | Tech Intern | Remote</br>United States</br>Fort Worth, TX | <a href="https://go.vansh.nyc/1XT?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC | <a href="https://go.vansh.nyc/1XZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | ↳ | Applications Engineer Intern, AI | Houston, TX | <a href="https://go.vansh.nyc/1XY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
-| Allianz | Data Science Intern | Richmond, VA | <a href="https://go.vansh.nyc/1Y7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| Allianz | Digital Platforms Intern | Richmond, VA | <a href="https://go.vansh.nyc/1Ya?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| ↳ | Data Science Intern | Richmond, VA | <a href="https://go.vansh.nyc/1Y7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | ↳ | AIM Investment Systems Analyst Intern | Minneapolis, MN | <a href="https://go.vansh.nyc/1Y6?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Winklevoss Capital | Software Engineering Intern | New York, NY | <a href="https://go.vansh.nyc/1X3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | ViaSat | System Test Automation Engineer Intern 🇺🇸 | Germantown, MD | <a href="https://go.vansh.nyc/1XJ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
@@ -82,6 +83,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Data Analytics Engineering Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1WS?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Bosch | A.I. Integration Intern | Albion, IN | <a href="https://go.vansh.nyc/1X8?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Asana | Software Engineer Intern | Vancouver, Canada | <a href="https://go.vansh.nyc/1Xk?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
+| American Family Insurance Group | Application Billing Center Developer Intern | Madison, WI | <a href="https://go.vansh.nyc/1Y9?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Amazon | Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo 🇺🇸 | Redmond, WA | <a href="https://go.vansh.nyc/1XU?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Zotec Partners | Information Security Intern | Carmel, IN | <a href="https://go.vansh.nyc/1W2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Waymo | Infrastructure Software Engineer Intern, Simulation | Mountain View, CA | <a href="https://go.vansh.nyc/1W7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
