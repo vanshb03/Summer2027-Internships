@@ -51,6 +51,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | BNSF Railway | Tech Intern | Remote</br>United States</br>Fort Worth, TX | <a href="https://go.vansh.nyc/1XT?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC | <a href="https://go.vansh.nyc/1XZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | ↳ | Applications Engineer Intern, AI | Houston, TX | <a href="https://go.vansh.nyc/1XY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| Allianz | AIM Investment Systems Analyst Intern | Minneapolis, MN | <a href="https://go.vansh.nyc/1Y6?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Winklevoss Capital | Software Engineering Intern | New York, NY | <a href="https://go.vansh.nyc/1X3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | ViaSat | System Test Automation Engineer Intern 🇺🇸 | Germantown, MD | <a href="https://go.vansh.nyc/1XJ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | ↳ | System Test Automation Engineer Intern 🇺🇸 | Carlsbad, CA | <a href="https://go.vansh.nyc/1XE?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
