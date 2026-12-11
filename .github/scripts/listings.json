@@ -25531,13 +25531,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1797028830,
         "url": "https://go.vansh.nyc/Je",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineer Co-op, Product Development Portal",
         "source": "vanshb03",
@@ -31133,13 +31133,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1797028830,
         "url": "https://go.vansh.nyc/RD",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineering Co-op, Product Development Portal",
         "source": "vanshb03",
@@ -33527,13 +33527,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793120802,
+        "date_updated": 1797028830,
         "url": "https://go.vansh.nyc/VZ",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Atoms",
         "title": "AI Research Intern",
         "source": "vanshb03",
@@ -81185,13 +81185,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796310560,
+        "date_updated": 1797028830,
         "url": "https://go.vansh.nyc/1Rm",
         "locations": [
             "Niles, IL"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Shure",
         "title": "Data Engineering Intern",
         "source": "vanshb03",
@@ -87428,6 +87428,23 @@
         "source": "vanshb03",
         "id": "fca16235-d3bb-482a-9aa5-77d1fffc7e6e",
         "date_posted": 1797026810,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797028772,
+        "url": "https://go.vansh.nyc/1Yt",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SAIC",
+        "title": "SOC AI Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "d5a02bb8-719a-4cf3-ae3c-73a605ab4efe",
+        "date_posted": 1796947200,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
