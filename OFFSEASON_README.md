@@ -50,6 +50,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Persona AI | Reinforcement Learning Engineer Intern | Houston, TX</br>Pensacola, FL | <a href="https://go.vansh.nyc/1VX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | <a href="https://go.vansh.nyc/1VU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | ↳ | Data Collection Engineer Intern | Houston, TX | <a href="https://go.vansh.nyc/1VV?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
+| Miru Smart Technologies | Software Developer Co-op | Vancouver, Canada | <a href="https://go.vansh.nyc/1XQ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Mackenzie Investments | Data Science Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Xp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Halyard | AI Operator Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/1Wt?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Excellus BCBS | AI Engineering College Intern | <details><summary>**6 locations**</summary>Rochester, NY</br>Buffalo, NY</br>Utica, NY</br>DeWitt, NY</br>Binghamton, NY</br>Albany, NY</details> | <a href="https://go.vansh.nyc/1Xf?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
