@@ -87072,5 +87072,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796994459,
+        "url": "https://go.vansh.nyc/1Y7",
+        "locations": [
+            "Richmond, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Allianz",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "5b13f98b-1f91-42ef-8721-ebcd349b6671",
+        "date_posted": 1796985737,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796994703,
+        "url": "https://go.vansh.nyc/1Y8",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Clearing House",
+        "title": "Identity and Access Management Intern",
+        "source": "vanshb03",
+        "id": "e910e7b2-e619-44f8-afc7-b16703cab9d1",
+        "date_posted": 1796927425,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
