@@ -86899,5 +86899,40 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796983571,
+        "url": "https://go.vansh.nyc/1XW",
+        "locations": [
+            "San Francisco, CA",
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Adobe",
+        "title": "Design Engineer Intern",
+        "source": "vanshb03",
+        "id": "3caf8d49-4929-4817-a1c2-135b4c07b492",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796983841,
+        "url": "https://go.vansh.nyc/1XX",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Deloitte",
+        "title": "Analyst Intern, Software Engineering, Innovation CoE",
+        "source": "vanshb03",
+        "id": "852554c9-1a77-4b63-a16b-68fe5c03b735",
+        "date_posted": 1796951296,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
