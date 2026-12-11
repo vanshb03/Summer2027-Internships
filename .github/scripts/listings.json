@@ -86778,5 +86778,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796976368,
+        "url": "https://go.vansh.nyc/1XO",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hewlett Packard Enterprise",
+        "title": "Cloud Developer Intern",
+        "source": "vanshb03",
+        "id": "687e535e-f3cd-49ae-8ab4-4a024312ffdf",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796976619,
+        "url": "https://go.vansh.nyc/1XP",
+        "locations": [
+            "Columbia, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lucas James Talent Partners",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "2761946a-dbe4-4f90-97e7-835d7a8e7191",
+        "date_posted": 1796811230,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796976619,
+        "url": "https://go.vansh.nyc/1XQ",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Miru Smart Technologies",
+        "title": "Software Developer Co-op",
+        "source": "vanshb03",
+        "id": "d2aa5da6-7205-4d34-98b7-b597026a371f",
+        "date_posted": 1796836012,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
