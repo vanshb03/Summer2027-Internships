@@ -14135,13 +14135,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792602873,
+        "date_updated": 1796965935,
         "url": "https://go.vansh.nyc/dt",
         "locations": [
             "Itasca, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DP World",
         "title": "Application Analyst Intern",
         "source": "vanshb03",
@@ -14977,13 +14977,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792629959,
+        "date_updated": 1796965935,
         "url": "https://go.vansh.nyc/ef",
         "locations": [
             "Charlotte, NC"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "DP World",
         "title": "Information Security Intern",
         "source": "vanshb03",
@@ -86723,6 +86723,40 @@
         "title": "Machine Learning Engineer Intern, Global Monetization Product and Technology",
         "source": "vanshb03",
         "id": "965e21f4-e577-4919-9d6f-559ea65439a8",
+        "date_posted": 1796958501,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796965564,
+        "url": "https://go.vansh.nyc/1XI",
+        "locations": [
+            "Simsbury, CT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ensign-Bickford Industries",
+        "title": "Data and Analytics Intern",
+        "source": "vanshb03",
+        "id": "26fa87ed-f39f-4412-8d3c-a8f5e1632cae",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796965827,
+        "url": "https://go.vansh.nyc/1XJ",
+        "locations": [
+            "Germantown, MD"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "ViaSat",
+        "title": "System Test Automation Engineer Intern",
+        "source": "vanshb03",
+        "id": "ee2031bc-bec7-4bb8-8cc6-8bd06a6dc3a5",
         "date_posted": 1796958501,
         "company_url": "",
         "is_visible": true,
