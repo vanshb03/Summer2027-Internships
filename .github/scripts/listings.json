@@ -87055,5 +87055,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1796991959,
+        "url": "https://go.vansh.nyc/1Y6",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Allianz",
+        "title": "AIM Investment Systems Analyst Intern",
+        "source": "vanshb03",
+        "id": "34eb90d7-5f5b-47f9-bfe6-4bc9e0e0065b",
+        "date_posted": 1796985781,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
