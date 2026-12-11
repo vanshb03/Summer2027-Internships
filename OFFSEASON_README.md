@@ -45,7 +45,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Hologic, Inc. | Software Engineer Co-op | Marlborough, MA | <a href="https://go.vansh.nyc/1XC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Etched | Datapath Architecture Intern | San Jose, CA | <a href="https://go.vansh.nyc/1Xg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| Deloitte | Cyber Co-op, T&T | Toronto, Canada | <a href="https://go.vansh.nyc/1XS?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | VITALL | Software QA Intern | Remote</br>Canada</br>Toronto, Canada | <a href="https://go.vansh.nyc/1Y0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | UntilLabs | Robotics & Software Intern | United States | <a href="https://go.vansh.nyc/1WA?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA | <a href="https://go.vansh.nyc/1VT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
@@ -481,6 +480,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Pinterest | Software Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/Y?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 24 |
 | Colgate-Palmolive | Software Development Intern | Piscataway, NJ | <a href="https://go.vansh.nyc/U?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
 | Shopify | Engineering and Data Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/G?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 19 |
+| Deloitte | Cyber Co-op, T&T | Toronto, Canada | 🔒 | Dec 10 |
 | WSP | Web Developer Intern | Vancouver, Canada | 🔒 | Dec 03 |
 | L3Harris Technologies | Embedded Software Engineering Intern | Ottawa, Canada | 🔒 | Dec 03 |
 | PrizePicks | Data Science Intern 🛂 | Atlanta, GA</br>Remote</br>United States | 🔒 | Dec 02 |
