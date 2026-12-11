@@ -31184,13 +31184,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1797016275,
         "url": "https://go.vansh.nyc/RG",
         "locations": [
             "Normal, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineering Co-op, Enterprise Applications",
         "source": "vanshb03",
@@ -50527,13 +50527,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793847950,
+        "date_updated": 1797016275,
         "url": "https://go.vansh.nyc/1hB",
         "locations": [
             "Santa Clara, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Texas Instruments",
         "title": "Digital Design Verification Engineer Intern",
         "source": "vanshb03",
@@ -61423,13 +61423,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794375552,
+        "date_updated": 1797016275,
         "url": "https://go.vansh.nyc/1tH",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wing",
         "title": "Machine Learning Engineering Intern",
         "source": "vanshb03",
@@ -87273,6 +87273,41 @@
         "source": "vanshb03",
         "id": "a60525e9-5c24-4d09-a5a1-6950be7a0b72",
         "date_posted": 1797009206,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797016199,
+        "url": "https://go.vansh.nyc/1Yj",
+        "locations": [
+            "New York, NY",
+            "Winston-Salem, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Clearing House",
+        "title": "Technology DevOps Intern",
+        "source": "vanshb03",
+        "id": "937214db-c340-412f-b4bd-48b41a7dfa8a",
+        "date_posted": 1797016035,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797016199,
+        "url": "https://go.vansh.nyc/1Yk",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Clearing House",
+        "title": "Data & AI Intern",
+        "source": "vanshb03",
+        "id": "9b9b6685-06b1-443d-95ac-d0c05014b933",
+        "date_posted": 1797016035,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
