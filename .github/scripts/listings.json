@@ -67715,13 +67715,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794958949,
+        "date_updated": 1797012649,
         "url": "https://go.vansh.nyc/1BC",
         "locations": [
             "Missoula, MT"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Pathlabs",
         "title": "Software and AI Engineering Intern",
         "source": "vanshb03",
