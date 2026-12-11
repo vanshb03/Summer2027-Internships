@@ -50801,13 +50801,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793869551,
+        "date_updated": 1796991665,
         "url": "https://go.vansh.nyc/1hW",
         "locations": [
             "Middletown, RI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "General Dynamics Mission Systems",
         "title": "Electrical Engineering Intern, FPGA",
         "source": "vanshb03",
@@ -86987,5 +86987,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1796991309,
+        "url": "https://go.vansh.nyc/1Y2",
+        "locations": [
+            "Boucherville, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Dana",
+        "title": "Electrical Design and Embedded Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f88b0aac-5964-4c03-a8dc-f50965d19527",
+        "date_posted": 1796988297,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796991309,
+        "url": "https://go.vansh.nyc/1Y3",
+        "locations": [
+            "Boucherville, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Dana",
+        "title": "Electrical Design and Embedded Software Intern",
+        "source": "vanshb03",
+        "id": "d5c2dac2-4706-4f4e-a5aa-65f7e61acdb6",
+        "date_posted": 1796988298,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796991345,
+        "url": "https://go.vansh.nyc/1Y4",
+        "locations": [
+            "Warrendale, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Komatsu",
+        "title": "Robotics Intern",
+        "source": "vanshb03",
+        "id": "babcf95b-7f8f-4998-a907-ee75c862eeb9",
+        "date_posted": 1796986345,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1796991589,
+        "url": "https://go.vansh.nyc/1Y5",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teradyne",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "df5058e4-0905-4773-862e-ad37107d4a45",
+        "date_posted": 1796844912,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
