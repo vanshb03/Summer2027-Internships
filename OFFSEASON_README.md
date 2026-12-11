@@ -45,6 +45,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Hologic, Inc. | Software Engineer Co-op | Marlborough, MA | <a href="https://go.vansh.nyc/1XC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Etched | Datapath Architecture Intern | San Jose, CA | <a href="https://go.vansh.nyc/1Xg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
+| Deloitte | Cyber Co-op, T&T | Toronto, Canada | <a href="https://go.vansh.nyc/1XS?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | UntilLabs | Robotics & Software Intern | United States | <a href="https://go.vansh.nyc/1WA?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA | <a href="https://go.vansh.nyc/1VT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Persona AI | Reinforcement Learning Engineer Intern | Houston, TX</br>Pensacola, FL | <a href="https://go.vansh.nyc/1VX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
