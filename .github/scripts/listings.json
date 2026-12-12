@@ -87586,5 +87586,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797044769,
+        "url": "https://go.vansh.nyc/1YG",
+        "locations": [
+            "Lincolnshire, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zebra Technologies",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "10886097-abfe-4050-98ff-efae2ffb9c8f",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
