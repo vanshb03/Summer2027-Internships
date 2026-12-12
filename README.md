@@ -50,6 +50,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | The Clearing House | Infrastructure Intern, Windows & Unix Security Vulnerability Management | Winston-Salem, NC | <a href="https://go.vansh.nyc/1Yl?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | ↳ | Technology DevOps Intern | New York, NY</br>Winston-Salem, NC | <a href="https://go.vansh.nyc/1Yj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | ↳ | Data & AI Intern | New York, NY | <a href="https://go.vansh.nyc/1Yk?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| Space Kinetic | Software Engineer Intern, Firmware | El Segundo, CA | <a href="https://go.vansh.nyc/1Yz?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| ↳ | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA | <a href="https://go.vansh.nyc/1Yx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Smartsheet Job Ads | Software Engineering Intern, AI Experience Team | Bellevue, WA | <a href="https://go.vansh.nyc/1Ym?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Rocket Lab | Flight Software Intern 🇺🇸 | Long Beach, CA | <a href="https://go.vansh.nyc/1Yi?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Passive Logic | Embedded Systems Engineer Intern, Wireless Product | Holladay, UT | <a href="https://go.vansh.nyc/1Yc?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -57,6 +59,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Johns Hopkins Applied Physics Laboratory | Software Development Intern, Multi-Mission Planning Development 🇺🇸 | Laurel, MD | <a href="https://go.vansh.nyc/1Yr?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, Canada | <a href="https://go.vansh.nyc/1Y2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | BNSF Railway | Tech Intern | Remote</br>United States</br>Fort Worth, TX | <a href="https://go.vansh.nyc/1XT?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| Blue Sky Innovators | DevSecOps and Cybersecurity Intern, CCI 🇺🇸 | Reston, VA | <a href="https://go.vansh.nyc/1YA?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC | <a href="https://go.vansh.nyc/1XZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | ↳ | Applications Engineer Intern, AI | Houston, TX | <a href="https://go.vansh.nyc/1XY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Allianz | Digital Platforms Intern | Richmond, VA | <a href="https://go.vansh.nyc/1Ya?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -271,7 +274,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Black Diamond Group | Data Analyst Intern | Calgary, Canada | <a href="https://go.vansh.nyc/1TI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | ATSG | Cybersecurity Intern, ATG | Wilmington, OH | <a href="https://go.vansh.nyc/1Sw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | Americo: We’re in this for life! | Cybersecurity Intern | Kansas City, MO | <a href="https://go.vansh.nyc/1TC?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
-| Amazon | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1T7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
+| Amazon | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1Yy?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
+| ↳ | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1T7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | ↳ | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1T3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | ↳ | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1T2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
 | ↳ | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1T1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
