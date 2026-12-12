@@ -87654,5 +87654,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797080757,
+        "url": "https://go.vansh.nyc/1YL",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cantor Fitzgerald",
+        "title": "FPGA Technology Intern",
+        "source": "vanshb03",
+        "id": "176f95fb-320d-4dd8-b1f1-c4d28761e3a8",
+        "date_posted": 1796342158,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797080963,
+        "url": "https://go.vansh.nyc/1YM",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tiffany & Co.",
+        "title": "Digital Product Analytics Intern",
+        "source": "vanshb03",
+        "id": "157b69cb-3647-4540-b425-a769cc92c4f7",
+        "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
