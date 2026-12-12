@@ -88,6 +88,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Rescale | Software Engineer Intern, Agent Platform | Remote</br>United States | <a href="https://go.vansh.nyc/1Yq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Port Authority NY NJ | Regional Planning Intern | New York, NY | <a href="https://go.vansh.nyc/1WX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Planet | Software Engineer Intern, Enterprise AI | San Francisco, CA | <a href="https://go.vansh.nyc/1XA?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
+| Philadelphia Gas Works | Data Science Intern, Engineering Services | Philadelphia, PA | <a href="https://go.vansh.nyc/1YI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Menasha Corporation | Data Analytics Intern | Neenah, WI | <a href="https://go.vansh.nyc/1X4?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Mackenzie Investments | Data Engineering Intern, Pod Data Enablement | Toronto, Canada | <a href="https://go.vansh.nyc/1XD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Lucid Motors | ADAS Product Benchmarking & Analytics Intern | Newark, CA | <a href="https://go.vansh.nyc/1Xu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
