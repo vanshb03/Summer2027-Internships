@@ -87620,5 +87620,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797063341,
+        "url": "https://go.vansh.nyc/1YJ",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "City of New York",
+        "title": "Business Analyst Intern, QA College Aide",
+        "source": "vanshb03",
+        "id": "7f62be33-43b9-4e2a-864c-0e4b6fb3be30",
+        "date_posted": 1796918925,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
