@@ -79795,7 +79795,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796285116,
+        "date_updated": 1797066651,
         "url": "https://go.vansh.nyc/1Q1",
         "locations": [
             "Iselin, NJ",
@@ -79803,7 +79803,7 @@
             "Irving, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wells Fargo",
         "title": "Technology Intern, Data Engineering",
         "source": "vanshb03",
@@ -87634,6 +87634,23 @@
         "source": "vanshb03",
         "id": "7f62be33-43b9-4e2a-864c-0e4b6fb3be30",
         "date_posted": 1796918925,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797066588,
+        "url": "https://go.vansh.nyc/1YK",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "title": "Electrical & Computer Engineer Intern, Miniature Device Technologies",
+        "source": "vanshb03",
+        "id": "9816fe1f-5e51-4175-a69e-52c194a5ab8e",
+        "date_posted": 1796954018,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
