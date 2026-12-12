@@ -87448,5 +87448,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797033967,
+        "url": "https://go.vansh.nyc/1Yx",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Space Kinetic",
+        "title": "Software Engineering Development Program Intern, Path to Hire",
+        "source": "vanshb03",
+        "id": "e9276c1f-1feb-4cad-99c9-cd1b338700b7",
+        "date_posted": 1797004165,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797034018,
+        "url": "https://go.vansh.nyc/1Yy",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "eb59824b-9126-40e7-bdda-41853b1c05b0",
+        "date_posted": 1796425834,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797034018,
+        "url": "https://go.vansh.nyc/1Yz",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Space Kinetic",
+        "title": "Software Engineer Intern, Firmware",
+        "source": "vanshb03",
+        "id": "943ecc53-2784-4623-95e9-b0b8d3ecd10a",
+        "date_posted": 1797004192,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797034233,
+        "url": "https://go.vansh.nyc/1YA",
+        "locations": [
+            "Reston, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Blue Sky Innovators",
+        "title": "DevSecOps and Cybersecurity Intern, CCI",
+        "source": "vanshb03",
+        "id": "5c3422d1-2507-4b49-99bd-8f48a57d37d7",
+        "date_posted": 1797021033,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
