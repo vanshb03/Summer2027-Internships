@@ -87688,5 +87688,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797095152,
+        "url": "https://go.vansh.nyc/1YO",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Leidos",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "1e6dfac3-8f15-4994-a1d5-3a0d7daef06d",
+        "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797095212,
+        "url": "https://go.vansh.nyc/1YP",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "WGU",
+        "title": "Software Product Intern",
+        "source": "vanshb03",
+        "id": "a46d0d73-7ed1-4c3a-a78b-6464236788df",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797095212,
+        "url": "https://go.vansh.nyc/1YQ",
+        "locations": [
+            "Sterling, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "General Dynamics Information Technology",
+        "title": "Artificial Intelligence / Software Developer Intern",
+        "source": "vanshb03",
+        "id": "7612ee81-ba68-4e7c-9e2e-95cf298a9d55",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797095431,
+        "url": "https://go.vansh.nyc/1YR",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Hubcareers Docusign",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "e2beab96-a8fa-4554-9644-8c47d0b14d62",
+        "date_posted": 1797095303,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
