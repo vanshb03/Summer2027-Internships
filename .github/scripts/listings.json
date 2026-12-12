@@ -87603,5 +87603,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797048913,
+        "url": "https://go.vansh.nyc/1YI",
+        "locations": [
+            "Philadelphia, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Philadelphia Gas Works",
+        "title": "Data Science Intern, Engineering Services",
+        "source": "vanshb03",
+        "id": "6fff1775-8157-4946-a0cd-38261924b9b2",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
