@@ -86627,13 +86627,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796954881,
+        "date_updated": 1797109975,
         "url": "https://go.vansh.nyc/1XA",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Planet",
         "title": "Software Engineer Intern, Enterprise AI",
         "source": "vanshb03",
@@ -87756,5 +87756,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797109547,
+        "url": "https://go.vansh.nyc/1YS",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Genuine Parts Company",
+        "title": "Technology Intern, Cybersecurity",
+        "source": "vanshb03",
+        "id": "e2055e60-f13a-4414-8e8d-47756f8eac5c",
+        "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797109547,
+        "url": "https://go.vansh.nyc/1YT",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KLA",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "fe0742eb-84dc-428f-8e77-7d3fdc6d13f1",
+        "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797109823,
+        "url": "https://go.vansh.nyc/1YU",
+        "locations": [
+            "Victoria, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Schneider Electric",
+        "title": "Security Analyst Intern",
+        "source": "vanshb03",
+        "id": "c451a401-6084-4abf-8153-7a9a2f06b983",
+        "date_posted": 1797063217,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
