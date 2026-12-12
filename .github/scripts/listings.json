@@ -87569,5 +87569,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797037584,
+        "url": "https://go.vansh.nyc/1YF",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "GPU-Accelerated Design Analysis & Verification Intern",
+        "source": "vanshb03",
+        "id": "13c3e456-a423-4a78-9bed-f1d2fd96bb29",
+        "date_posted": 1797031373,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
