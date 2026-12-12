@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Schneider Electric | Security Analyst Intern | Victoria, Canada | <a href="https://go.vansh.nyc/1YU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1Yn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Eulerity | Web Development Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/1Yp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Veradigm | Software Development Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1YC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
