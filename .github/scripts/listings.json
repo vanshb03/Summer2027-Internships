@@ -87516,5 +87516,58 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797035760,
+        "url": "https://go.vansh.nyc/1YC",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Veradigm",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "23002b45-095e-4fd8-8ea5-1d290227edf8",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797035760,
+        "url": "https://go.vansh.nyc/1YD",
+        "locations": [
+            "Winston-Salem, NC",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Clearing House",
+        "title": "Chips Tech Intern",
+        "source": "vanshb03",
+        "id": "835d8879-a13c-4ac0-a324-9d934a0590d8",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797035781,
+        "url": "https://go.vansh.nyc/1YE",
+        "locations": [
+            "Winston-Salem, NC",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Clearing House",
+        "title": "Real-Time Payments Intern",
+        "source": "vanshb03",
+        "id": "0ef4bc45-8fb6-40f1-9288-351bb7584a32",
+        "date_posted": 1796947200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
