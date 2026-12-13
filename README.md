@@ -59,6 +59,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA | <a href="https://go.vansh.nyc/1Yx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Smartsheet Job Ads | Software Engineering Intern, AI Experience Team | Bellevue, WA | <a href="https://go.vansh.nyc/1Ym?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Rocket Lab | Flight Software Intern 🇺🇸 | Long Beach, CA | <a href="https://go.vansh.nyc/1Yi?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| Port Authority NY NJ | Engineering Technology Solutions Intern | Jersey City, NJ | <a href="https://go.vansh.nyc/1YZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Passive Logic | Embedded Systems Engineer Intern, Wireless Product | Holladay, UT | <a href="https://go.vansh.nyc/1Yc?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Leidos | Software Engineering Intern 🇺🇸 | Huntsville, AL | <a href="https://go.vansh.nyc/1YO?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Komatsu | Robotics Intern | Warrendale, PA | <a href="https://go.vansh.nyc/1Y4?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -378,7 +379,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Samsung Semiconductor | AI Storage Systems Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/1Oz?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | RTX | Digital Technology Intern 🇺🇸 | Tucson, AZ | <a href="https://go.vansh.nyc/1Nu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Royal Electric Company | Cybersecurity Intern | Sacramento, CA | <a href="https://go.vansh.nyc/1OK?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
-| Rodriguez Services | Full-Stack Software Engineer Intern | Remote</br>United States | <a href="https://go.vansh.nyc/1NM?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Robinhood | Software Engineering Intern, iOS | Menlo Park, CA | <a href="https://go.vansh.nyc/1Np?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Rivian | FPGA Design Intern | Champaign, IL | <a href="https://go.vansh.nyc/1OF?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | RaceTrac | Operation Data and Analytics Intern | Atlanta, GA | <a href="https://go.vansh.nyc/1Pk?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
@@ -2362,6 +2362,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Mayo Clinic | Computational Pathology and AI Intern | Rochester, MN | 🔒 | Dec 02 |
 | Zynga | Machine Learning Engineer Intern | Toronto, Canada | 🔒 | Dec 01 |
 | Tensordyne | System Software Intern, Embedded | Sunnyvale, CA | 🔒 | Dec 01 |
+| Rodriguez Services | Full-Stack Software Engineer Intern | Remote</br>United States | 🔒 | Dec 01 |
 | Intuitive | Product Analytics & Data Science Intern | Sunnyvale, CA | 🔒 | Dec 01 |
 | ↳ | Software Engineering Intern | Sunnyvale, CA | 🔒 | Dec 01 |
 | ↳ | Embedded Software Engineering Intern | Sunnyvale, CA | 🔒 | Dec 01 |
