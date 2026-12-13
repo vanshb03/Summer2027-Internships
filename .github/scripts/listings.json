@@ -88131,5 +88131,124 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797181581,
+        "url": "https://go.vansh.nyc/1Zf",
+        "locations": [
+            "Middletown, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TE Connectivity",
+        "title": "Product Management Intern",
+        "source": "vanshb03",
+        "id": "313ccc52-baa2-48df-ba0f-382c566e040e",
+        "date_posted": 1796339943,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797181775,
+        "url": "https://go.vansh.nyc/1Zg",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "United Imaging",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "34961985-fb5d-4719-a2cd-f53efe1749fe",
+        "date_posted": 1797130163,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797181775,
+        "url": "https://go.vansh.nyc/1Zh",
+        "locations": [
+            "Burlington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program Software Development Intern, Eda Hav",
+        "source": "vanshb03",
+        "id": "ce643aa4-616e-4f62-af5d-93095faac18e",
+        "date_posted": 1797181662,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797181775,
+        "url": "https://go.vansh.nyc/1Zi",
+        "locations": [
+            "Troy, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program Software Development Intern, Lcs",
+        "source": "vanshb03",
+        "id": "cbea9f6e-00de-4b66-af04-d4b21cd30c85",
+        "date_posted": 1797181662,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797181775,
+        "url": "https://go.vansh.nyc/1Zj",
+        "locations": [
+            "Livonia, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program Software Development Intern, Lcs",
+        "source": "vanshb03",
+        "id": "9fbd9107-36e6-4336-8ba0-b1797b12feb5",
+        "date_posted": 1797181662,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797181775,
+        "url": "https://go.vansh.nyc/1Zk",
+        "locations": [
+            "Burlington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program Software Development Intern, Eda",
+        "source": "vanshb03",
+        "id": "aa8b7965-dee6-4430-980b-0131a0a90bf1",
+        "date_posted": 1797181662,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797181775,
+        "url": "https://go.vansh.nyc/1Zl",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program Software Quality Assurance Intern, Ebs",
+        "source": "vanshb03",
+        "id": "2f9e6c5e-91bb-457a-984b-02de896662a7",
+        "date_posted": 1797181662,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
