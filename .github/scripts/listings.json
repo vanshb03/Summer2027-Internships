@@ -88116,13 +88116,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797167329,
+        "date_updated": 1797178290,
         "url": "https://go.vansh.nyc/1Ze",
         "locations": [
             "Mount Vernon, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "PACCAR Technical Center",
         "title": "Vehicle Software and Diagnostics Engineer Intern",
         "source": "vanshb03",
