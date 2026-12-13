@@ -77762,14 +77762,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796152335,
+        "date_updated": 1797138708,
         "url": "https://go.vansh.nyc/1NM",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rodriguez Services",
         "title": "Full-Stack Software Engineer Intern",
         "source": "vanshb03",
@@ -87872,6 +87872,23 @@
         "source": "vanshb03",
         "id": "c8f09e6a-fb47-4043-a9cb-10960034db9d",
         "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797138600,
+        "url": "https://go.vansh.nyc/1YZ",
+        "locations": [
+            "Jersey City, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Engineering Technology Solutions Intern",
+        "source": "vanshb03",
+        "id": "1814b15f-9096-416c-ac50-a2fa9436c510",
+        "date_posted": 1797000409,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
