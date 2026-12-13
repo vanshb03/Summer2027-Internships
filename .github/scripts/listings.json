@@ -88250,5 +88250,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797195945,
+        "url": "https://go.vansh.nyc/1Zn",
+        "locations": [
+            "Torrance, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Divergent Technologies",
+        "title": "Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "b794dc0b-34b5-442d-981b-f623038c535c",
+        "date_posted": 1793400143,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
