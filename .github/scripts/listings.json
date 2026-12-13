@@ -88080,5 +88080,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1797167109,
+        "url": "https://go.vansh.nyc/1Zc",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CarMax",
+        "title": "Technology Intern, Auto Finance",
+        "source": "vanshb03",
+        "id": "590eedae-eb6c-4c50-9b80-5c20d2174035",
+        "date_posted": 1797120000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797167112,
+        "url": "https://go.vansh.nyc/1Zd",
+        "locations": [
+            "Neenah, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Menasha Corporation",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "533c5ac9-48f4-4f0f-8814-1cab0fb48097",
+        "date_posted": 1796933327,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797167329,
+        "url": "https://go.vansh.nyc/1Ze",
+        "locations": [
+            "Mount Vernon, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PACCAR Technical Center",
+        "title": "Vehicle Software and Diagnostics Engineer Intern",
+        "source": "vanshb03",
+        "id": "4e0189ff-c237-4b8d-afef-e35d5b0be7eb",
+        "date_posted": 1796935948,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
