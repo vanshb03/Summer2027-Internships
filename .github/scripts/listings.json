@@ -87807,5 +87807,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1797123976,
+        "url": "https://go.vansh.nyc/1YV",
+        "locations": [
+            "West Chester, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Venerable",
+        "title": "IT Intern",
+        "source": "vanshb03",
+        "id": "fd62b87d-3489-4e4d-832c-bcec95892a10",
+        "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797123994,
+        "url": "https://go.vansh.nyc/1YW",
+        "locations": [
+            "Berkeley, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Terranova",
+        "title": "Embedded Systems Engineer Intern",
+        "source": "vanshb03",
+        "id": "03b90a8c-6699-4e25-9ebf-92933dbebd77",
+        "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797124213,
+        "url": "https://go.vansh.nyc/1YX",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "DocuSign",
+        "title": "Product Manager Intern, Abuse Protection",
+        "source": "vanshb03",
+        "id": "2d4cf846-5eac-418e-8dc4-7b0d59ceb2d9",
+        "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797124213,
+        "url": "https://go.vansh.nyc/1YY",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "DocuSign",
+        "title": "Product Manager Intern, Innovation",
+        "source": "vanshb03",
+        "id": "c8f09e6a-fb47-4043-a9cb-10960034db9d",
+        "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
