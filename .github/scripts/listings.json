@@ -87892,5 +87892,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797147592,
+        "url": "https://go.vansh.nyc/1Z0",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tarrant Regional Water District",
+        "title": "Cyber Security Student Assistant Intern",
+        "source": "vanshb03",
+        "id": "94242bc8-4cca-4335-94a4-83f8f0fe4d66",
+        "date_posted": 1797033600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1797147592,
+        "url": "https://go.vansh.nyc/1Z1",
+        "locations": [
+            "Richmond, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CarMax",
+        "title": "Technology Intern, Auto Finance Credit",
+        "source": "vanshb03",
+        "id": "0e7ab930-0349-40d7-95f0-7cc5312fb690",
+        "date_posted": 1797120000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797147666,
+        "url": "https://go.vansh.nyc/1Z2",
+        "locations": [
+            "Jersey City, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Data Analysis & Performance Reporting Intern",
+        "source": "vanshb03",
+        "id": "aca2f422-21a0-481a-8def-ee5a01c0dfc3",
+        "date_posted": 1797031672,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797147916,
+        "url": "https://go.vansh.nyc/1Z3",
+        "locations": [
+            "Mount Vernon, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Paccar",
+        "title": "Vehicle Software and Diagnostics Engineer Intern",
+        "source": "vanshb03",
+        "id": "3ce50d4e-8064-4808-a072-2fc1c93f8e6e",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
