@@ -88235,13 +88235,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797181775,
+        "date_updated": 1797192564,
         "url": "https://go.vansh.nyc/1Zl",
         "locations": [
             "Huntsville, AL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Siemens Digital Industries Software",
         "title": "Strategic Student Program Software Quality Assurance Intern, Ebs",
         "source": "vanshb03",
