@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Solace | Software Developer in Test Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/1ZX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Scotiabank | Analyst Co-op, GWO | Toronto, Canada | <a href="https://go.vansh.nyc/1ZR?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Schneider Electric | Security Analyst Intern | Victoria, Canada | <a href="https://go.vansh.nyc/1YU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Tarrant Regional Water District | Cyber Security Student Assistant Intern | Fort Worth, TX | <a href="https://go.vansh.nyc/1Z0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -331,7 +332,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Network Security Software Engineer Intern, Security Engineering | San Jose, CA | <a href="https://go.vansh.nyc/14v?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | ↳ | Site Reliability Engineer Intern, Data Infra | San Jose, CA | <a href="https://go.vansh.nyc/14D?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 01 |
 | NVIDIA | Developer and Performance Technology Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/12i?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 31 |
-| TribalScale | Agile Software Engineer Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/13L?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
 | MDA | FPGA Designer Intern | Montreal, Canada | <a href="https://go.vansh.nyc/126?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
 | ↳ | FPGA Verification Intern | Montreal, Canada | <a href="https://go.vansh.nyc/127?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
 | Foresters Financial | Software Engineer Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/13E?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 30 |
@@ -617,6 +617,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Seattle Seahawks / First & Goal | Information Security Intern | Renton, WA | 🔒 | Oct 31 |
 | Zus Health | Data Acquisition Software Engineering Co-op | Boston, MA | 🔒 | Oct 30 |
 | ↳ | Platform Software Engineering Co-op | Boston, MA | 🔒 | Oct 30 |
+| TribalScale | Agile Software Engineer Co-op | Toronto, Canada | 🔒 | Oct 30 |
 | TikTok | Product Manager Project Intern, Global Monetization Product and Technology | San Jose, CA | 🔒 | Oct 30 |
 | ↳ | Product Manager Intern, Global Monetization Product and Technology | Seattle, WA | 🔒 | Oct 30 |
 | Solink | Software Engineer Co-op, Agents | Remote</br>Canada | 🔒 | Oct 30 |
