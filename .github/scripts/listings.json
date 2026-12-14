@@ -40047,13 +40047,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1797277232,
         "url": "https://go.vansh.nyc/13L",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TribalScale",
         "title": "Agile Software Engineer Co-op",
         "source": "vanshb03",
@@ -88782,5 +88782,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797276958,
+        "url": "https://go.vansh.nyc/1ZU",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Alexander Group",
+        "title": "Associate Commercial Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "9fdef53e-e308-45f0-a8f2-4517aa6ac1bf",
+        "date_posted": 1796335561,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797276958,
+        "url": "https://go.vansh.nyc/1ZV",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Propio",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "9b5592c4-4994-490f-8342-91b102d91f06",
+        "date_posted": 1796784919,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797277006,
+        "url": "https://go.vansh.nyc/1ZW",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Skydio",
+        "title": "Wireless Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "df3e6e8e-9cf9-4b00-92b1-1368f1bb49d1",
+        "date_posted": 1797275146,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797277139,
+        "url": "https://go.vansh.nyc/1ZX",
+        "locations": [
+            "Ottawa, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Solace",
+        "title": "Software Developer in Test Co-op",
+        "source": "vanshb03",
+        "id": "8fbf3140-7244-48f6-be5c-2a6e3d1eb8ed",
+        "date_posted": 1797277032,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
