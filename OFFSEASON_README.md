@@ -45,6 +45,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Solace | Software Developer in Test Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/1ZX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Scotiabank | Analyst Co-op, GWO | Toronto, Canada | <a href="https://go.vansh.nyc/1ZR?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| Ralliant | Firmware Engineering Co-op | Solon, OH | <a href="https://go.vansh.nyc/200?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Schneider Electric | Security Analyst Intern | Victoria, Canada | <a href="https://go.vansh.nyc/1YU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Tarrant Regional Water District | Cyber Security Student Assistant Intern | Fort Worth, TX | <a href="https://go.vansh.nyc/1Z0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1Yn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -352,7 +353,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Lila Sciences | Agentic Simulations for Materials Science Co-op | Cambridge, MA</br>San Francisco, CA | <a href="https://go.vansh.nyc/T3?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 26 |
 | Analog Devices | DevOps Co-op | Boston, MA | <a href="https://go.vansh.nyc/Qf?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 26 |
 | ↳ | Embedded Systems Co-op | Boston, MA | <a href="https://go.vansh.nyc/Qg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 26 |
-| Skydio | Embedded Software Engineer Intern | San Mateo, CA | <a href="https://go.vansh.nyc/BD?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 25 |
 | Peraton | Solution Architect Co-op | San Diego, CA | <a href="https://go.vansh.nyc/T6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 25 |
 | Simbe Robotics | Robot Software Engineer Intern | Burlingame, CA | <a href="https://go.vansh.nyc/hI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 23 |
 | ↳ | Data Analytics & Data Science Intern | Burlingame, CA | <a href="https://go.vansh.nyc/hK?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 23 |
@@ -684,6 +684,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | CAE | Cybersecurity Integration Specialist Intern | Montreal, Canada | 🔒 | Oct 26 |
 | Boston Properties | Cyber Security Co-op | Boston, MA | 🔒 | Oct 26 |
 | AtriCure, Inc. | IT Security Analyst Co-op | Mason, OH | 🔒 | Oct 26 |
+| Skydio | Embedded Software Engineer Intern | San Mateo, CA | 🔒 | Oct 25 |
 | Notion | Software Engineer Intern, Mobile | San Francisco, CA</br>New York, NY | 🔒 | Oct 25 |
 | ↳ | Software Engineer Intern | San Francisco, CA</br>New York, NY | 🔒 | Oct 25 |
 | Danaher Corporation | Supply Chain AI Co-op | United States | 🔒 | Oct 25 |
