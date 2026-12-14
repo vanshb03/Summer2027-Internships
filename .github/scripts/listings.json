@@ -88405,5 +88405,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797239172,
+        "url": "https://go.vansh.nyc/1Zw",
+        "locations": [
+            "Arlington, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bloomberg Industry Group",
+        "title": "Engineering Intern, News Automation",
+        "source": "vanshb03",
+        "id": "09c70d93-a733-4486-8146-42584717f5a1",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797239236,
+        "url": "https://go.vansh.nyc/1Zx",
+        "locations": [
+            "Waterloo, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rockwell Automation",
+        "title": "Robotics Research Co-op, Physical AI",
+        "source": "vanshb03",
+        "id": "fc35a1ac-f4c0-4cde-b2ef-8eea5fe63e51",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797239236,
+        "url": "https://go.vansh.nyc/1Zy",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Invenergy",
+        "title": "Data Engineer Intern, Operations Engineering",
+        "source": "vanshb03",
+        "id": "6ac42e08-5e4c-4494-84f6-37110ae90a3e",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
