@@ -88901,5 +88901,90 @@
         "company_url": "",
         "is_visible": true,
         "season": "Fall"
+    },
+    {
+        "date_updated": 1797282523,
+        "url": "https://go.vansh.nyc/201",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capital One",
+        "title": "Backend Software Engineer Intern, Customer Acquisitions App Experience",
+        "source": "vanshb03",
+        "id": "ed6941b6-170d-484e-a3fb-be121e9fcc1a",
+        "date_posted": 1797282405,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797282523,
+        "url": "https://go.vansh.nyc/202",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capital One",
+        "title": "Full Stack Software Engineer Intern, Integrated Storefront",
+        "source": "vanshb03",
+        "id": "7d94cc5d-86ff-470f-827e-068f9246bfcb",
+        "date_posted": 1797282405,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797282523,
+        "url": "https://go.vansh.nyc/203",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capital One",
+        "title": "Full Stack Software Engineer Intern, Pickle",
+        "source": "vanshb03",
+        "id": "f6099bea-9ed7-413e-86e7-7fba64ef78ef",
+        "date_posted": 1797282405,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797282523,
+        "url": "https://go.vansh.nyc/204",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capital One",
+        "title": "Backend Software Engineer Intern, BackToTheCRedit",
+        "source": "vanshb03",
+        "id": "51049cda-693d-4463-adcf-9c5fe28996cb",
+        "date_posted": 1797282405,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797282523,
+        "url": "https://go.vansh.nyc/205",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capital One",
+        "title": "Full Stack Software Engineer Intern, Tachyon One",
+        "source": "vanshb03",
+        "id": "7a3d0e71-547a-4277-9498-ad04e6c8448d",
+        "date_posted": 1797282405,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
