@@ -19162,13 +19162,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792917819,
+        "date_updated": 1797280855,
         "url": "https://go.vansh.nyc/BD",
         "locations": [
             "San Mateo, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Skydio",
         "title": "Embedded Software Engineer Intern",
         "season": "Winter",
@@ -47909,14 +47909,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793743743,
+        "date_updated": 1797280855,
         "url": "https://go.vansh.nyc/1ew",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Realm",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -88867,5 +88867,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797280502,
+        "url": "https://go.vansh.nyc/1ZZ",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NetJets",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "0ab9e818-f9c4-4265-92be-ff4db0d12d52",
+        "date_posted": 1797272512,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797280586,
+        "url": "https://go.vansh.nyc/200",
+        "locations": [
+            "Solon, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ralliant",
+        "title": "Firmware Engineering Co-op",
+        "source": "vanshb03",
+        "id": "ef14e8fd-2e2a-4755-93be-08e5b527158c",
+        "date_posted": 1797208586,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Fall"
     }
 ]
