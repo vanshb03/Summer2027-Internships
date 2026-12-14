@@ -88507,5 +88507,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797246514,
+        "url": "https://go.vansh.nyc/1ZC",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Scotiabank",
+        "title": "Data Analytics Co-op, Wealth Management",
+        "source": "vanshb03",
+        "id": "2572f287-9e5a-4518-b1f4-6b5e34b42826",
+        "date_posted": 1797246415,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
