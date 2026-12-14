@@ -88301,5 +88301,75 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797224906,
+        "url": "https://go.vansh.nyc/1Zq",
+        "locations": [
+            "Harrisburg, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "WITF",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "bfba7861-b448-4fed-9ee8-8a06688f3eca",
+        "date_posted": 1797047685,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797224906,
+        "url": "https://go.vansh.nyc/1Zr",
+        "locations": [
+            "Dubuque, IA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Medical Associates",
+        "title": "IT Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "777b4308-2793-47c9-951a-aa5e04176933",
+        "date_posted": 1797094602,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797224906,
+        "url": "https://go.vansh.nyc/1Zs",
+        "locations": [
+            "Holladay, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Passive Logic",
+        "title": "Embedded System Engineer Intern, Wireless Product",
+        "source": "vanshb03",
+        "id": "d02aca13-c3f7-4714-884d-088f177e16c2",
+        "date_posted": 1797095568,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797224906,
+        "url": "https://go.vansh.nyc/1Zt",
+        "locations": [
+            "Middletown, PA",
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Vizo Financial Corporate Credit Union",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "b6fdaadf-c80a-40aa-87f8-d0125873b192",
+        "date_posted": 1797101518,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
