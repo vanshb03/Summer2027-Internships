@@ -41103,13 +41103,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793526799,
+        "date_updated": 1797289732,
         "url": "https://go.vansh.nyc/17A",
         "locations": [
             "Los Angeles, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Antares",
         "title": "Multiphysics Software Intern",
         "source": "vanshb03",
@@ -57906,13 +57906,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794279923,
+        "date_updated": 1797289732,
         "url": "https://go.vansh.nyc/1pR",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Pika",
         "title": "Applied AI Engineer Intern, Creative Experiences",
         "source": "vanshb03",
