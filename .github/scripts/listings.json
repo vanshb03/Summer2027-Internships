@@ -88643,5 +88643,23 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797264372,
+        "url": "https://go.vansh.nyc/1ZL",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "BioMarin",
+        "title": "AI Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "e574604e-d385-4a08-8b62-b6f5a980811d",
+        "date_posted": 1797263131,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
