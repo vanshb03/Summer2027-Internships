@@ -9819,13 +9819,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1797262830,
         "url": "https://go.vansh.nyc/9p",
         "locations": [
             "Remote (US)"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Susquehanna International Group",
         "title": "Sell Side Research Rotational Program Intern",
         "source": "vanshb03",
@@ -20578,13 +20578,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793013650,
+        "date_updated": 1797262830,
         "url": "https://go.vansh.nyc/D2",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "DocuSign",
         "title": "Security Intern",
         "source": "vanshb03",
@@ -88537,6 +88537,108 @@
         "title": "Applied AI Intern, Enterprise Analytics & AI",
         "source": "vanshb03",
         "id": "c7a86113-5ffa-4b73-b851-28ea6be56e99",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797262562,
+        "url": "https://go.vansh.nyc/1ZF",
+        "locations": [
+            "McLean, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Freddie Mac",
+        "title": "Software Engineering and Data Intern",
+        "source": "vanshb03",
+        "id": "f0d3fcba-fb99-4b02-a125-23e22c9c4c34",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797262562,
+        "url": "https://go.vansh.nyc/1ZG",
+        "locations": [
+            "Linthicum Heights, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Northrop Grumman",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f385e8f3-916e-49f7-b108-3cca1ca91ac0",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797262562,
+        "url": "https://go.vansh.nyc/1ZH",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Baxter International",
+        "title": "R&D Software Intern",
+        "source": "vanshb03",
+        "id": "f2f83b60-1a28-4e25-bc79-88c0f21c21e0",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797262562,
+        "url": "https://go.vansh.nyc/1ZI",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Medpace",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "2a9409aa-0394-4a9b-818e-d16f83d1cf28",
+        "date_posted": 1797258840,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797262562,
+        "url": "https://go.vansh.nyc/1ZJ",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tampa International Forest Products",
+        "title": "AI & Business Systems Development Intern",
+        "source": "vanshb03",
+        "id": "bb6ef78a-4922-444d-bffc-89f5d3846d03",
+        "date_posted": 1797261826,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797262770,
+        "url": "https://go.vansh.nyc/1ZK",
+        "locations": [
+            "Greeley, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "City of Greeley",
+        "title": "AI Development and Testing Intern",
+        "source": "vanshb03",
+        "id": "244cb589-284d-4961-9f5f-2887ff0fb5b1",
         "date_posted": 1797206400,
         "company_url": "",
         "is_visible": true,
