@@ -54,7 +54,12 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | NetJets | Software Engineer Intern | Columbus, OH | <a href="https://go.vansh.nyc/1ZZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Mistral AI | Applied Scientist Intern | San Francisco, CA</br>Palo Alto, CA</br>New York, NY | <a href="https://go.vansh.nyc/1ZT?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Medpace | Data Engineer Intern | Cincinnati, OH | <a href="https://go.vansh.nyc/1ZI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
-| Capital One | Full Stack Software Engineer Intern, Team Sprout | Toronto, Canada | <a href="https://go.vansh.nyc/1ZY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| Capital One | Backend Software Engineer Intern, Customer Acquisitions App Experience | Toronto, Canada | <a href="https://go.vansh.nyc/201?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| ↳ | Full Stack Software Engineer Intern, Integrated Storefront | Toronto, Canada | <a href="https://go.vansh.nyc/202?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| ↳ | Full Stack Software Engineer Intern, Pickle | Toronto, Canada | <a href="https://go.vansh.nyc/203?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| ↳ | Backend Software Engineer Intern, BackToTheCRedit | Toronto, Canada | <a href="https://go.vansh.nyc/204?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| ↳ | Full Stack Software Engineer Intern, Tachyon One | Toronto, Canada | <a href="https://go.vansh.nyc/205?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| ↳ | Full Stack Software Engineer Intern, Team Sprout | Toronto, Canada | <a href="https://go.vansh.nyc/1ZY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | BioMarin | AI Data Scientist Intern | Remote</br>United States | <a href="https://go.vansh.nyc/1ZL?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Ascend Learning | Software Engineer Intern | Leawood, KS | <a href="https://go.vansh.nyc/1ZS?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Eda Hav | Burlington, MA | <a href="https://go.vansh.nyc/1Zh?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
