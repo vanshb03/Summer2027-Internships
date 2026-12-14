@@ -88712,5 +88712,75 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797275156,
+        "url": "https://go.vansh.nyc/1ZQ",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Scotiabank",
+        "title": "Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE)",
+        "source": "vanshb03",
+        "id": "d9c241b3-7a02-4c76-b31c-1a2df5e4e342",
+        "date_posted": 1797272965,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797275156,
+        "url": "https://go.vansh.nyc/1ZR",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Scotiabank",
+        "title": "Analyst Co-op, GWO",
+        "source": "vanshb03",
+        "id": "72e9aac5-8f02-4933-a82f-08d84c28236b",
+        "date_posted": 1797272968,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Fall"
+    },
+    {
+        "date_updated": 1797275156,
+        "url": "https://go.vansh.nyc/1ZS",
+        "locations": [
+            "Leawood, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ascend Learning",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "4f57a1d5-0d45-429c-bb60-d6b69a40f0a9",
+        "date_posted": 1797272968,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797275218,
+        "url": "https://go.vansh.nyc/1ZT",
+        "locations": [
+            "San Francisco, CA",
+            "Palo Alto, CA",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mistral AI",
+        "title": "Applied Scientist Intern",
+        "source": "vanshb03",
+        "id": "f2dd8ee5-803e-4d4d-a166-0fbb5b50d2fa",
+        "date_posted": 1797272518,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
