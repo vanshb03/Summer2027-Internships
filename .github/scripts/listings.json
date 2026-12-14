@@ -51699,13 +51699,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793903984,
+        "date_updated": 1797260954,
         "url": "https://go.vansh.nyc/1iT",
         "locations": [
             "Montreal, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Acumatica",
         "title": "Developer Intern",
         "source": "vanshb03",
@@ -70685,7 +70685,7 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1795219626,
+        "date_updated": 1797260954,
         "url": "https://go.vansh.nyc/1Fq",
         "locations": [
             "Remote",
@@ -70696,7 +70696,7 @@
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Method",
         "title": "Engineering Resident Intern",
         "source": "vanshb03",
@@ -74779,13 +74779,13 @@
         "season": "Fall"
     },
     {
-        "date_updated": 1795725996,
+        "date_updated": 1797260954,
         "url": "https://go.vansh.nyc/1Ku",
         "locations": [
             "Harrisburg, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Capital Blue Cross",
         "title": "Data Science, Analytics & AI Intern",
         "source": "vanshb03",
@@ -74796,13 +74796,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795725996,
+        "date_updated": 1797260954,
         "url": "https://go.vansh.nyc/1Kv",
         "locations": [
             "Harrisburg, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Capital Blue Cross",
         "title": "Data Engineering Intern",
         "source": "vanshb03",
@@ -83107,13 +83107,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796562365,
+        "date_updated": 1797260954,
         "url": "https://go.vansh.nyc/1Tx",
         "locations": [
             "Harrisburg, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Capital Blue Cross",
         "title": "AI-Assisted Development Intern",
         "source": "vanshb03",
@@ -88521,6 +88521,23 @@
         "source": "vanshb03",
         "id": "2572f287-9e5a-4518-b1f4-6b5e34b42826",
         "date_posted": 1797246415,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797260738,
+        "url": "https://go.vansh.nyc/1ZE",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Invenergy",
+        "title": "Applied AI Intern, Enterprise Analytics & AI",
+        "source": "vanshb03",
+        "id": "c7a86113-5ffa-4b73-b851-28ea6be56e99",
+        "date_posted": 1797206400,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
