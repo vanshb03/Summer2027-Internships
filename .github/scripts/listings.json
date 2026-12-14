@@ -85476,13 +85476,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796859474,
+        "date_updated": 1797286188,
         "url": "https://go.vansh.nyc/1Wg",
         "locations": [
             "St. Louis, MO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Stifel",
         "title": "Data Analyst Intern",
         "source": "vanshb03",
@@ -89018,6 +89018,23 @@
         "source": "vanshb03",
         "id": "9c763f6a-cb9f-41bd-8851-b763abe2a014",
         "date_posted": 1797284205,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797286106,
+        "url": "https://go.vansh.nyc/209",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Salesforce",
+        "title": "AI Builder Intern",
+        "source": "vanshb03",
+        "id": "71b8f774-b39a-4ab6-91af-7d51fe85d92d",
+        "date_posted": 1797286009,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
