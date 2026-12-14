@@ -89174,5 +89174,141 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797291548,
+        "url": "https://go.vansh.nyc/20l",
+        "locations": [
+            "Issaquah, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Costco",
+        "title": "Digital Services Intern, Payment Services",
+        "source": "vanshb03",
+        "id": "6114948b-3c97-402a-9d39-8acc83d6497f",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797291548,
+        "url": "https://go.vansh.nyc/20m",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Xscape Photonics",
+        "title": "Firmware Development Intern",
+        "source": "vanshb03",
+        "id": "05fe10f3-953b-4d36-823c-007c9457f86a",
+        "date_posted": 1797270332,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797291548,
+        "url": "https://go.vansh.nyc/20n",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Foot Locker",
+        "title": "GenAI & Automation Intern",
+        "source": "vanshb03",
+        "id": "0164fd72-d6f6-4758-86e2-9ed1b0218bd2",
+        "date_posted": 1797280500,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797291548,
+        "url": "https://go.vansh.nyc/20o",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Foot Locker",
+        "title": "Technology Intern, Merchandising",
+        "source": "vanshb03",
+        "id": "4456b7ae-5a05-4a7f-8397-8e1d84f32e06",
+        "date_posted": 1797280740,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797291548,
+        "url": "https://go.vansh.nyc/20p",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Foot Locker",
+        "title": "Technology Intern, iOS Mobile Engineering",
+        "source": "vanshb03",
+        "id": "a570631b-ed09-4d5c-a351-746e9085edae",
+        "date_posted": 1797280800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797291548,
+        "url": "https://go.vansh.nyc/20q",
+        "locations": [
+            "Corinth, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CoServ",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "0ef83234-812f-4b8e-a96d-8b9796333ca2",
+        "date_posted": 1797289564,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797291548,
+        "url": "https://go.vansh.nyc/20r",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The State Bar of California",
+        "title": "Office of Research & Statistics Intern",
+        "source": "vanshb03",
+        "id": "9a30dcdd-4ed9-44fa-8c85-2cf958904aa0",
+        "date_posted": 1797290726,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797291757,
+        "url": "https://go.vansh.nyc/20s",
+        "locations": [
+            "Framingham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Staples",
+        "title": "MarTech Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "aa1df19d-4315-4e28-9676-1bc91b78a022",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
