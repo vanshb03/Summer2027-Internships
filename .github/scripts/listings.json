@@ -84603,14 +84603,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796765831,
+        "date_updated": 1797269944,
         "url": "https://go.vansh.nyc/1Vd",
         "locations": [
             "New York, NY",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mercury",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
