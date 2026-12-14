@@ -90,7 +90,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Genuine Parts Company | Technology Intern, Cybersecurity | United States | <a href="https://go.vansh.nyc/1YS?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | DocuSign | Product Manager Intern, Abuse Protection 🛂 | San Francisco, CA | <a href="https://go.vansh.nyc/1YX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | ↳ | Product Manager Intern, Innovation 🛂 | San Francisco, CA | <a href="https://go.vansh.nyc/1YY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
-| Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, Canada | <a href="https://go.vansh.nyc/1Y2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Crocs and HEYDUDE | Business Intelligence Intern | Broomfield, CO | <a href="https://go.vansh.nyc/1Z9?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | ↳ | Cybersecurity Intern | Broomfield, CO | <a href="https://go.vansh.nyc/1Za?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | BNSF Railway | Tech Intern | Remote</br>United States</br>Fort Worth, TX | <a href="https://go.vansh.nyc/1XT?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -2355,7 +2354,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Barkback | Software Intern | Santa Barbara, CA | <a href="https://go.vansh.nyc/Qv?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 2016 |
 | Northwestern Mutual | Application Development Intern | Milwaukee, WI | <a href="https://go.vansh.nyc/Qu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 2015 |
 | Siemens Digital Industries Software | Strategic Student Program Software Quality Assurance Intern, Ebs | Huntsville, AL | 🔒 | Dec 13 |
-| Dana | Electrical Design and Embedded Software Intern | Boucherville, Canada | 🔒 | Dec 11 |
+| Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, Canada | 🔒 | Dec 11 |
+| ↳ | Electrical Design and Embedded Software Intern | Boucherville, Canada | 🔒 | Dec 11 |
 | Planet | Software Engineer Intern, Enterprise AI | San Francisco, CA | 🔒 | Dec 10 |
 | PACCAR Technical Center | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA | 🔒 | Dec 10 |
 | ClearEdge | Software Engineer Intern, Artificial Intelligence/Machine Learning | Annapolis Junction, MD | 🔒 | Dec 10 |
