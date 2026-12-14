@@ -48083,13 +48083,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793743743,
+        "date_updated": 1797284359,
         "url": "https://go.vansh.nyc/1eG",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bedrock Robotics",
         "title": "Onboard Infrastructure Engineer Intern, ML Inference",
         "source": "vanshb03",
@@ -50818,13 +50818,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793869551,
+        "date_updated": 1797284359,
         "url": "https://go.vansh.nyc/1hX",
         "locations": [
             "Port Orchard, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "General Dynamics Mission Systems",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -74369,13 +74369,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795651582,
+        "date_updated": 1797284359,
         "url": "https://go.vansh.nyc/1JR",
         "locations": [
             "Morrisville, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "WEP Clinical",
         "title": "IT Intern, AI & Transformation",
         "source": "vanshb03",
@@ -88983,6 +88983,41 @@
         "source": "vanshb03",
         "id": "7a3d0e71-547a-4277-9498-ad04e6c8448d",
         "date_posted": 1797282405,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797284292,
+        "url": "https://go.vansh.nyc/207",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keyfactor",
+        "title": "Software Development Intern, Analytics & AI",
+        "source": "vanshb03",
+        "id": "475aea15-3fb9-4510-adcf-8de3442b7152",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797284292,
+        "url": "https://go.vansh.nyc/208",
+        "locations": [
+            "Grand Prairie, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Classified Cyber Security Intern",
+        "source": "vanshb03",
+        "id": "9c763f6a-cb9f-41bd-8851-b763abe2a014",
+        "date_posted": 1797284205,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
