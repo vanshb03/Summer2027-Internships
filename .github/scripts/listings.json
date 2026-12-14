@@ -88850,5 +88850,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1797278898,
+        "url": "https://go.vansh.nyc/1ZY",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capital One",
+        "title": "Full Stack Software Engineer Intern, Team Sprout",
+        "source": "vanshb03",
+        "id": "5e6f4aef-13bb-4167-945f-65987f08f1b6",
+        "date_posted": 1797278798,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
