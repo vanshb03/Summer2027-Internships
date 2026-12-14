@@ -36843,13 +36843,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793315160,
+        "date_updated": 1797288025,
         "url": "https://go.vansh.nyc/107",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Genius AI",
         "title": "Engineering Intern",
         "source": "vanshb03",
@@ -74144,13 +74144,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795649723,
+        "date_updated": 1797288025,
         "url": "https://go.vansh.nyc/1JB",
         "locations": [
             "Miami, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Harvard Companies",
         "title": "AI Engineering Intern",
         "source": "vanshb03",
@@ -89035,6 +89035,142 @@
         "source": "vanshb03",
         "id": "71b8f774-b39a-4ab6-91af-7d51fe85d92d",
         "date_posted": 1797286009,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797287746,
+        "url": "https://go.vansh.nyc/20a",
+        "locations": [
+            "Newton, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Global Partners",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "2787ed82-44be-4e98-b825-f4f80c2c8213",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797287746,
+        "url": "https://go.vansh.nyc/20b",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "T-Mobile",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "906c24d7-a641-4b5a-9029-32cf701912c1",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797287746,
+        "url": "https://go.vansh.nyc/20c",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "T-Mobile",
+        "title": "AI Engineering Intern, IntentCX AI Agents Team",
+        "source": "vanshb03",
+        "id": "5f87227f-569d-4423-af79-20a653a4723a",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797287746,
+        "url": "https://go.vansh.nyc/20d",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mastercard",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "833466f5-ab62-4573-931e-56689c01d0ce",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797287775,
+        "url": "https://go.vansh.nyc/20e",
+        "locations": [
+            "Brea, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RAVE Aerospace",
+        "title": "Engineering Analytics Intern",
+        "source": "vanshb03",
+        "id": "602f560b-393b-40e6-8d73-16f2a9d10070",
+        "date_posted": 1796675812,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797287828,
+        "url": "https://go.vansh.nyc/20f",
+        "locations": [
+            "Scotts Valley, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Heron Power",
+        "title": "Software Engineering Intern, Connected Systems",
+        "source": "vanshb03",
+        "id": "891b9968-12e5-40bb-9227-4f5adf2dc7f3",
+        "date_posted": 1797284948,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797287951,
+        "url": "https://go.vansh.nyc/20g",
+        "locations": [
+            "Fort Washington, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Toll Brothers",
+        "title": "Applied AI Engineering Intern",
+        "source": "vanshb03",
+        "id": "24420f3c-eed7-4855-ad25-0d2ca1f98424",
+        "date_posted": 1797287845,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797287951,
+        "url": "https://go.vansh.nyc/20h",
+        "locations": [
+            "Fort Washington, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Toll Brothers",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "5d9ea9a0-39f2-4271-96c5-947d09cfc14a",
+        "date_posted": 1797287845,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
