@@ -88661,5 +88661,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797267958,
+        "url": "https://go.vansh.nyc/1ZN",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Enova",
+        "title": "Analytics Intern",
+        "source": "vanshb03",
+        "id": "9038afc6-a6a3-4a79-b6c0-fe957ef64f09",
+        "date_posted": 1794239236,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797267958,
+        "url": "https://go.vansh.nyc/1ZO",
+        "locations": [
+            "Charlottesville, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Data Systems Analysts",
+        "title": "Critical Infrastructure Protection Engineer Co-op",
+        "source": "vanshb03",
+        "id": "123a3b90-42cd-41a0-af18-61ee8aa4c91f",
+        "date_posted": 1796164894,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
