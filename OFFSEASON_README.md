@@ -90,6 +90,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | ML Engineering Intern, Motion Capture | Toronto, Canada | <a href="https://go.vansh.nyc/1P6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Magna | AI Vision & Machine Learning Co-op | Brampton, Canada | <a href="https://go.vansh.nyc/1Ob?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | GIRO | Software Development and Artificial Intelligence Intern | Montreal, Canada | <a href="https://go.vansh.nyc/1Pa?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| Data Systems Analysts | Critical Infrastructure Protection Engineer Co-op | Charlottesville, VA | <a href="https://go.vansh.nyc/1ZO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Bose | Data Science Co-op, NLP & GenAI | Framingham, MA</br>Atlanta, GA | <a href="https://go.vansh.nyc/1Pc?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Amentum | Cybersecurity Intern | Houston, TX | <a href="https://go.vansh.nyc/1Nw?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | State of Nebraska | Data Intern | Lincoln, NE | <a href="https://go.vansh.nyc/1Oq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
