@@ -51,8 +51,11 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Strategic Student Program Software Development Intern, Lcs | Livonia, MI | <a href="https://go.vansh.nyc/1Zj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | ↳ | Strategic Student Program Software Development Intern, Eda | Burlington, MA | <a href="https://go.vansh.nyc/1Zk?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Rockwell Automation | Robotics Research Co-op, Physical AI | Waterloo, Canada | <a href="https://go.vansh.nyc/1Zx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
+| Motorola Solutions | Data Scientist Intern | Schaumburg, IL | <a href="https://go.vansh.nyc/1Zz?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
+| ↳ | Cyber Security Intern | Chicago, IL | <a href="https://go.vansh.nyc/1ZA?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Medical Associates | IT AI Development Intern | Dubuque, IA | <a href="https://go.vansh.nyc/1Zu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Invenergy | Data Engineer Intern, Operations Engineering | Chicago, IL | <a href="https://go.vansh.nyc/1Zy?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
+| General Dynamics Information Technology | Cloud Services Intern 🇺🇸 | Chantilly, VA | <a href="https://go.vansh.nyc/1ZB?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Connelly Partners | Data & Analytics Intern | Boston, MA | <a href="https://go.vansh.nyc/1Zo?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Bloomberg Industry Group | Engineering Intern, News Automation | Arlington, VA | <a href="https://go.vansh.nyc/1Zw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Vizo Financial Corporate Credit Union | Software Development Intern | Middletown, PA</br>Remote</br>United States | <a href="https://go.vansh.nyc/1Zt?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
