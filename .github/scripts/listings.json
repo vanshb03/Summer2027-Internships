@@ -86989,13 +86989,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1796991309,
+        "date_updated": 1797250156,
         "url": "https://go.vansh.nyc/1Y2",
         "locations": [
             "Boucherville, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Dana",
         "title": "Electrical Design and Embedded Software Engineer Intern",
         "source": "vanshb03",
