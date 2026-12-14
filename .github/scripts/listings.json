@@ -6671,13 +6671,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853360,
+        "date_updated": 1797228589,
         "url": "https://go.vansh.nyc/6t",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Frontend Software Engineer Intern, Ads Measurement Signal and Privacy",
         "source": "vanshb03",
@@ -88368,6 +88368,23 @@
         "source": "vanshb03",
         "id": "b6fdaadf-c80a-40aa-87f8-d0125873b192",
         "date_posted": 1797101518,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797228526,
+        "url": "https://go.vansh.nyc/1Zu",
+        "locations": [
+            "Dubuque, IA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Medical Associates",
+        "title": "IT AI Development Intern",
+        "source": "vanshb03",
+        "id": "b1828e7c-9213-4cec-815f-52248f52c1b1",
+        "date_posted": 1797228401,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
