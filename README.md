@@ -51,10 +51,14 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Strategic Student Program Software Development Intern, Lcs | Livonia, MI | <a href="https://go.vansh.nyc/1Zj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | ↳ | Strategic Student Program Software Development Intern, Eda | Burlington, MA | <a href="https://go.vansh.nyc/1Zk?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Connelly Partners | Data & Analytics Intern | Boston, MA | <a href="https://go.vansh.nyc/1Zo?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
+| Vizo Financial Corporate Credit Union | Software Development Intern | Middletown, PA</br>Remote</br>United States | <a href="https://go.vansh.nyc/1Zt?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | United Imaging | AI Engineer Intern | Bellevue, WA | <a href="https://go.vansh.nyc/1Zg?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
+| Passive Logic | Embedded System Engineer Intern, Wireless Product | Holladay, UT | <a href="https://go.vansh.nyc/1Zs?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
+| Medical Associates | IT Cybersecurity Intern | Dubuque, IA | <a href="https://go.vansh.nyc/1Zr?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | DocuSign | Software Engineer Intern 🛂 | Chicago, IL | <a href="https://go.vansh.nyc/1YR?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | CarMax | Technology Intern, Auto Finance | Atlanta, GA | <a href="https://go.vansh.nyc/1Zc?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | ↳ | Technology Intern, Auto Finance Credit | Richmond, VA | <a href="https://go.vansh.nyc/1Z1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
+| WITF | Data Analytics Intern | Harrisburg, PA | <a href="https://go.vansh.nyc/1Zq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | VT Industries | Software QA Intern | Holstein, IA | <a href="https://go.vansh.nyc/1Yo?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Venerable | IT Intern | West Chester, PA | <a href="https://go.vansh.nyc/1YV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Tiffany & Co. | Digital Product Analytics Intern | New York, NY | <a href="https://go.vansh.nyc/1YM?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
