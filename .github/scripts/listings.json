@@ -77315,13 +77315,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796091215,
+        "date_updated": 1797235907,
         "url": "https://go.vansh.nyc/1Nf",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "Digital Twin Development Intern",
         "source": "vanshb03",
@@ -88385,6 +88385,23 @@
         "source": "vanshb03",
         "id": "b1828e7c-9213-4cec-815f-52248f52c1b1",
         "date_posted": 1797228401,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797235580,
+        "url": "https://go.vansh.nyc/1Zv",
+        "locations": [
+            "East Hartford, CT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RTX",
+        "title": "Statistics & Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "3de31b06-0252-48b4-a128-e4218545cd6e",
+        "date_posted": 1796515200,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
