@@ -57254,14 +57254,14 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794258434,
+        "date_updated": 1797210678,
         "url": "https://go.vansh.nyc/1p9",
         "locations": [
             "Pensacola, FL",
             "Houston, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Persona AI",
         "title": "Humanoid Robotics Software Intern",
         "source": "vanshb03",
@@ -85133,14 +85133,14 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1796832530,
+        "date_updated": 1797210678,
         "url": "https://go.vansh.nyc/1VU",
         "locations": [
             "Pensacola, FL",
             "Houston, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Persona AI",
         "title": "Perception Engineer Intern",
         "source": "vanshb03",
@@ -85151,13 +85151,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1796832530,
+        "date_updated": 1797210678,
         "url": "https://go.vansh.nyc/1VV",
         "locations": [
             "Houston, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Persona AI",
         "title": "Data Collection Engineer Intern",
         "source": "vanshb03",
@@ -85185,14 +85185,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796834263,
+        "date_updated": 1797210678,
         "url": "https://go.vansh.nyc/1VX",
         "locations": [
             "Houston, TX",
             "Pensacola, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Persona AI",
         "title": "Reinforcement Learning Engineer Intern",
         "source": "vanshb03",
@@ -88264,6 +88264,40 @@
         "source": "vanshb03",
         "id": "b794dc0b-34b5-442d-981b-f623038c535c",
         "date_posted": 1793400143,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797210345,
+        "url": "https://go.vansh.nyc/1Zo",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Connelly Partners",
+        "title": "Data & Analytics Intern",
+        "source": "vanshb03",
+        "id": "a4036724-e963-46fd-ae33-3a109bddc3ba",
+        "date_posted": 1797205081,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797210363,
+        "url": "https://go.vansh.nyc/1Zp",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Fanatics",
+        "title": "People Intelligence Intern",
+        "source": "vanshb03",
+        "id": "c5a33b2f-1443-4a46-91f7-79915fc2961b",
+        "date_posted": 1794747883,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
