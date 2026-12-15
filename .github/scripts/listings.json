@@ -19077,13 +19077,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792917703,
+        "date_updated": 1797361835,
         "url": "https://go.vansh.nyc/By",
         "locations": [
             "San Mateo, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Skydio",
         "title": "Hardware Test and Reliability Intern",
         "season": "Summer",
@@ -21518,13 +21518,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1797361835,
         "url": "https://go.vansh.nyc/Eu",
         "locations": [
             "Torrance, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Arc",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -71609,13 +71609,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795410326,
+        "date_updated": 1797361835,
         "url": "https://go.vansh.nyc/1Gz",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Artefact",
         "title": "AI Engineer Intern",
         "source": "vanshb03",
@@ -72054,13 +72054,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795462737,
+        "date_updated": 1797361835,
         "url": "https://go.vansh.nyc/1H8",
         "locations": [
             "Dallas, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Shield",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -72890,13 +72890,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795518788,
+        "date_updated": 1797361835,
         "url": "https://go.vansh.nyc/1I4",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Artefact",
         "title": "AI Engineering Intern",
         "source": "vanshb03",
@@ -73662,13 +73662,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795604768,
+        "date_updated": 1797361835,
         "url": "https://go.vansh.nyc/1J4",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Artefact",
         "title": "AI Builder Intern",
         "source": "vanshb03",
