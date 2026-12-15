@@ -376,7 +376,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | OneEthos | Research and Development Intern | Remote</br>United States | <a href="https://go.vansh.nyc/1nh?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 20 |
 | Keysight Technologies | R&D Software Engineer Intern | Santa Rosa, CA | <a href="https://go.vansh.nyc/db?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 20 |
 | GeoSpectrum Technologies | Software Developer Co-op | Dartmouth, NS, Canada | <a href="https://go.vansh.nyc/cs?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 20 |
-| Zipline | System Test Automation Intern | South San Francisco, CA | <a href="https://go.vansh.nyc/Su?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | Hitachi | AI Intern, Supply Chain | Toronto, ON, Canada | <a href="https://go.vansh.nyc/d0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | FanDuel | Product Co-op | Toronto, ON, Canada | <a href="https://go.vansh.nyc/bf?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | Ciena | Software Engineer Intern, Security | Atlanta, GA | <a href="https://go.vansh.nyc/cp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
@@ -743,6 +742,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | CIBC | Application/Software Developer Co-op, Capital Markets Technology | Toronto, ON | 🔒 | Oct 20 |
 | ↳ | Application/Software Developer Co-op, Enterprise Technology & Business Management | Toronto, ON | 🔒 | Oct 20 |
 | BMO | Data & AI Analyst Co-op | Toronto, ON, Canada | 🔒 | Oct 20 |
+| Zipline | System Test Automation Intern | South San Francisco, CA | 🔒 | Oct 19 |
 | Nuovo Photography | Software Developer Intern | Montreal, QC, Canada | 🔒 | Oct 19 |
 | Cryptic Vector | Full Stack Developer Intern | Liberty Township, OH | 🔒 | Oct 19 |
 | CIBC | Advanced Analytics and AI Co-op | Toronto, ON | 🔒 | Oct 19 |
