@@ -12664,13 +12664,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792511227,
+        "date_updated": 1797356658,
         "url": "https://go.vansh.nyc/c5",
         "locations": [
             "Remote in USA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Amplify",
         "title": "AI Scientist Intern",
         "source": "vanshb03",
@@ -12681,13 +12681,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792511227,
+        "date_updated": 1797356658,
         "url": "https://go.vansh.nyc/c6",
         "locations": [
             "Remote in USA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Amplify",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -90165,6 +90165,40 @@
         "source": "vanshb03",
         "id": "0cfcf90b-38a9-44e0-931c-10e0b4883d45",
         "date_posted": 1797354400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797356462,
+        "url": "https://go.vansh.nyc/21t",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Woven by Toyota",
+        "title": "Machine Learning Platform Engineer Intern",
+        "source": "vanshb03",
+        "id": "8d19f5da-98b3-42a0-8ad3-79f557effa53",
+        "date_posted": 1797354542,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797356589,
+        "url": "https://go.vansh.nyc/21u",
+        "locations": [
+            "Dodgeville, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lands' End",
+        "title": "IT Security and AI Intern",
+        "source": "vanshb03",
+        "id": "d9ad321e-542e-461a-8d72-9622f8cd6257",
+        "date_posted": 1797356488,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
