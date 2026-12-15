@@ -89758,5 +89758,126 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797311102,
+        "url": "https://go.vansh.nyc/210",
+        "locations": [
+            "Prairie du Sac, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Culver's",
+        "title": "Business Analytics Intern",
+        "source": "vanshb03",
+        "id": "eefacc0c-427c-46b1-9395-180c191fc232",
+        "date_posted": 1795478145,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797311102,
+        "url": "https://go.vansh.nyc/211",
+        "locations": [
+            "Hillsboro, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intel",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f7e4b9da-1345-40da-b641-6e855419cc48",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797311103,
+        "url": "https://go.vansh.nyc/212",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Panasonic Holdings",
+        "title": "Legal Technology & AI Intern",
+        "source": "vanshb03",
+        "id": "20c739ab-e5fa-4454-b465-e4c68f0cd190",
+        "date_posted": 1797270960,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797311112,
+        "url": "https://go.vansh.nyc/213",
+        "locations": [
+            "Exton, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "WSP",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "1e0ba7ef-0dd8-417a-8107-a597108d69b9",
+        "date_posted": 1797302523,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797311163,
+        "url": "https://go.vansh.nyc/214",
+        "locations": [
+            "Madison, WI",
+            "Chicago, IL",
+            "Louisville, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Infleqtion",
+        "title": "Embedded Systems Intern, Time-Sensitive Networks",
+        "source": "vanshb03",
+        "id": "d4869f96-9c90-4ddc-ab9f-b6d9a085d4f2",
+        "date_posted": 1797309058,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797311339,
+        "url": "https://go.vansh.nyc/215",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tahoe Therapeutics",
+        "title": "Machine Learning Research Intern",
+        "source": "vanshb03",
+        "id": "948ab932-5b3c-4aeb-b8f5-ffdac3cbcb6e",
+        "date_posted": 1773770703,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797311441,
+        "url": "https://go.vansh.nyc/216",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "University of South Florida",
+        "title": "Cybersecurity Analyst Student Assistant Intern",
+        "source": "vanshb03",
+        "id": "bf377cff-d663-49bc-9d32-da9321518832",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
