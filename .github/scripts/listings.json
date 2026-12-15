@@ -16850,13 +16850,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792731778,
+        "date_updated": 1797369045,
         "url": "https://go.vansh.nyc/fZ",
         "locations": [
             "Omaha, NE"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Election Systems & Software",
         "title": "Software Development Intern",
         "source": "vanshb03",
@@ -90336,6 +90336,23 @@
         "source": "vanshb03",
         "id": "5f84649e-3d0c-4aee-910f-37dc0f2c0cbf",
         "date_posted": 1797354782,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797368798,
+        "url": "https://go.vansh.nyc/21E",
+        "locations": [
+            "Beaverton, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ralliant",
+        "title": "AI Product Quality & Innovation Intern",
+        "source": "vanshb03",
+        "id": "cb32f09b-3cb4-4844-9453-593c915c3d5d",
+        "date_posted": 1797293198,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
