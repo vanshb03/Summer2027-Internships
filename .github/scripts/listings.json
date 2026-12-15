@@ -89430,5 +89430,74 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797294910,
+        "url": "https://go.vansh.nyc/20D",
+        "locations": [
+            "Newark, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Panasonic North America",
+        "title": "Data Analytics Internal Audit Intern",
+        "source": "vanshb03",
+        "id": "9fb26334-26ed-41a7-8709-1b2213551490",
+        "date_posted": 1797284205,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797294911,
+        "url": "https://go.vansh.nyc/20E",
+        "locations": [
+            "Wichita, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bombardier",
+        "title": "Strategy & Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "2631ae4d-a6a0-473b-99da-2d24aabc921b",
+        "date_posted": 1797292461,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797294986,
+        "url": "https://go.vansh.nyc/20F",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Parspec",
+        "title": "Application Engineer Intern",
+        "source": "vanshb03",
+        "id": "724d8899-2839-4028-88f4-a53e43a06fab",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797294986,
+        "url": "https://go.vansh.nyc/20G",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "University of Phoenix",
+        "title": "Application Engineer Intern",
+        "source": "vanshb03",
+        "id": "6ef38dcc-faa4-4906-9e92-4417165bebda",
+        "date_posted": 1796686858,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
