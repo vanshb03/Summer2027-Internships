@@ -89125,13 +89125,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797287828,
+        "date_updated": 1797307775,
         "url": "https://go.vansh.nyc/20f",
         "locations": [
             "Scotts Valley, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Heron Power",
         "title": "Software Engineering Intern, Connected Systems",
         "source": "vanshb03",
