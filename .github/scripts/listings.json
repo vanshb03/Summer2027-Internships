@@ -4635,13 +4635,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1784884053,
+        "date_updated": 1797350993,
         "url": "https://go.vansh.nyc/4z",
         "locations": [
             "Chicago"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Akuna Capital",
         "title": "Quantitative Research Intern",
         "source": "vanshb03",
@@ -6905,13 +6905,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1786024274,
+        "date_updated": 1797350993,
         "url": "https://go.vansh.nyc/6F",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DV Group",
         "title": "Quantitative Risk Intern",
         "source": "vanshb03",
