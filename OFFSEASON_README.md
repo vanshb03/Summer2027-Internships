@@ -163,7 +163,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Kira Learning | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1Cx?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | Falcomm | Undergraduate AI/ML Software Engineer Intern, AI/CAD Integration | Atlanta, GA | <a href="https://go.vansh.nyc/1BO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | ↳ | AI/ML Software Engineer Undergraduate Intern, AI/CAD Integration | Atlanta, GA | <a href="https://go.vansh.nyc/1Bn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
-| Elk Valley Resources | Mining and Geology Systems Co-op | Calgary, Canada | <a href="https://go.vansh.nyc/1DZ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | Xradar | Software Engineer Co-op | Burnaby, Canada | <a href="https://go.vansh.nyc/1AW?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | State Street | Software Engineer Intern | Quincy, MA | <a href="https://go.vansh.nyc/1LC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | ↳ | Software Engineer Intern | Quincy, MA | <a href="https://go.vansh.nyc/1LD?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
@@ -510,6 +509,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Ross Video | Research Assistant Co-op, AI Focus | Ottawa, Canada | 🔒 | Nov 17 |
 | Robert Bosch LLC | AI Application Intern | Farmington Hills, MI | 🔒 | Nov 17 |
 | Motorola Solutions | Software Engineer Co-op | Remote</br>United States | 🔒 | Nov 17 |
+| Elk Valley Resources | Mining and Geology Systems Co-op | Calgary, Canada | 🔒 | Nov 17 |
 | Compunetix | Software Engineer Co-op | Monroeville, PA | 🔒 | Nov 17 |
 | Cloudflare | AI & Automation Intern, Communications 🛂 | Office, IN | 🔒 | Nov 17 |
 | Signify | Firmware Development Engineer Intern | Atlanta, GA</br>Peachtree City, GA | 🔒 | Nov 16 |
