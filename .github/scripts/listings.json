@@ -90066,5 +90066,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797352541,
+        "url": "https://go.vansh.nyc/21m",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Acumatica",
+        "title": "Developer Intern",
+        "source": "vanshb03",
+        "id": "e13681d2-0ca0-401a-903b-17670d3c994d",
+        "date_posted": 1797347539,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
