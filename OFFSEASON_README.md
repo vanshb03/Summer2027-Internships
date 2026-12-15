@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Angi | Data Engineering Intern | Remote</br>United States | <a href="https://go.vansh.nyc/21J?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Acumatica | Developer Intern | Montreal, Canada | <a href="https://go.vansh.nyc/21m?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Solace | Software Developer in Test Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/1ZX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Scotiabank | Analyst Co-op, GWO | Toronto, Canada | <a href="https://go.vansh.nyc/1ZR?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
