@@ -54377,13 +54377,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794056958,
+        "date_updated": 1797300627,
         "url": "https://go.vansh.nyc/1m3",
         "locations": [
             "Farmer's Branch, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Aechelon Technology",
         "title": "Junior Software Engineer Intern, RTK",
         "source": "vanshb03",
@@ -68677,13 +68677,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1795113913,
+        "date_updated": 1797300627,
         "url": "https://go.vansh.nyc/1CY",
         "locations": [
             "Seattle, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Amperity",
         "title": "Software Development Engineer Intern",
         "source": "vanshb03",
@@ -89617,6 +89617,41 @@
         "source": "vanshb03",
         "id": "902f494f-6716-4a35-8ea3-8fa84abf2e7e",
         "date_posted": 1797292777,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797300363,
+        "url": "https://go.vansh.nyc/20P",
+        "locations": [
+            "Kansas City, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ewing Marion Kauffman Foundation",
+        "title": "Data & AI Analyst Intern",
+        "source": "vanshb03",
+        "id": "05a8dfc6-f35c-4937-9fab-0e065219508a",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797300363,
+        "url": "https://go.vansh.nyc/20Q",
+        "locations": [
+            "Ann Arbor, MI",
+            "Phoenix, AZ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KLA",
+        "title": "Software Engineer Intern, Tooling Analytics & Automation",
+        "source": "vanshb03",
+        "id": "de831003-2277-4e5a-b3de-fb3d8a1d30cf",
+        "date_posted": 1797206400,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
