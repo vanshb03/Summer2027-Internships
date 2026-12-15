@@ -89655,5 +89655,108 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797303957,
+        "url": "https://go.vansh.nyc/20R",
+        "locations": [
+            "Deerfield, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Baxter International",
+        "title": "Commercial Analytics Intern",
+        "source": "vanshb03",
+        "id": "37a97588-ecad-474e-adb5-95399f452d43",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797303957,
+        "url": "https://go.vansh.nyc/20S",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Baxter International",
+        "title": "Software Systems Engineer Intern",
+        "source": "vanshb03",
+        "id": "35cec272-628e-4229-9060-12db81829da0",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797303957,
+        "url": "https://go.vansh.nyc/20T",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bloom Energy",
+        "title": "Procurement Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "bb3f3122-b459-4622-9e64-b2aa5e8a89ba",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1797303957,
+        "url": "https://go.vansh.nyc/20U",
+        "locations": [
+            "Orange, CA",
+            "Irvine, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AMETEK",
+        "title": "AI Automation Intern",
+        "source": "vanshb03",
+        "id": "b74d0865-9e8d-4811-b86b-5a26ce7739a5",
+        "date_posted": 1797303190,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797303957,
+        "url": "https://go.vansh.nyc/20V",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AMETEK",
+        "title": "Engineering Automation and AI Intern",
+        "source": "vanshb03",
+        "id": "30be7ae3-330a-4920-ac01-46a790bc2a94",
+        "date_posted": 1797303202,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797303957,
+        "url": "https://go.vansh.nyc/20W",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AMETEK",
+        "title": "FPGA Engineer Intern",
+        "source": "vanshb03",
+        "id": "05d16e26-60b7-4fbc-bcd2-4096bb316e17",
+        "date_posted": 1797303203,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
