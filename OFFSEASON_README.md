@@ -45,6 +45,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Solace | Software Developer in Test Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/1ZX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Scotiabank | Analyst Co-op, GWO | Toronto, Canada | <a href="https://go.vansh.nyc/1ZR?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| Panasonic Holdings | Legal Technology & AI Intern | United States | <a href="https://go.vansh.nyc/212?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Commonwealth of Massachusetts | IT Application Business Analyst Developer Co-op | Boston, MA | <a href="https://go.vansh.nyc/20L?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | GIS AI Data Engineer Co-op | Boston, MA | <a href="https://go.vansh.nyc/20M?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | GIS Data Analyst Co-op | Boston, MA | <a href="https://go.vansh.nyc/20N?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
