@@ -64,7 +64,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Mistral AI | Applied Scientist Intern | San Francisco, CA</br>Palo Alto, CA</br>New York, NY | <a href="https://go.vansh.nyc/1ZT?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Medpace | Data Engineer Intern | Cincinnati, OH | <a href="https://go.vansh.nyc/1ZI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Lockheed Martin | Classified Cyber Security Intern | Grand Prairie, TX | <a href="https://go.vansh.nyc/208?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
-| Infleqtion | Embedded Systems Intern, Time-Sensitive Networks | Madison, WI</br>Chicago, IL</br>Louisville, CO | <a href="https://go.vansh.nyc/214?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| Infleqtion | Software Engineer Intern | Boulder, CO | <a href="https://go.vansh.nyc/217?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| ↳ | Software Engineer Intern | Madison, WI | <a href="https://go.vansh.nyc/218?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| ↳ | Embedded Systems Intern, Time-Sensitive Networks | Madison, WI</br>Chicago, IL</br>Louisville, CO | <a href="https://go.vansh.nyc/214?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Foot Locker | GenAI & Automation Intern | New York, NY | <a href="https://go.vansh.nyc/20n?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | Technology Intern, Merchandising | New York, NY | <a href="https://go.vansh.nyc/20o?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | Technology Intern, iOS Mobile Engineering | New York, NY | <a href="https://go.vansh.nyc/20p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
