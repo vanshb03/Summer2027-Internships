@@ -70,6 +70,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Foot Locker | GenAI & Automation Intern | New York, NY | <a href="https://go.vansh.nyc/20n?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | Technology Intern, Merchandising | New York, NY | <a href="https://go.vansh.nyc/20o?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | Technology Intern, iOS Mobile Engineering | New York, NY | <a href="https://go.vansh.nyc/20p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| Ericsson | Verification Intern 🛂 | Austin, TX | <a href="https://go.vansh.nyc/21e?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Crocs | Applied AI Intern | Broomfield, CO | <a href="https://go.vansh.nyc/20w?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | CoServ | Software Engineer Intern | Corinth, TX | <a href="https://go.vansh.nyc/20q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Commonwealth of Massachusetts | AI Engineering Co-op | Boston, MA | <a href="https://go.vansh.nyc/20O?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
