@@ -90015,5 +90015,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797345496,
+        "url": "https://go.vansh.nyc/21i",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Innovative Defense Technologies",
+        "title": "IT Security Engineer Intern",
+        "source": "vanshb03",
+        "id": "79725656-0403-46ee-80fb-5aa63a776e79",
+        "date_posted": 1797216005,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
