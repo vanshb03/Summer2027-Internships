@@ -47875,13 +47875,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793743587,
+        "date_updated": 1797367185,
         "url": "https://go.vansh.nyc/1eu",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ICD",
         "title": "Cyber Security Intern",
         "source": "vanshb03",
@@ -90319,6 +90319,23 @@
         "source": "vanshb03",
         "id": "82411cd6-0baf-417c-9209-72d285234d6f",
         "date_posted": 1797365238,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797366902,
+        "url": "https://go.vansh.nyc/21D",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Shield",
+        "title": "Software Engineer Co-op, Hardware Test",
+        "source": "vanshb03",
+        "id": "5f84649e-3d0c-4aee-910f-37dc0f2c0cbf",
+        "date_posted": 1797354782,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
