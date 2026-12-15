@@ -42798,14 +42798,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793628356,
+        "date_updated": 1797297079,
         "url": "https://go.vansh.nyc/19d",
         "locations": [
             "Cambridge, MA",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lila Sciences",
         "title": "Agentic and Generative Protein Design Co-op",
         "source": "vanshb03",
@@ -89496,6 +89496,127 @@
         "source": "vanshb03",
         "id": "6ef38dcc-faa4-4906-9e92-4417165bebda",
         "date_posted": 1796686858,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797296761,
+        "url": "https://go.vansh.nyc/20I",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Parsons",
+        "title": "Computer Engineer Intern",
+        "source": "vanshb03",
+        "id": "e155be92-9226-48bc-b465-b62ccd6fda22",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797296761,
+        "url": "https://go.vansh.nyc/20J",
+        "locations": [
+            "Santa Clara, CA",
+            "Hillsboro, OR",
+            "Folsom, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intel",
+        "title": "Firmware Development Undergraduate Engineer Intern",
+        "source": "vanshb03",
+        "id": "602183b7-6640-4d79-86d6-dd75e12c03f3",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797296761,
+        "url": "https://go.vansh.nyc/20K",
+        "locations": [
+            "Pleasanton, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Workday",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "9a130694-d978-4aed-ba3c-00c2e6549ad6",
+        "date_posted": 1797206400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797296761,
+        "url": "https://go.vansh.nyc/20L",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Commonwealth of Massachusetts",
+        "title": "IT Application Business Analyst Developer Co-op",
+        "source": "vanshb03",
+        "id": "a3136548-d7b2-4d54-be81-7ad90fe3db8a",
+        "date_posted": 1797292777,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1797296761,
+        "url": "https://go.vansh.nyc/20M",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Commonwealth of Massachusetts",
+        "title": "GIS AI Data Engineer Co-op",
+        "source": "vanshb03",
+        "id": "3c1fd35c-9447-4bc6-b1ce-7f89bb9040ae",
+        "date_posted": 1797292777,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1797296761,
+        "url": "https://go.vansh.nyc/20N",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Commonwealth of Massachusetts",
+        "title": "GIS Data Analyst Co-op",
+        "source": "vanshb03",
+        "id": "65613761-956e-4ca7-88ed-59f4bd894e6f",
+        "date_posted": 1797292777,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1797296761,
+        "url": "https://go.vansh.nyc/20O",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Commonwealth of Massachusetts",
+        "title": "AI Engineering Co-op",
+        "source": "vanshb03",
+        "id": "902f494f-6716-4a35-8ea3-8fa84abf2e7e",
+        "date_posted": 1797292777,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
