@@ -90083,5 +90083,90 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1797354496,
+        "url": "https://go.vansh.nyc/21o",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Quest Analytics",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "900216ec-c07f-4647-9f52-fe1cba0d9d84",
+        "date_posted": 1792532885,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797354496,
+        "url": "https://go.vansh.nyc/21p",
+        "locations": [
+            "Jacksonville, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Nemours",
+        "title": "Information Security Intern",
+        "source": "vanshb03",
+        "id": "67956c06-cdd2-4833-8b7c-9e33877b5080",
+        "date_posted": 1797292800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797354496,
+        "url": "https://go.vansh.nyc/21q",
+        "locations": [
+            "Aiken, SC"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Savannah River National Laboratory",
+        "title": "Undergraduate Software Developer Intern, ASPIRE",
+        "source": "vanshb03",
+        "id": "f2a34439-cec1-4622-8aeb-afa3d6bd0f15",
+        "date_posted": 1797292800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797354496,
+        "url": "https://go.vansh.nyc/21r",
+        "locations": [
+            "Dedham, MA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "General Dynamics Mission Systems, Inc.",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "793d59b0-baa8-42e2-8ea0-0e3ad2cd35fc",
+        "date_posted": 1797354400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797354496,
+        "url": "https://go.vansh.nyc/21s",
+        "locations": [
+            "Wilmington, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ATSG",
+        "title": "Enterprise Data Analytics Intern, ATG",
+        "source": "vanshb03",
+        "id": "0cfcf90b-38a9-44e0-931c-10e0b4883d45",
+        "date_posted": 1797354400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
