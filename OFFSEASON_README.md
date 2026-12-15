@@ -49,6 +49,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | GIS AI Data Engineer Co-op | Boston, MA | <a href="https://go.vansh.nyc/20M?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | GIS Data Analyst Co-op | Boston, MA | <a href="https://go.vansh.nyc/20N?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Ralliant | Firmware Engineering Co-op | Solon, OH | <a href="https://go.vansh.nyc/200?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
+| Ewing Marion Kauffman Foundation | Data & AI Analyst Intern | Kansas City, MO | <a href="https://go.vansh.nyc/20P?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Schneider Electric | Security Analyst Intern | Victoria, Canada | <a href="https://go.vansh.nyc/1YU?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Tarrant Regional Water District | Cyber Security Student Assistant Intern | Fort Worth, TX | <a href="https://go.vansh.nyc/1Z0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1Yn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
