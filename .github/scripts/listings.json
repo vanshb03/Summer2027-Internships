@@ -80020,13 +80020,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796285135,
+        "date_updated": 1797372608,
         "url": "https://go.vansh.nyc/1Qe",
         "locations": [
             "Cincinnati, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Western & Southern Financial Group",
         "title": "Cloud Infrastructure Intern",
         "source": "vanshb03",
@@ -90307,13 +90307,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797365330,
+        "date_updated": 1797372608,
         "url": "https://go.vansh.nyc/21C",
         "locations": [
             "Scottsdale, AZ"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "General Dynamics Mission Systems, Inc.",
         "title": "Cybersecurity Engineering Intern",
         "source": "vanshb03",
@@ -90370,6 +90370,23 @@
         "source": "vanshb03",
         "id": "5ebcb01d-542e-4a7b-939c-27d981b36ec4",
         "date_posted": 1797368820,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797372431,
+        "url": "https://go.vansh.nyc/21H",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CoBot",
+        "title": "SWE Intern, Platform",
+        "source": "vanshb03",
+        "id": "77225bc6-7d88-4eda-b79a-fbcddca67c5e",
+        "date_posted": 1797371471,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
