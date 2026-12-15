@@ -89310,5 +89310,125 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797293154,
+        "url": "https://go.vansh.nyc/20t",
+        "locations": [
+            "Rock Hill, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Atlas Copco Group",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "8824d1b0-71b8-4272-874a-201db5fd5700",
+        "date_posted": 1797291031,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797293154,
+        "url": "https://go.vansh.nyc/20u",
+        "locations": [
+            "Eden Prairie, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "STARKEY DE M\u00c9XICO S.A. DE C.V.",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "952e8c91-14a4-4de9-8199-1f0fc89286e9",
+        "date_posted": 1797291401,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797293154,
+        "url": "https://go.vansh.nyc/20v",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "93963908-ac1a-4ced-aa8e-6b0060d28f77",
+        "date_posted": 1797292178,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797293154,
+        "url": "https://go.vansh.nyc/20w",
+        "locations": [
+            "Broomfield, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Crocs",
+        "title": "Applied AI Intern",
+        "source": "vanshb03",
+        "id": "416e71e7-be34-47e2-b336-819e88759f54",
+        "date_posted": 1797292413,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797293175,
+        "url": "https://go.vansh.nyc/20x",
+        "locations": [
+            "Solon, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ralliant",
+        "title": "Hardware Verification Engineer Co-op",
+        "source": "vanshb03",
+        "id": "3258dde2-f349-4bcd-b82c-a972ec1a271a",
+        "date_posted": 1794871534,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797293175,
+        "url": "https://go.vansh.nyc/20y",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Blueprint AI (Mental Health)",
+        "title": "Product Engineering Intern",
+        "source": "vanshb03",
+        "id": "95e5ef61-1001-4979-8b71-9a1a1cff2eb6",
+        "date_posted": 1795475109,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797293175,
+        "url": "https://go.vansh.nyc/20z",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rambus",
+        "title": "System Validation Engineering Intern",
+        "source": "vanshb03",
+        "id": "a774b02f-3121-453f-8c1f-09e4fd2c8e41",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
