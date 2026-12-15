@@ -57598,13 +57598,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794267387,
+        "date_updated": 1797360042,
         "url": "https://go.vansh.nyc/1pu",
         "locations": [
             "Huntsville, AL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Integration Innovation (i3)",
         "title": "Data Management Intern",
         "source": "vanshb03",
@@ -57836,13 +57836,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794276325,
+        "date_updated": 1797360042,
         "url": "https://go.vansh.nyc/1pN",
         "locations": [
             "Huntsville, AL"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "i3",
         "title": "Data Management Intern",
         "source": "vanshb03",
@@ -90199,6 +90199,23 @@
         "source": "vanshb03",
         "id": "d9ad321e-542e-461a-8d72-9622f8cd6257",
         "date_posted": 1797356488,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797359912,
+        "url": "https://go.vansh.nyc/21v",
+        "locations": [
+            "Brea, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RAVE Aerospace",
+        "title": "Manufacturing Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "95b2008a-d49d-4d96-a8e7-e25fda88c03a",
+        "date_posted": 1797292800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
