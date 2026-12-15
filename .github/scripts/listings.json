@@ -22278,13 +22278,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1797376240,
         "url": "https://go.vansh.nyc/Fc",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Astera Labs",
         "title": "Applied AI Intern, Non-Silicon",
         "source": "vanshb03",
@@ -85493,13 +85493,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796859682,
+        "date_updated": 1797376240,
         "url": "https://go.vansh.nyc/1Wh",
         "locations": [
             "Las Vegas, NV"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Redapt, Inc.",
         "title": "Artificial Intelligence (AI) Intern",
         "source": "vanshb03",
