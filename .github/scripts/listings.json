@@ -43384,13 +43384,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793657150,
+        "date_updated": 1797378144,
         "url": "https://go.vansh.nyc/19X",
         "locations": [
             "Folsom, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Samsung Semiconductor",
         "title": "AI Application Engineer Intern",
         "source": "vanshb03",
@@ -90390,5 +90390,40 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797377984,
+        "url": "https://go.vansh.nyc/21I",
+        "locations": [
+            "Urbandale, IA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "W.R. Berkley",
+        "title": "Software Developer Intern, Java",
+        "source": "vanshb03",
+        "id": "508a8671-7832-430e-9554-0c1127edd7a0",
+        "date_posted": 1797377866,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797378044,
+        "url": "https://go.vansh.nyc/21J",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Angi",
+        "title": "Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "e17173f3-5761-490b-90b9-90601724c481",
+        "date_posted": 1797363994,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
