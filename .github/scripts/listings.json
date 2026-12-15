@@ -89998,5 +89998,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797332883,
+        "url": "https://go.vansh.nyc/21e",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Ericsson",
+        "title": "Verification Intern",
+        "source": "vanshb03",
+        "id": "b8e0612a-276e-404a-bca2-bfa86bb2f657",
+        "date_posted": 1797285122,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
