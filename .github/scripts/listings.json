@@ -89879,5 +89879,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797314751,
+        "url": "https://go.vansh.nyc/217",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Infleqtion",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "b6f6f0b1-22ac-4dc1-a03c-609e2df2215e",
+        "date_posted": 1797312632,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797314751,
+        "url": "https://go.vansh.nyc/218",
+        "locations": [
+            "Madison, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Infleqtion",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "a39575e4-ab6c-4b88-99cc-e8f2ff7bc297",
+        "date_posted": 1797312641,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
