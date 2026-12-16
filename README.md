@@ -60,7 +60,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Foot Locker | iOS Mobile Engineering Intern, Technology | New York, NY | <a href="https://go.vansh.nyc/22l?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | ↳ | GenAI & Automation Intern, Technology | New York, NY | <a href="https://go.vansh.nyc/22m?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Empire State Realty Trust | AI Intern | New York, NY | <a href="https://go.vansh.nyc/224?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
-| Corcept Therapeutics | Data Science & Engineering Intern, Market Planning & Operations | Redwood City, CA | <a href="https://go.vansh.nyc/21A?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| Corcept Therapeutics | Biostatistics Intern | Redwood City, CA | <a href="https://go.vansh.nyc/22v?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| ↳ | Data Science & Engineering Intern, Market Planning & Operations | Redwood City, CA | <a href="https://go.vansh.nyc/21A?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | CohnReznick | Back-End Developer Intern 🇺🇸 | <details><summary>**4 locations**</summary>Boca Raton, FL</br>Jupiter, FL</br>Miami, FL</br>Sunrise, FL</details> | <a href="https://go.vansh.nyc/22o?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | ↳ | Front-End Developer Intern 🇺🇸 | Austin, TX</br>Dallas, TX | <a href="https://go.vansh.nyc/22p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | CoBot | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA | <a href="https://go.vansh.nyc/226?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
@@ -83,7 +84,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | STARKEY DE MÉXICO S.A. DE C.V. | Software Engineer Intern | Eden Prairie, MN | <a href="https://go.vansh.nyc/20u?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Skydio | Wireless Software Engineer Intern | San Mateo, CA | <a href="https://go.vansh.nyc/1ZW?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Silna Health | Applied AI Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/21x?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
-| Sephora | eCommerce Engineering Intern | San Francisco, CA | <a href="https://go.vansh.nyc/21k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| Sephora | AI Analyst Intern, Merchandising | San Francisco, CA | <a href="https://go.vansh.nyc/22u?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| ↳ | eCommerce Engineering Intern | San Francisco, CA | <a href="https://go.vansh.nyc/21k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Scotiabank | Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE) | Toronto, Canada | <a href="https://go.vansh.nyc/1ZQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | Data Analytics Co-op, Wealth Management | Toronto, Canada | <a href="https://go.vansh.nyc/1ZC?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Savannah River National Laboratory | Undergraduate Software Developer Intern, ASPIRE 🇺🇸 | Aiken, SC | <a href="https://go.vansh.nyc/21q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
