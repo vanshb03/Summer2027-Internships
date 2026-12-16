@@ -90102,13 +90102,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797354496,
+        "date_updated": 1797442838,
         "url": "https://go.vansh.nyc/21p",
         "locations": [
             "Jacksonville, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Nemours",
         "title": "Information Security Intern",
         "source": "vanshb03",
@@ -91268,6 +91268,23 @@
         "source": "vanshb03",
         "id": "3fdb0a87-fa62-4f57-bb0b-0291e6f98205",
         "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797442620,
+        "url": "https://go.vansh.nyc/22H",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Nightwing",
+        "title": "Software Developer Co-op",
+        "source": "vanshb03",
+        "id": "cbe5a2a2-b210-4f33-b4dd-e0f73ae35b92",
+        "date_posted": 1797440640,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
