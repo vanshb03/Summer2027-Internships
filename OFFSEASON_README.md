@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Winklevoss Capital | Software Engineering Intern | New York, NY | <a href="https://go.vansh.nyc/22z?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | TKFC LC | BI Intern | St. Louis, MO | <a href="https://go.vansh.nyc/22n?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Novelis | Analytics & Data Consumption Co-op | Kennesaw, GA | <a href="https://go.vansh.nyc/22i?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Neptune Medical | FPGA and Embedded Vision Engineer Co-op | Burlingame, CA | <a href="https://go.vansh.nyc/21O?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
@@ -390,7 +391,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Susquehanna International Group | Business Analytics AI Co-op | Remote (US) | <a href="https://go.vansh.nyc/a5?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 15 |
 | ↳ | Technical Business Analyst Co-op | Remote (US) | <a href="https://go.vansh.nyc/a6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 15 |
 | SiTime | ASIC Digital Verification Engineer Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/1nd?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 15 |
-| Inter Miami CF | Business Intelligence Intern, Software Development | Miami, FL | <a href="https://go.vansh.nyc/gl?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 15 |
 | Hitachi | ITV Automation Specialist Intern | Toronto, ON | <a href="https://go.vansh.nyc/9v?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 14 |
 | AGCO | AI & Data Science Intern | Champaign, IL | <a href="https://go.vansh.nyc/Ct?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 14 |
 | Peraton | Mission Systems Software and Edge Computing Intern | United States | <a href="https://go.vansh.nyc/1no?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 13 |
@@ -804,6 +804,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Emerging Technologies Co-op | Spring House, PA | 🔒 | Oct 15 |
 | ↳ | Technology TS AM CBT Co-op | Raritan, NJ | 🔒 | Oct 15 |
 | ↳ | Technology IM R&D Co-op | Raritan, NJ | 🔒 | Oct 15 |
+| Inter Miami CF | Business Intelligence Intern, Software Development | Miami, FL | 🔒 | Oct 15 |
 | Definity Financial | Cloud Engineer Co-op | Waterloo, ON | 🔒 | Oct 15 |
 | Commonwealth Fusion Systems | AI & Infrastructure Engineer Intern | Devens, MA | 🔒 | Oct 15 |
 | CIBC | Information Security Analyst Co-op | Toronto, ON | 🔒 | Oct 15 |
