@@ -80,6 +80,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Tampa International Forest Products | AI & Business Systems Development Intern | Tampa, FL | <a href="https://go.vansh.nyc/1ZJ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Synopsys | AI Engineer Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/20v?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | STARKEY DE MÉXICO S.A. DE C.V. | Software Engineer Intern | Eden Prairie, MN | <a href="https://go.vansh.nyc/20u?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| Smartsheet Job Ads | Revenue Operations Analytics Intern | Bellevue, WA | <a href="https://go.vansh.nyc/22w?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Skydio | Wireless Software Engineer Intern | San Mateo, CA | <a href="https://go.vansh.nyc/1ZW?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Silna Health | Applied AI Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/21x?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Sephora | AI Analyst Intern, Merchandising | San Francisco, CA | <a href="https://go.vansh.nyc/22u?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
