@@ -46,6 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Synopsys | AI Engineering Intern | Mississauga, Canada | <a href="https://go.vansh.nyc/22B?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | WPS Health Solutions | Data Analyst Intern | Madison, WI | <a href="https://go.vansh.nyc/22g?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Woven by Toyota | Machine Learning Platform Engineer Intern | Palo Alto, CA | <a href="https://go.vansh.nyc/21t?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Whisker | Machine Learning Engineer Intern | Auburn Hills, MI | <a href="https://go.vansh.nyc/21j?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
@@ -54,6 +55,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Scotiabank | Full Stack Developer Co-op, GBM Trade Floor Technology Consultant | Toronto, Canada | <a href="https://go.vansh.nyc/21B?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Mouser | ERP Software Engineer Intern | Mansfield, TX | <a href="https://go.vansh.nyc/22A?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Lucid Motors | IT Applications Engineering Intern | Newark, CA | <a href="https://go.vansh.nyc/22a?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| Lockheed Martin | Data Engineer Intern | Two Buttes, CO | <a href="https://go.vansh.nyc/22C?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Lands' End | IT Security and AI Intern | Dodgeville, WI | <a href="https://go.vansh.nyc/21u?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Keysight Technologies | Software Verification Engineering Intern | Santa Rosa, CA | <a href="https://go.vansh.nyc/21G?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Intuitive | Manufacturing Software Engineering Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/22h?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
@@ -213,7 +215,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Winklevoss Capital | Software Engineering Intern | New York, NY | <a href="https://go.vansh.nyc/1X3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | WGU | Software Product Intern | Salt Lake City, UT | <a href="https://go.vansh.nyc/1YP?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | ViaSat | System Test Automation Engineer Intern 🇺🇸 | Germantown, MD | <a href="https://go.vansh.nyc/1XJ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| ↳ | System Test Automation Engineer Intern 🇺🇸 | Carlsbad, CA | <a href="https://go.vansh.nyc/1XE?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Universal Health Services | Information Security Analyst Intern | Tredyffrin, PA | <a href="https://go.vansh.nyc/1Yf?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | ↳ | Software Engineer Intern | King of Prussia, PA | <a href="https://go.vansh.nyc/1X6?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | United Educators | Data Scientist Intern | Bethesda, MD | <a href="https://go.vansh.nyc/1WU?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
@@ -2446,6 +2447,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | DocuSign | Product Manager Intern, Innovation 🛂 | San Francisco, CA | 🔒 | Dec 11 |
 | Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, Canada | 🔒 | Dec 11 |
 | ↳ | Electrical Design and Embedded Software Intern | Boucherville, Canada | 🔒 | Dec 11 |
+| ViaSat | System Test Automation Engineer Intern 🇺🇸 | Carlsbad, CA | 🔒 | Dec 10 |
 | SAIC | SOC AI Cybersecurity Intern | United States | 🔒 | Dec 10 |
 | Planet | Software Engineer Intern, Enterprise AI | San Francisco, CA | 🔒 | Dec 10 |
 | PACCAR Technical Center | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA | 🔒 | Dec 10 |
