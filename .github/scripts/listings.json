@@ -8883,13 +8883,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1797462636,
         "url": "https://go.vansh.nyc/8w",
         "locations": [
             "Farmington Hills, MI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bosch",
         "title": "Information Security and Privacy Intern",
         "source": "vanshb03",
@@ -14239,13 +14239,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792603146,
+        "date_updated": 1797462636,
         "url": "https://go.vansh.nyc/dz",
         "locations": [
             "Miami, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Analytic Partners",
         "title": "Data Science Co-op",
         "source": "vanshb03",
