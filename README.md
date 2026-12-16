@@ -76,7 +76,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | STARKEY DE MÉXICO S.A. DE C.V. | Software Engineer Intern | Eden Prairie, MN | <a href="https://go.vansh.nyc/20u?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Skydio | Wireless Software Engineer Intern | San Mateo, CA | <a href="https://go.vansh.nyc/1ZW?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Silna Health | Applied AI Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/21x?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
-| sephora.com | eCommerce Engineering Intern | San Francisco, CA | <a href="https://go.vansh.nyc/21k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| Sephora | eCommerce Engineering Intern | San Francisco, CA | <a href="https://go.vansh.nyc/21k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Scotiabank | Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE) | Toronto, Canada | <a href="https://go.vansh.nyc/1ZQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | Data Analytics Co-op, Wealth Management | Toronto, Canada | <a href="https://go.vansh.nyc/1ZC?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Savannah River National Laboratory | Undergraduate Software Developer Intern, ASPIRE 🇺🇸 | Aiken, SC | <a href="https://go.vansh.nyc/21q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
@@ -3311,7 +3311,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Sonos | Data Quality Intern 🛂 | Boston, MA | 🔒 | Oct 27 |
 | ↳ | Software Engineering Intern 🛂 | Seattle, WA | 🔒 | Oct 27 |
 | Sierra Nevada Corporation | Cybersecurity Analyst Intern 🇺🇸 | Sparks, NV | 🔒 | Oct 27 |
-| sephora.com | AI & Distribution Analytics Intern | Salt Lake City, UT | 🔒 | Oct 27 |
+| Sephora | AI & Distribution Analytics Intern | Salt Lake City, UT | 🔒 | Oct 27 |
 | RTX | Secure Software Intern 🇺🇸 | Woburn, MA | 🔒 | Oct 27 |
 | ↳ | Software Engineer Intern, Receiver, Exciter, & Processing Architecture 🇺🇸 | Marlborough, MA | 🔒 | Oct 27 |
 | Rockwell Automation | Cybersecurity Intern 🛂 | Milwaukee, WI</br>Chelmsford, MA | 🔒 | Oct 27 |
