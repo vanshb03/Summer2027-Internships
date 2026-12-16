@@ -23824,14 +23824,14 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1797439235,
         "url": "https://go.vansh.nyc/GD",
         "locations": [
             "Waterloo, Canada",
             "Ottawa, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Magnet Forensics",
         "title": "Software Developer Co-op",
         "source": "vanshb03",
@@ -91197,6 +91197,57 @@
         "source": "vanshb03",
         "id": "0a8f9be1-1ebd-4f3e-8f53-2a2f789bf2ca",
         "date_posted": 1797345732,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797438979,
+        "url": "https://go.vansh.nyc/22D",
+        "locations": [
+            "Naples, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Arthrex",
+        "title": "3D Application Developer Intern",
+        "source": "vanshb03",
+        "id": "b67ae5d3-a5d9-4df1-8d3d-8a94a177658b",
+        "date_posted": 1797437253,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797439169,
+        "url": "https://go.vansh.nyc/22E",
+        "locations": [
+            "Allentown, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "B. Braun Group",
+        "title": "Software Engineering Intern, Active Devices Pump",
+        "source": "vanshb03",
+        "id": "4a82ca79-3125-4628-91d8-78784a6aab29",
+        "date_posted": 1797402597,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797439169,
+        "url": "https://go.vansh.nyc/22F",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TikTok",
+        "title": "Software Engineer Intern, Video-on-Demand Algorithm",
+        "source": "vanshb03",
+        "id": "37a41c01-321b-4ca9-9043-37fc21813e42",
+        "date_posted": 1797439049,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
