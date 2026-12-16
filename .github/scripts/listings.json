@@ -17231,13 +17231,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792731778,
+        "date_updated": 1797435615,
         "url": "https://go.vansh.nyc/gl",
         "locations": [
             "Miami, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Inter Miami CF",
         "title": "Business Intelligence Intern, Software Development",
         "source": "vanshb03",
@@ -91128,6 +91128,40 @@
         "title": "Research Engineer Intern",
         "source": "vanshb03",
         "id": "2971174f-17a5-43c2-93ae-8d2e0dcbaba5",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797435550,
+        "url": "https://go.vansh.nyc/22z",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Winklevoss Capital",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "48be6fc8-ac28-4aff-b509-d4fe728b76f1",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797435550,
+        "url": "https://go.vansh.nyc/22A",
+        "locations": [
+            "Mansfield, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mouser",
+        "title": "ERP Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "124bf303-07a0-4811-8374-2954eaee53bd",
         "date_posted": 1797379200,
         "company_url": "",
         "is_visible": true,
