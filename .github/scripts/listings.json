@@ -91115,5 +91115,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797422769,
+        "url": "https://go.vansh.nyc/22y",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "HUD",
+        "title": "Research Engineer Intern",
+        "source": "vanshb03",
+        "id": "2971174f-17a5-43c2-93ae-8d2e0dcbaba5",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
