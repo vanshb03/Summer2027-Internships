@@ -91613,5 +91613,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797464171,
+        "url": "https://go.vansh.nyc/234",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Schneider Electric",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "cc10ea97-5d3c-4f42-877c-a7f5cdf68d78",
+        "date_posted": 1797456240,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797464227,
+        "url": "https://go.vansh.nyc/235",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Figure AI",
+        "title": "Developer Productivity Intern",
+        "source": "vanshb03",
+        "id": "c736e724-fb7b-48bc-87b8-b7c9cc68bf56",
+        "date_posted": 1797462547,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797464364,
+        "url": "https://go.vansh.nyc/236",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Data Analytics and Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "8d3a2bca-0e9f-4092-b74b-3899c6280c37",
+        "date_posted": 1797464248,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797464364,
+        "url": "https://go.vansh.nyc/237",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Copart",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "ce3e8848-58ff-4ee9-940f-96207b201e15",
+        "date_posted": 1797464248,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
