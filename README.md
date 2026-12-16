@@ -557,6 +557,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Hook Music | AI Music Research Intern | Remote</br>United States | <a href="https://go.vansh.nyc/1OQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | QA Intern | New York, NY | <a href="https://go.vansh.nyc/1OR?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Genworth | Software Engineering Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1NF?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | <details><summary>**4 locations**</summary>McLeansville, NC</br>Chantilly, VA</br>Pittsfield, MA</br>Scottsdale, AZ</details> | <a href="https://go.vansh.nyc/22G?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Gd Ais | Network Developer Intern 🇺🇸 | Scottsdale, AZ | <a href="https://go.vansh.nyc/1Pj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | First PREMIER Bank | Software Development Intern | Sioux Falls, SD | <a href="https://go.vansh.nyc/1Ph?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern | Indianapolis, IN | <a href="https://go.vansh.nyc/1NE?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
