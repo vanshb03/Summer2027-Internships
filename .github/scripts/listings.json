@@ -91596,5 +91596,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797458987,
+        "url": "https://go.vansh.nyc/233",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "General Dynamics Mission Systems, Inc.",
+        "title": "Cybersecurity Intern Engineer",
+        "source": "vanshb03",
+        "id": "80dcd74a-5314-483d-b154-fbb10436eede",
+        "date_posted": 1797458866,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
