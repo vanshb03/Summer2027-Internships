@@ -91047,5 +91047,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797408682,
+        "url": "https://go.vansh.nyc/22u",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sephora",
+        "title": "AI Analyst Intern, Merchandising",
+        "source": "vanshb03",
+        "id": "a5202c1d-7954-444f-a991-3190e134bb4e",
+        "date_posted": 1797268725,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797408682,
+        "url": "https://go.vansh.nyc/22v",
+        "locations": [
+            "Redwood City, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corcept Therapeutics",
+        "title": "Biostatistics Intern",
+        "source": "vanshb03",
+        "id": "d9724dac-c8e9-46b3-94b5-fe007d5a92a0",
+        "date_posted": 1797355286,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
