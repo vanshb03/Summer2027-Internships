@@ -90528,5 +90528,195 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797381397,
+        "url": "https://go.vansh.nyc/21V",
+        "locations": [
+            "Amherst, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "M&T Bank",
+        "title": "Mortgage Servicing Analytics Intern",
+        "source": "vanshb03",
+        "id": "fd34373e-4205-44e5-8372-e17a7b882259",
+        "date_posted": 1797292800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381397,
+        "url": "https://go.vansh.nyc/21W",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CACI",
+        "title": "Software Development Engineer Intern",
+        "source": "vanshb03",
+        "id": "dbf7929c-c17e-471e-9e02-435f20c12232",
+        "date_posted": 1797292800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381397,
+        "url": "https://go.vansh.nyc/21X",
+        "locations": [
+            "Fayetteville, AR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "University of Arkansas",
+        "title": "Cloud Data Integration and Infrastructure Analytics Intern",
+        "source": "vanshb03",
+        "id": "a86525e9-b1e2-4feb-ab22-2f6c4fb867fc",
+        "date_posted": 1797292800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381397,
+        "url": "https://go.vansh.nyc/21Y",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Motorola Solutions",
+        "title": "Software Developer Intern",
+        "source": "vanshb03",
+        "id": "ff36c569-7921-4c71-8da6-942c73a4c170",
+        "date_posted": 1797292800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381397,
+        "url": "https://go.vansh.nyc/21Z",
+        "locations": [
+            "King George, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CACI",
+        "title": "Application Developer Intern",
+        "source": "vanshb03",
+        "id": "846a23b7-120d-497d-abed-fde3476ee128",
+        "date_posted": 1797292800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381397,
+        "url": "https://go.vansh.nyc/220",
+        "locations": [
+            "State College, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pennsylvania State University",
+        "title": "Undergraduate Research Assistant Intern",
+        "source": "vanshb03",
+        "id": "c928230c-3fcc-4fe3-abff-d613629819c1",
+        "date_posted": 1797292800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381447,
+        "url": "https://go.vansh.nyc/221",
+        "locations": [
+            "Round Lake, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Baxter International",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "06364d1a-4a8c-4cc7-9e84-c02a09c478d8",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381447,
+        "url": "https://go.vansh.nyc/222",
+        "locations": [
+            "Palo Alto, CA",
+            "New York, NY",
+            "Bethesda, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "GEICO",
+        "title": "Software and AI Intern",
+        "source": "vanshb03",
+        "id": "393e0666-ced0-4920-8100-c8cff9c2bdaa",
+        "date_posted": 1796688000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381447,
+        "url": "https://go.vansh.nyc/223",
+        "locations": [
+            "Eden Prairie, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Viking Forest Products",
+        "title": "Business Analytics Intern, Trading Operations",
+        "source": "vanshb03",
+        "id": "28a61d98-2fc6-4f4e-8eef-70f53ef29459",
+        "date_posted": 1796773146,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381447,
+        "url": "https://go.vansh.nyc/224",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Empire State Realty Trust",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "60314b3f-21c6-4b83-a957-d483cbf89150",
+        "date_posted": 1797379044,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797381447,
+        "url": "https://go.vansh.nyc/225",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "11c99151-3811-4bea-ab0f-9526dc2e6ce3",
+        "date_posted": 1797379232,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
