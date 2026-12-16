@@ -84912,13 +84912,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796774874,
+        "date_updated": 1797401447,
         "url": "https://go.vansh.nyc/1Vw",
         "locations": [
             "Melbourne, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "L3Harris Technologies",
         "title": "Software/Cloud Engineer Intern",
         "source": "vanshb03",
@@ -90904,6 +90904,146 @@
         "source": "vanshb03",
         "id": "7cf47631-10d6-4be6-bc02-22b2c904cd10",
         "date_posted": 1797384309,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797401122,
+        "url": "https://go.vansh.nyc/22i",
+        "locations": [
+            "Kennesaw, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Novelis",
+        "title": "Analytics & Data Consumption Co-op",
+        "source": "vanshb03",
+        "id": "8fc852c3-f0ee-46f0-9ded-eb82ab77317a",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797401183,
+        "url": "https://go.vansh.nyc/22j",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Klick",
+        "title": "Associate Analyst Intern",
+        "source": "vanshb03",
+        "id": "64d16bca-2073-4034-a02a-777bcf38e776",
+        "date_posted": 1796171481,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797401368,
+        "url": "https://go.vansh.nyc/22k",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Catholic Charities Of The Archdiocese",
+        "title": "Development Analytics Intern, Fund Development",
+        "source": "vanshb03",
+        "id": "624b9447-3db1-48f5-8c3b-15379aaf6286",
+        "date_posted": 1797317811,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797401368,
+        "url": "https://go.vansh.nyc/22l",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Foot Locker",
+        "title": "iOS Mobile Engineering Intern, Technology",
+        "source": "vanshb03",
+        "id": "b76c95a3-4cda-4b43-ae66-23c3510ff258",
+        "date_posted": 1797330434,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797401368,
+        "url": "https://go.vansh.nyc/22m",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Foot Locker",
+        "title": "GenAI & Automation Intern, Technology",
+        "source": "vanshb03",
+        "id": "f0e41c35-e3a9-4e11-b458-f8996387cbe7",
+        "date_posted": 1797330434,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797401368,
+        "url": "https://go.vansh.nyc/22n",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TKFC LC",
+        "title": "BI Intern",
+        "source": "vanshb03",
+        "id": "48e75b7b-c1dd-4927-9765-2174fa44b3f6",
+        "date_posted": 1797338231,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797401368,
+        "url": "https://go.vansh.nyc/22o",
+        "locations": [
+            "Boca Raton, FL",
+            "Jupiter, FL",
+            "Miami, FL",
+            "Sunrise, FL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "CohnReznick",
+        "title": "Back-End Developer Intern",
+        "source": "vanshb03",
+        "id": "99d7fe1c-a6e7-4bb4-92c5-8ef63cb7e6da",
+        "date_posted": 1797339809,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797401368,
+        "url": "https://go.vansh.nyc/22p",
+        "locations": [
+            "Austin, TX",
+            "Dallas, TX"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "CohnReznick",
+        "title": "Front-End Developer Intern",
+        "source": "vanshb03",
+        "id": "7fa629e0-acbf-4983-aeec-b7e413d51f07",
+        "date_posted": 1797356601,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
