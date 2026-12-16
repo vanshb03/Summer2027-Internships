@@ -90718,5 +90718,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797383247,
+        "url": "https://go.vansh.nyc/226",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CoBot",
+        "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+        "source": "vanshb03",
+        "id": "b399b62f-d941-4cc7-8262-5b03f79e3302",
+        "date_posted": 1797381987,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797383247,
+        "url": "https://go.vansh.nyc/227",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CoBot",
+        "title": "SWE Intern, Autonomy - Rising Senior",
+        "source": "vanshb03",
+        "id": "24d554e0-7fdf-4f98-b875-7a9ec14c5166",
+        "date_posted": 1797381687,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797383247,
+        "url": "https://go.vansh.nyc/228",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CoBot",
+        "title": "SWE Intern, Autonomy",
+        "source": "vanshb03",
+        "id": "bc45793b-ae3e-49c5-8f78-631f31e8c96e",
+        "date_posted": 1797381507,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797383247,
+        "url": "https://go.vansh.nyc/229",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CoBot",
+        "title": "AI Research Engineer Intern",
+        "source": "vanshb03",
+        "id": "79bd05be-2dc5-4fc2-a278-d37a084e9318",
+        "date_posted": 1797382167,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
