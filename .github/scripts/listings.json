@@ -81219,13 +81219,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796314110,
+        "date_updated": 1797446435,
         "url": "https://go.vansh.nyc/1Rp",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Podium Automation",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -84207,13 +84207,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796702543,
+        "date_updated": 1797446435,
         "url": "https://go.vansh.nyc/1UL",
         "locations": [
             "Carlsbad, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ViaSat",
         "title": "Cybersecurity Software Engineer Intern",
         "source": "vanshb03",
@@ -84706,7 +84706,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796772998,
+        "date_updated": 1797446435,
         "url": "https://go.vansh.nyc/1Vj",
         "locations": [
             "San Jose, CA",
@@ -84714,7 +84714,7 @@
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ViaSat",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -91302,6 +91302,24 @@
         "source": "vanshb03",
         "id": "c1f4414a-bf6c-4f0d-a986-0d79dededdfa",
         "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797446351,
+        "url": "https://go.vansh.nyc/22J",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "2078e299-42c6-4c14-857a-186be86d0a3f",
+        "date_posted": 1797345977,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
