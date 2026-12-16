@@ -56,7 +56,11 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | General Dynamics Mission Systems, Inc. | Software Engineer Intern 🇺🇸 | Dedham, MA | <a href="https://go.vansh.nyc/21r?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Empire State Realty Trust | AI Intern | New York, NY | <a href="https://go.vansh.nyc/224?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Corcept Therapeutics | Data Science & Engineering Intern, Market Planning & Operations | Redwood City, CA | <a href="https://go.vansh.nyc/21A?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
-| CoBot | SWE Intern, Platform | Santa Clara, CA | <a href="https://go.vansh.nyc/21H?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| CoBot | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA | <a href="https://go.vansh.nyc/226?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| ↳ | SWE Intern, Autonomy - Rising Senior | Santa Clara, CA | <a href="https://go.vansh.nyc/227?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| ↳ | SWE Intern, Autonomy | Santa Clara, CA | <a href="https://go.vansh.nyc/228?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| ↳ | AI Research Engineer Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/229?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| ↳ | SWE Intern, Platform | Santa Clara, CA | <a href="https://go.vansh.nyc/21H?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Businessolver | Software Engineer Intern | Remote</br>United States | <a href="https://go.vansh.nyc/21z?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | ATSG | Enterprise Data Analytics Intern, ATG | Wilmington, OH | <a href="https://go.vansh.nyc/21s?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Amazon | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/225?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
