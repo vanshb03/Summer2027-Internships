@@ -82107,13 +82107,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796416827,
+        "date_updated": 1797432226,
         "url": "https://go.vansh.nyc/1So",
         "locations": [
             "Tampa, FL"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "University of South Florida",
         "title": "IAE Software Engineering Intern",
         "source": "vanshb03",
@@ -87433,13 +87433,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797028772,
+        "date_updated": 1797432226,
         "url": "https://go.vansh.nyc/1Yt",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "SAIC",
         "title": "SOC AI Cybersecurity Intern",
         "source": "vanshb03",
