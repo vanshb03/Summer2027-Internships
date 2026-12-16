@@ -91323,5 +91323,108 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797449719,
+        "url": "https://go.vansh.nyc/22K",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Plains",
+        "title": "Cybersecurity and Risk Intern",
+        "source": "vanshb03",
+        "id": "3c5ed78f-7505-4cf6-a5c8-35e4e0a9c2a1",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797449804,
+        "url": "https://go.vansh.nyc/22L",
+        "locations": [
+            "Toronto, Canada",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Superhuman",
+        "title": "Machine Learning Research Intern",
+        "source": "vanshb03",
+        "id": "0c669868-c09f-4a9a-aabc-d89855637875",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797449804,
+        "url": "https://go.vansh.nyc/22M",
+        "locations": [
+            "Wilmington, DE"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amtrak",
+        "title": "System Engineer Intern",
+        "source": "vanshb03",
+        "id": "5eb74ea3-2d43-4971-b200-70a6cbbfb313",
+        "date_posted": 1797448444,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797449987,
+        "url": "https://go.vansh.nyc/22N",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Church of Jesus Christ of Latter-day Saints",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "c4702995-3362-4ae2-8eac-71f250f88369",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797449987,
+        "url": "https://go.vansh.nyc/22O",
+        "locations": [
+            "Los Angeles, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Wonderful Company",
+        "title": "CSR Intern, Health and Wellness Data and Analytics",
+        "source": "vanshb03",
+        "id": "4284fbcc-3a6b-42b0-abe8-c8cd603fa4ec",
+        "date_posted": 1797445586,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797449987,
+        "url": "https://go.vansh.nyc/22P",
+        "locations": [
+            "Campbell, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Barracuda Networks",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "39503af7-4182-4d27-acb6-e0fbb124d57c",
+        "date_posted": 1797449877,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
