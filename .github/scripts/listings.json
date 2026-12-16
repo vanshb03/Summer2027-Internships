@@ -50314,13 +50314,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793844547,
+        "date_updated": 1797448207,
         "url": "https://go.vansh.nyc/1hn",
         "locations": [
             "Santa Rosa, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Keysight Technologies",
         "title": "R&D DSP/FPGA Design Automation Intern",
         "source": "vanshb03",
