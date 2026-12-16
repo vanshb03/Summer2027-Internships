@@ -86695,13 +86695,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796958653,
+        "date_updated": 1797437497,
         "url": "https://go.vansh.nyc/1XE",
         "locations": [
             "Carlsbad, CA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "ViaSat",
         "title": "System Test Automation Engineer Intern",
         "source": "vanshb03",
@@ -91163,6 +91163,40 @@
         "source": "vanshb03",
         "id": "124bf303-07a0-4811-8374-2954eaee53bd",
         "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797437175,
+        "url": "https://go.vansh.nyc/22B",
+        "locations": [
+            "Mississauga, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "AI Engineering Intern",
+        "source": "vanshb03",
+        "id": "cd1fc64a-3fa2-4c01-ba47-7ae353d291a4",
+        "date_posted": 1797435149,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797437426,
+        "url": "https://go.vansh.nyc/22C",
+        "locations": [
+            "Two Buttes, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "0a8f9be1-1ebd-4f3e-8f53-2a2f789bf2ca",
+        "date_posted": 1797345732,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
