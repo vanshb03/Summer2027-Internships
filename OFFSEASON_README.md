@@ -382,7 +382,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Hitachi | AI Intern, Supply Chain | Toronto, ON, Canada | <a href="https://go.vansh.nyc/d0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | FanDuel | Product Co-op | Toronto, ON, Canada | <a href="https://go.vansh.nyc/bf?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
 | Ciena | Software Engineer Intern, Security | Atlanta, GA | <a href="https://go.vansh.nyc/cp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 19 |
-| Rivian | Software Engineering Co-op, Product Lifecycle Management | Palo Alto, CA | <a href="https://go.vansh.nyc/RE?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | MDA | Software Engineering Intern | Brampton, Canada | <a href="https://go.vansh.nyc/Rk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | ↳ | Engineering Intern, DevOps | Montreal, Canada | <a href="https://go.vansh.nyc/Rl?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
 | ↳ | Engineering Intern, Python Test Data Processing | Montreal, Canada | <a href="https://go.vansh.nyc/Rm?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 18 |
@@ -753,7 +752,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Amazon.com Services LLC | Hardware Development Engineer Intern | Bellevue, WA | 🔒 | Oct 19 |
 | ABB | Integrated Motor Drive Software Co-op | Greenville, SC | 🔒 | Oct 19 |
 | TMX Group | DevOps Intern | Montreal, Canada | 🔒 | Oct 18 |
-| Rivian | Software Engineering Co-op, Product Development Portal | Palo Alto, CA | 🔒 | Oct 18 |
+| Rivian | Software Engineering Co-op, Product Lifecycle Management | Palo Alto, CA | 🔒 | Oct 18 |
+| ↳ | Software Engineering Co-op, Product Development Portal | Palo Alto, CA | 🔒 | Oct 18 |
 | ↳ | Software Engineering Co-op, Embedded Software | Palo Alto, CA | 🔒 | Oct 18 |
 | ↳ | Software Engineering Co-op, Enterprise Applications | Normal, IL | 🔒 | Oct 18 |
 | ↳ | Software Engineering Co-op, Design Automation | Palo Alto, CA | 🔒 | Oct 18 |
