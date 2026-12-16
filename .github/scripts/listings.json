@@ -11374,13 +11374,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792370268,
+        "date_updated": 1797457256,
         "url": "https://go.vansh.nyc/aS",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Keysight Technologies",
         "title": "R&D Software Engineer Intern",
         "source": "vanshb03",
@@ -86970,7 +86970,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796987450,
+        "date_updated": 1797457256,
         "url": "https://go.vansh.nyc/1Y0",
         "locations": [
             "Remote",
@@ -86978,7 +86978,7 @@
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "VITALL",
         "title": "Software QA Intern",
         "source": "vanshb03",
@@ -91525,6 +91525,74 @@
         "source": "vanshb03",
         "id": "5e0139cc-f319-4167-8483-f2d894dbf529",
         "date_posted": 1797453405,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797457044,
+        "url": "https://go.vansh.nyc/22Z",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Anduril",
+        "title": "Software Engineer Intern, Connected Warfare",
+        "source": "vanshb03",
+        "id": "bc58fe9f-6522-48f1-8386-c578a4212686",
+        "date_posted": 1797455904,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797457044,
+        "url": "https://go.vansh.nyc/230",
+        "locations": [
+            "Harrison, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Red Bull",
+        "title": "Data Analytics & CRM Intern",
+        "source": "vanshb03",
+        "id": "5b99b547-2633-4b19-8541-a129f8a5fbff",
+        "date_posted": 1797455904,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797457176,
+        "url": "https://go.vansh.nyc/231",
+        "locations": [
+            "Ashburn, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Institute for Building Technology and Safety",
+        "title": "AI Customer Contact Testing Intern",
+        "source": "vanshb03",
+        "id": "a7508a50-5d2b-407c-9613-944c3650d778",
+        "date_posted": 1797245411,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797457176,
+        "url": "https://go.vansh.nyc/232",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Microsoft",
+        "title": "Security Research Intern, SPEAR Team",
+        "source": "vanshb03",
+        "id": "f43a258e-d63d-4baa-aad9-891b6aee157b",
+        "date_posted": 1797454840,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
