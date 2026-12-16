@@ -91288,5 +91288,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797444328,
+        "url": "https://go.vansh.nyc/22I",
+        "locations": [
+            "Beavercreek, OH"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Riverside Research",
+        "title": "Cyber Scientist Intern",
+        "source": "vanshb03",
+        "id": "c1f4414a-bf6c-4f0d-a986-0d79dededdfa",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
