@@ -31150,13 +31150,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793031368,
+        "date_updated": 1797410028,
         "url": "https://go.vansh.nyc/RE",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineering Co-op, Product Lifecycle Management",
         "source": "vanshb03",
@@ -80105,13 +80105,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1796285137,
+        "date_updated": 1797410028,
         "url": "https://go.vansh.nyc/1Qj",
         "locations": [
             "Allentown, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "PPL",
         "title": "Information Technology Intern",
         "source": "vanshb03",
@@ -87860,13 +87860,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797124213,
+        "date_updated": 1797410028,
         "url": "https://go.vansh.nyc/1YY",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "DocuSign",
         "title": "Product Manager Intern, Innovation",
         "source": "vanshb03",
@@ -90960,13 +90960,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797401368,
+        "date_updated": 1797410028,
         "url": "https://go.vansh.nyc/22l",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Foot Locker",
         "title": "iOS Mobile Engineering Intern, Technology",
         "source": "vanshb03",
@@ -90977,13 +90977,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797401368,
+        "date_updated": 1797410028,
         "url": "https://go.vansh.nyc/22m",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Foot Locker",
         "title": "GenAI & Automation Intern, Technology",
         "source": "vanshb03",
