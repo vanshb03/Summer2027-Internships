@@ -91251,5 +91251,25 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797440766,
+        "url": "https://go.vansh.nyc/22G",
+        "locations": [
+            "McLeansville, NC",
+            "Chantilly, VA",
+            "Pittsfield, MA",
+            "Scottsdale, AZ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "General Dynamics Mission Systems",
+        "title": "Enterprise Software Asset Management Data Quality Intern",
+        "source": "vanshb03",
+        "id": "3fdb0a87-fa62-4f57-bb0b-0291e6f98205",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
