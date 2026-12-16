@@ -91081,5 +91081,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797412142,
+        "url": "https://go.vansh.nyc/22w",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Smartsheet Job Ads",
+        "title": "Revenue Operations Analytics Intern",
+        "source": "vanshb03",
+        "id": "5674a273-c7d2-4343-b707-c12c54527c2a",
+        "date_posted": 1797286323,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
