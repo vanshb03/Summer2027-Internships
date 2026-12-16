@@ -227,7 +227,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Siemens | Software & Quality Assurance Intern, EBS 🛂 | Huntsville, AL | <a href="https://go.vansh.nyc/1Z7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Seagate Technology | Software Engineering Intern, Edge Engineering Client Software | Fremont, CA | <a href="https://go.vansh.nyc/1Xy?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Salesforce | DevOps Engineer Intern, Security & Government 🇺🇸 | San Francisco, CA</br>Bellevue, WA | <a href="https://go.vansh.nyc/1X0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| SAIC | SOC AI Cybersecurity Intern | United States | <a href="https://go.vansh.nyc/1Yt?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Rescale | Software Engineer Intern, Agent Platform | Remote</br>United States | <a href="https://go.vansh.nyc/1Yq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Port Authority NY NJ | Regional Planning Intern | New York, NY | <a href="https://go.vansh.nyc/1WX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Philadelphia Gas Works | Data Science Intern, Engineering Services | Philadelphia, PA | <a href="https://go.vansh.nyc/1YI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
@@ -2446,6 +2445,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | DocuSign | Product Manager Intern, Innovation 🛂 | San Francisco, CA | 🔒 | Dec 11 |
 | Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, Canada | 🔒 | Dec 11 |
 | ↳ | Electrical Design and Embedded Software Intern | Boucherville, Canada | 🔒 | Dec 11 |
+| SAIC | SOC AI Cybersecurity Intern | United States | 🔒 | Dec 10 |
 | Planet | Software Engineer Intern, Enterprise AI | San Francisco, CA | 🔒 | Dec 10 |
 | PACCAR Technical Center | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA | 🔒 | Dec 10 |
 | ClearEdge | Software Engineer Intern, Artificial Intelligence/Machine Learning | Annapolis Junction, MD | 🔒 | Dec 10 |
