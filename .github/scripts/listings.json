@@ -89828,7 +89828,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797311163,
+        "date_updated": 1797468039,
         "url": "https://go.vansh.nyc/214",
         "locations": [
             "Madison, WI",
@@ -89836,7 +89836,7 @@
             "Louisville, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Infleqtion",
         "title": "Embedded Systems Intern, Time-Sensitive Networks",
         "source": "vanshb03",
@@ -89881,13 +89881,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797314751,
+        "date_updated": 1797468039,
         "url": "https://go.vansh.nyc/217",
         "locations": [
             "Boulder, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Infleqtion",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -89898,13 +89898,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797314751,
+        "date_updated": 1797468039,
         "url": "https://go.vansh.nyc/218",
         "locations": [
             "Madison, WI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Infleqtion",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -91815,6 +91815,130 @@
         "source": "vanshb03",
         "id": "e3c6ee47-6a9c-4917-abea-02000310d27e",
         "date_posted": 1797464202,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797467702,
+        "url": "https://go.vansh.nyc/23h",
+        "locations": [
+            "Seattle, WA",
+            "Houston, TX",
+            "Lakewood, CO",
+            "Raleigh, NC",
+            "Chicago, IL",
+            "Phoenix, AZ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TRC Companies",
+        "title": "GIS Intern",
+        "source": "vanshb03",
+        "id": "b590de46-bc56-4b41-a816-aee577f3ea79",
+        "date_posted": 1794420780,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797467702,
+        "url": "https://go.vansh.nyc/23i",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Veradigm",
+        "title": "Client Success Analytics Intern",
+        "source": "vanshb03",
+        "id": "ebf60770-83fd-4ea7-848a-f727ee2c16e1",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1797467763,
+        "url": "https://go.vansh.nyc/23j",
+        "locations": [
+            "Peoria, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RLI",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "a8d8e384-60de-4d79-a370-4732a2d59a5b",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797467763,
+        "url": "https://go.vansh.nyc/23k",
+        "locations": [
+            "Newark, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Panasonic Holdings",
+        "title": "Data Analytics and AI Intern, Cloud Applications",
+        "source": "vanshb03",
+        "id": "0b9dd4b0-8609-4d1f-a312-2239e24de9c0",
+        "date_posted": 1797463380,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797467763,
+        "url": "https://go.vansh.nyc/23l",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Data Analytics & Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "b3a6b7fb-31e2-4865-b05f-e4ebc65df8ad",
+        "date_posted": 1797463672,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797467763,
+        "url": "https://go.vansh.nyc/23m",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Strategic Analysis & Forecasting Intern",
+        "source": "vanshb03",
+        "id": "3fc1b99f-bc23-44d4-89a5-e653e16390bb",
+        "date_posted": 1797463673,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797467763,
+        "url": "https://go.vansh.nyc/23n",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "S&D Design Intern, Computational Geometry",
+        "source": "vanshb03",
+        "id": "7c5ace05-8732-4cc3-bab7-07d38fae1562",
+        "date_posted": 1797465129,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
