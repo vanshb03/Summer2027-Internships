@@ -92487,5 +92487,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797547272,
+        "url": "https://go.vansh.nyc/241",
+        "locations": [
+            "Hayden, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Takeda",
+        "title": "Quality Systems & Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "7ba6f5fd-ce63-4c8d-b2f9-9e9a0fc4092b",
+        "date_posted": 1797445450,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797547272,
+        "url": "https://go.vansh.nyc/242",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Koch",
+        "title": "Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "41edca05-21e4-4cdb-8ef0-4f888dd685fd",
+        "date_posted": 1797446961,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
