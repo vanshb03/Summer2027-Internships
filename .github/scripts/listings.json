@@ -92385,5 +92385,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797539702,
+        "url": "https://go.vansh.nyc/23S",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intel",
+        "title": "High Speed SerDes Logic Design Intern",
+        "source": "vanshb03",
+        "id": "17ed2f8a-9dab-4daf-a04b-6cfd8cb1ad13",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797539702,
+        "url": "https://go.vansh.nyc/23T",
+        "locations": [
+            "Ottawa, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TechInsights",
+        "title": "Junior Data Analyst Co-op",
+        "source": "vanshb03",
+        "id": "1847ab28-114d-4b0d-810a-af87f09ba8bc",
+        "date_posted": 1797534902,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797539810,
+        "url": "https://go.vansh.nyc/23U",
+        "locations": [
+            "McKinney, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Paccar",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "b5d5780b-9a8d-4c13-a068-61042e6a3746",
+        "date_posted": 1797537445,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
