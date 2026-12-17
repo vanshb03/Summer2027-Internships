@@ -18902,13 +18902,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792812489,
+        "date_updated": 1797545791,
         "url": "https://go.vansh.nyc/hT",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Figure AI",
         "title": "Developer Productivity Intern",
         "source": "vanshb03",
@@ -32219,14 +32219,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793048768,
+        "date_updated": 1797545791,
         "url": "https://go.vansh.nyc/T3",
         "locations": [
             "Cambridge, MA",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lila Sciences",
         "title": "Agentic Simulations for Materials Science Co-op",
         "source": "vanshb03",
@@ -92467,6 +92467,23 @@
         "source": "vanshb03",
         "id": "63ff2b82-8a1f-4933-a867-5292510aa6b9",
         "date_posted": 1797540904,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797545254,
+        "url": "https://go.vansh.nyc/23Z",
+        "locations": [
+            "Charlotte, NC"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Honeywell",
+        "title": "Cybersecurity Data Engineering & AI/Analytics Intern",
+        "source": "vanshb03",
+        "id": "ca44a2bf-ea3b-42fd-b55f-d631207fc48d",
+        "date_posted": 1797466054,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
