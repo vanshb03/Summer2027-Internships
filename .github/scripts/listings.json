@@ -90461,14 +90461,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797379610,
+        "date_updated": 1797526037,
         "url": "https://go.vansh.nyc/21Q",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Sparksoft",
         "title": "Business/Data Analyst Intern",
         "source": "vanshb03",
@@ -92130,5 +92130,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1797525396,
+        "url": "https://go.vansh.nyc/23A",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Clarius Mobile Health",
+        "title": "Software Development Co-op",
+        "source": "vanshb03",
+        "id": "22851d8d-e340-4d65-8054-625aa93d6e79",
+        "date_posted": 1797519878,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797525743,
+        "url": "https://go.vansh.nyc/23B",
+        "locations": [
+            "Little Canada, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Clear Lakes Dental Franchise",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "76a42f15-f37e-4f24-845b-8ac0a1fca690",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
