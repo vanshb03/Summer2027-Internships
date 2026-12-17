@@ -24617,14 +24617,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1797538638,
         "url": "https://go.vansh.nyc/In",
         "locations": [
             "Round Rock, TX",
             "Hopkinton, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Dell Technologies",
         "title": "Hardware Engineering Intern, Infrastructure Solutions Group",
         "source": "vanshb03",
@@ -83692,13 +83692,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796681307,
+        "date_updated": 1797538638,
         "url": "https://go.vansh.nyc/1Ue",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartsheet",
         "title": "Software Engineering Intern, Table Team",
         "source": "vanshb03",
