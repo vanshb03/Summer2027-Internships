@@ -92181,5 +92181,141 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797529011,
+        "url": "https://go.vansh.nyc/23E",
+        "locations": [
+            "McKinney, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Paccar",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "3e05e549-7a06-4996-8d70-3363823e6306",
+        "date_posted": 1797527780,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797529322,
+        "url": "https://go.vansh.nyc/23F",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "JEA",
+        "title": "Information Security Intern",
+        "source": "vanshb03",
+        "id": "e69ff12c-9bc6-45d0-b43b-a9234fcca497",
+        "date_posted": 1797406189,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797529322,
+        "url": "https://go.vansh.nyc/23G",
+        "locations": [
+            "Philadelphia, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Independence Blue Cross",
+        "title": "Sales Analytics & Reporting Analyst Co-op",
+        "source": "vanshb03",
+        "id": "e4bdca46-85d8-489f-89e4-440245baa09f",
+        "date_posted": 1797421051,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797529322,
+        "url": "https://go.vansh.nyc/23H",
+        "locations": [
+            "Philadelphia, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Matrix Absence Management",
+        "title": "Software Engineering Co-op",
+        "source": "vanshb03",
+        "id": "d1f9a9c5-5f4b-4d1e-a425-03145aff8d5c",
+        "date_posted": 1797423328,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797529322,
+        "url": "https://go.vansh.nyc/23I",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Dallas Mavericks",
+        "title": "Business Analytics Intern",
+        "source": "vanshb03",
+        "id": "d55dfe84-c88e-489f-af58-c1c6dfcc2e23",
+        "date_posted": 1797434956,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797529322,
+        "url": "https://go.vansh.nyc/23J",
+        "locations": [
+            "Cary, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chiesi Farmaceutici",
+        "title": "AI Analyst Intern",
+        "source": "vanshb03",
+        "id": "3d359ba2-e761-4943-9034-9c0043bc6158",
+        "date_posted": 1797443480,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797529322,
+        "url": "https://go.vansh.nyc/23K",
+        "locations": [
+            "Carol Stream, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Antunes",
+        "title": "Firmware Engineering Intern",
+        "source": "vanshb03",
+        "id": "9ca0ffb7-8866-4fbd-a30f-be2a0c60e5e1",
+        "date_posted": 1797456037,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797529322,
+        "url": "https://go.vansh.nyc/23L",
+        "locations": [
+            "Omaha, NE"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Taleo Social Sourcing",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "d2a92187-4b88-4290-a8b4-606b93f7b12b",
+        "date_posted": 1797458547,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
