@@ -91942,5 +91942,57 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797469567,
+        "url": "https://go.vansh.nyc/23o",
+        "locations": [
+            "Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mackenzie Investments",
+        "title": "AI Program Intern",
+        "source": "vanshb03",
+        "id": "08d73baf-984e-463a-8f8c-2430cdca4c82",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797469567,
+        "url": "https://go.vansh.nyc/23p",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "University of Phoenix",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "e0307a0d-cc60-4b73-8815-9abb3eabf02f",
+        "date_posted": 1797465825,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797469584,
+        "url": "https://go.vansh.nyc/23q",
+        "locations": [
+            "Jacksonville, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tapestry",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "6a1adca2-bbf8-4d32-8b72-87cf63ebee1b",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
