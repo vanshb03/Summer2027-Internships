@@ -50,7 +50,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | <a href="https://go.vansh.nyc/23P?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Planet | Geometric Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/23O?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | ↳ | Radiometry Software Engineering Intern, Calibration & Validation | San Francisco, CA | <a href="https://go.vansh.nyc/23M?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
-| Paccar | Data Analyst Intern | McKinney, TX | <a href="https://go.vansh.nyc/23E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Paccar | Software Development Intern | McKinney, TX | <a href="https://go.vansh.nyc/23U?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| ↳ | Data Analyst Intern | McKinney, TX | <a href="https://go.vansh.nyc/23E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Monolithic Power Systems, Inc. | iOS / iPadOS Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/23N?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Clario | Software Engineer Intern | Menlo Park, CA | <a href="https://go.vansh.nyc/23x?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | University of Phoenix | Data Engineer Intern | Remote</br>United States | <a href="https://go.vansh.nyc/23p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
@@ -71,6 +72,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Panasonic Holdings | Data Analytics and AI Intern, Cloud Applications | Newark, NJ | <a href="https://go.vansh.nyc/23k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Nightwing | Software Developer Co-op 🇺🇸 | Huntsville, AL | <a href="https://go.vansh.nyc/22H?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Microsoft | Security Research Intern, SPEAR Team | Redmond, WA | <a href="https://go.vansh.nyc/232?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
+| Intel | High Speed SerDes Logic Design Intern | Toronto, Canada | <a href="https://go.vansh.nyc/23S?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Handshake | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/23r?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | General Dynamics Mission Systems, Inc. | Cybersecurity Intern Engineer 🇺🇸 | Huntsville, AL | <a href="https://go.vansh.nyc/233?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Figure AI | Embedded Software Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/23e?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
