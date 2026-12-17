@@ -61,6 +61,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | The Wonderful Company | CSR Intern, Health and Wellness Data and Analytics | Los Angeles, CA | <a href="https://go.vansh.nyc/22O?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | TerraPower | AI Developer Intern | Bellevue, WA | <a href="https://go.vansh.nyc/22Y?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Taleo Social Sourcing | Software Development Intern | Omaha, NE | <a href="https://go.vansh.nyc/23L?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
+| Takeda | Quality Systems & Data Analytics Intern | Hayden, MA | <a href="https://go.vansh.nyc/241?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Synopsys | S&D Design Intern, Computational Geometry | Boulder, CO | <a href="https://go.vansh.nyc/23n?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | ↳ | AI Engineering Intern | Mississauga, Canada | <a href="https://go.vansh.nyc/22B?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Smartsheet | Software Engineer Intern, Create, Onboarding & Learning Team | Bellevue, WA | <a href="https://go.vansh.nyc/23s?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
@@ -74,6 +75,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Panasonic Holdings | Data Analytics and AI Intern, Cloud Applications | Newark, NJ | <a href="https://go.vansh.nyc/23k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Nightwing | Software Developer Co-op 🇺🇸 | Huntsville, AL | <a href="https://go.vansh.nyc/22H?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Microsoft | Security Research Intern, SPEAR Team | Redmond, WA | <a href="https://go.vansh.nyc/232?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
+| Koch | Data Engineering Intern | United States | <a href="https://go.vansh.nyc/242?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Intel | High Speed SerDes Logic Design Intern | Toronto, Canada | <a href="https://go.vansh.nyc/23S?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Honeywell | Cybersecurity Data Engineering & AI/Analytics Intern 🇺🇸 | Charlotte, NC | <a href="https://go.vansh.nyc/23Z?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Handshake | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/23r?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
