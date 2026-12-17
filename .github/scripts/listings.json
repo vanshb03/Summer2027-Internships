@@ -52077,13 +52077,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793918323,
+        "date_updated": 1797551252,
         "url": "https://go.vansh.nyc/1jp",
         "locations": [
             "Olathe, KS"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "IT DevOps Administrator Intern",
         "source": "vanshb03",
@@ -55559,13 +55559,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794200789,
+        "date_updated": 1797551252,
         "url": "https://go.vansh.nyc/1nr",
         "locations": [
             "Brea, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -70460,13 +70460,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795217744,
+        "date_updated": 1797551252,
         "url": "https://go.vansh.nyc/1Fa",
         "locations": [
             "Yarmouth, ME"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineer Intern, Web/Mobile",
         "source": "vanshb03",
@@ -71917,13 +71917,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795455335,
+        "date_updated": 1797551252,
         "url": "https://go.vansh.nyc/1GZ",
         "locations": [
             "Louisville, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -71934,13 +71934,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795455335,
+        "date_updated": 1797551252,
         "url": "https://go.vansh.nyc/1H0",
         "locations": [
             "Middlebury, CT"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineer Intern, Aviation Web Development",
         "source": "vanshb03",
@@ -76542,13 +76542,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796062330,
+        "date_updated": 1797551252,
         "url": "https://go.vansh.nyc/1Mo",
         "locations": [
             "Portland, OR"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Embedded Software Engineer Intern, Audio Products",
         "source": "vanshb03",
@@ -79348,13 +79348,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1796251115,
+        "date_updated": 1797551252,
         "url": "https://go.vansh.nyc/1Pt",
         "locations": [
             "Olathe, KS"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin International",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -92518,6 +92518,23 @@
         "source": "vanshb03",
         "id": "41edca05-21e4-4cdb-8ef0-4f888dd685fd",
         "date_posted": 1797446961,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797550539,
+        "url": "https://go.vansh.nyc/243",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rocket Companies",
+        "title": "Marketing Application Developer Intern",
+        "source": "vanshb03",
+        "id": "7f989744-eeef-4e50-ab1a-fdfedb1173fe",
+        "date_posted": 1797465600,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
