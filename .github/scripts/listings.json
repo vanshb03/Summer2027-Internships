@@ -92062,5 +92062,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797494755,
+        "url": "https://go.vansh.nyc/23w",
+        "locations": [
+            "Morrisville, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NetApp",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "fedc497e-546c-4231-8d43-7249ca6a655f",
+        "date_posted": 1794610968,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797494939,
+        "url": "https://go.vansh.nyc/23x",
+        "locations": [
+            "Menlo Park, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Clario",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "6e8c8253-2b21-4971-8cad-fc5e84af6f1c",
+        "date_posted": 1797494820,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
