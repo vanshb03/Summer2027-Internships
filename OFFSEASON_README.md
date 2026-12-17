@@ -99,6 +99,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | TMEIC Corporation Americas | Applications, AI and Machine Learning Intern | Roanoke, VA | <a href="https://go.vansh.nyc/1Pr?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | SK hynix memory solutions America Inc. | ECC Design Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/1PL?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Acceldata | Software Engineering Co-op | Kitchener, Canada | <a href="https://go.vansh.nyc/1PS?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
+| Veradigm | Client Success Analytics Intern | Raleigh, NC | <a href="https://go.vansh.nyc/23i?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Peripheral | ML Engineering Intern, Infrastructure | Toronto, Canada | <a href="https://go.vansh.nyc/1P4?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | ML Engineering Intern, Reconstruction | Toronto, Canada | <a href="https://go.vansh.nyc/1P5?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | ↳ | ML Engineering Intern, Motion Capture | Toronto, Canada | <a href="https://go.vansh.nyc/1P6?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
