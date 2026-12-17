@@ -66774,13 +66774,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794870451,
+        "date_updated": 1797542707,
         "url": "https://go.vansh.nyc/1Aw",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Schonfeld",
         "title": "Platform Engineering Intern",
         "source": "vanshb03",
@@ -92433,6 +92433,40 @@
         "source": "vanshb03",
         "id": "b5d5780b-9a8d-4c13-a068-61042e6a3746",
         "date_posted": 1797537445,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797542104,
+        "url": "https://go.vansh.nyc/23W",
+        "locations": [
+            "Greenwich, CT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Schonfeld",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "5ced08e8-ae2b-4f27-8008-44fbb38c7067",
+        "date_posted": 1797540904,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797542104,
+        "url": "https://go.vansh.nyc/23X",
+        "locations": [
+            "Greenwich, CT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Schonfeld",
+        "title": "Quantitative Research Intern",
+        "source": "vanshb03",
+        "id": "63ff2b82-8a1f-4933-a867-5292510aa6b9",
+        "date_posted": 1797540904,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
