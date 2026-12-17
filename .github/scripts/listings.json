@@ -92317,5 +92317,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797532660,
+        "url": "https://go.vansh.nyc/23M",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Planet",
+        "title": "Radiometry Software Engineering Intern, Calibration & Validation",
+        "source": "vanshb03",
+        "id": "8a736c0c-a290-4c38-94e7-9095464c51b3",
+        "date_posted": 1797530620,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797532660,
+        "url": "https://go.vansh.nyc/23N",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Monolithic Power Systems, Inc.",
+        "title": "iOS / iPadOS Engineering Intern",
+        "source": "vanshb03",
+        "id": "516e834e-e834-402f-8788-57e6171b4e6d",
+        "date_posted": 1797531700,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
