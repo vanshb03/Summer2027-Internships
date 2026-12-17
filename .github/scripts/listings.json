@@ -91994,5 +91994,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797473225,
+        "url": "https://go.vansh.nyc/23r",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Handshake",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "ffae2440-a7d3-421f-b713-c5b4cb4a35ad",
+        "date_posted": 1797469625,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
