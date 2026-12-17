@@ -90824,13 +90824,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797390594,
+        "date_updated": 1797487773,
         "url": "https://go.vansh.nyc/22c",
         "locations": [
             "Mansfield, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mouser",
         "title": "Software Development Engineer Intern",
         "source": "vanshb03",
@@ -90841,13 +90841,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797390594,
+        "date_updated": 1797487773,
         "url": "https://go.vansh.nyc/22d",
         "locations": [
             "Mansfield, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mouser",
         "title": "Systems Engineer Intern",
         "source": "vanshb03",
@@ -90858,13 +90858,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797390594,
+        "date_updated": 1797487773,
         "url": "https://go.vansh.nyc/22e",
         "locations": [
             "Mansfield, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mouser",
         "title": "Artificial Intelligence Development Intern",
         "source": "vanshb03",
