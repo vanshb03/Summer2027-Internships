@@ -6484,13 +6484,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1785853295,
+        "date_updated": 1797505822,
         "url": "https://go.vansh.nyc/6i",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TikTok",
         "title": "Backend Software Engineer Intern, Social Friending",
         "source": "vanshb03",
