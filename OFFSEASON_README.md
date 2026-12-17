@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Vertiv | AI Intern | Huntsville, AL | <a href="https://go.vansh.nyc/23z?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Winklevoss Capital | Software Engineering Intern | New York, NY | <a href="https://go.vansh.nyc/22z?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | TKFC LC | BI Intern | St. Louis, MO | <a href="https://go.vansh.nyc/22n?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Novelis | Analytics & Data Consumption Co-op | Kennesaw, GA | <a href="https://go.vansh.nyc/22i?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
