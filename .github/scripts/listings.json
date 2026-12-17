@@ -69000,13 +69000,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795124967,
+        "date_updated": 1797518391,
         "url": "https://go.vansh.nyc/1Dn",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lutron",
         "title": "Data Science and Machine Learning Intern",
         "source": "vanshb03",
@@ -86406,13 +86406,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796947788,
+        "date_updated": 1797518391,
         "url": "https://go.vansh.nyc/1Xm",
         "locations": [
             "Mansfield, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mouser",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
