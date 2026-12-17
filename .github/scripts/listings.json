@@ -63860,13 +63860,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794512365,
+        "date_updated": 1797514788,
         "url": "https://go.vansh.nyc/1xc",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CarGurus",
         "title": "Data Analytics Engineer Intern",
         "source": "vanshb03",
@@ -91445,13 +91445,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797451763,
+        "date_updated": 1797514788,
         "url": "https://go.vansh.nyc/22T",
         "locations": [
             "Duluth, GA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Renesas Electronics",
         "title": "Design Verification Intern",
         "source": "vanshb03",
