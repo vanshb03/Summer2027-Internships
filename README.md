@@ -2372,7 +2372,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Software Engineer Intern, Creative Intelligence and Brand Innovation | San Jose, CA | <a href="https://go.vansh.nyc/6q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 04 |
 | ↳ | Software Engineer Intern, Data Arch - E-commerce | Seattle, WA | <a href="https://go.vansh.nyc/6n?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 04 |
 | ↳ | Frontend Engineer Intern, TikTok-Open Platform | San Jose, CA | <a href="https://go.vansh.nyc/6k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 04 |
-| ↳ | Backend Software Engineer Intern, Social Friending | San Jose, CA | <a href="https://go.vansh.nyc/6i?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 04 |
 | ↳ | Software Engineer Intern, Global CRM | San Jose, CA | <a href="https://go.vansh.nyc/6a?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 04 |
 | ↳ | Software Engineer Intern, Ads Interface | San Jose, CA | <a href="https://go.vansh.nyc/68?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 04 |
 | ↳ | Backend Software Engineer Intern, Global E-Commerce | Seattle, WA | <a href="https://go.vansh.nyc/67?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 04 |
@@ -4165,7 +4164,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Chicago Trading Company | Quant Trading Intern | Chicago, IL | 🔒 | Aug 06 |
 | ByteDance | AI Network Automation Engineer Intern, Global Physical Network Infra | San Jose, CA | 🔒 | Aug 06 |
 | Roblox | Software Engineer Intern 🇺🇸 | San Mateo, CA | 🔒 | Aug 05 |
-| TikTok | Frontend Software Engineer Intern, Ads Measurement Signal and Privacy | San Jose, CA | 🔒 | Aug 04 |
+| TikTok | Backend Software Engineer Intern, Social Friending | San Jose, CA | 🔒 | Aug 04 |
+| ↳ | Frontend Software Engineer Intern, Ads Measurement Signal and Privacy | San Jose, CA | 🔒 | Aug 04 |
 | ↳ | Backend Software Engineer Intern, Product Infrastructure | San Jose, CA | 🔒 | Aug 04 |
 | ↳ | Software Engineer Intern, Growth Innovation | San Jose, CA | 🔒 | Aug 04 |
 | ↳ | Software Engineer Intern, TikTok-Social-Friending | San Jose, CA | 🔒 | Aug 04 |
