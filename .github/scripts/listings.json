@@ -19922,13 +19922,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793013503,
+        "date_updated": 1797466253,
         "url": "https://go.vansh.nyc/Cq",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Figure",
         "title": "Embedded Software Engineer Intern, Platform",
         "source": "vanshb03",
@@ -91678,6 +91678,143 @@
         "source": "vanshb03",
         "id": "ce3e8848-58ff-4ee9-940f-96207b201e15",
         "date_posted": 1797464248,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797465993,
+        "url": "https://go.vansh.nyc/239",
+        "locations": [
+            "San Rafael, CA",
+            "Berkeley, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Woolpert",
+        "title": "Aviation Modeling & Simulation Intern",
+        "source": "vanshb03",
+        "id": "7f522349-082e-450e-9470-7c8f5c7120dc",
+        "date_posted": 1794429825,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797465993,
+        "url": "https://go.vansh.nyc/23a",
+        "locations": [
+            "Watsonville, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Granite Construction",
+        "title": "People Analytics Intern, Data Engineering",
+        "source": "vanshb03",
+        "id": "315619cb-a362-41ff-9cf4-f075a08ca443",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797465993,
+        "url": "https://go.vansh.nyc/23b",
+        "locations": [
+            "Winston-Salem, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lowes Foods Grocery Stores",
+        "title": "Data Analytics Intern, Merchandising, Trend Development",
+        "source": "vanshb03",
+        "id": "a9764800-9d7e-4759-bd1d-a04fecfbc0ea",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797465993,
+        "url": "https://go.vansh.nyc/23c",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Baxter International",
+        "title": "Digital Applications Software Systems Intern",
+        "source": "vanshb03",
+        "id": "25e930ef-75ec-48d9-bffe-06a9b3f1ba7a",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797465993,
+        "url": "https://go.vansh.nyc/23d",
+        "locations": [
+            "Lisle, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "International",
+        "title": "Engineer Intern",
+        "source": "vanshb03",
+        "id": "4cb1189c-38bd-4807-b815-cd78e75e2c46",
+        "date_posted": 1796844000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797466062,
+        "url": "https://go.vansh.nyc/23e",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Figure AI",
+        "title": "Embedded Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "ec135c58-b375-4278-aa2e-c62d5668bda4",
+        "date_posted": 1797464742,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797466062,
+        "url": "https://go.vansh.nyc/23f",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Figure AI",
+        "title": "Test Automation Intern",
+        "source": "vanshb03",
+        "id": "81921e07-de40-42d7-92df-390f68223c62",
+        "date_posted": 1797463902,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797466062,
+        "url": "https://go.vansh.nyc/23g",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Figure AI",
+        "title": "Middleware Intern",
+        "source": "vanshb03",
+        "id": "e3c6ee47-6a9c-4917-abea-02000310d27e",
+        "date_posted": 1797464202,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
