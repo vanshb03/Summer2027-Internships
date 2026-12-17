@@ -88801,13 +88801,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797276958,
+        "date_updated": 1797536837,
         "url": "https://go.vansh.nyc/1ZV",
         "locations": [
             "Overland Park, KS"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Propio",
         "title": "Data Analytics Intern",
         "source": "vanshb03",
@@ -92365,6 +92365,23 @@
         "source": "vanshb03",
         "id": "ca203a33-70b9-4ab5-851c-b8743f7e9090",
         "date_posted": 1797532055,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797536206,
+        "url": "https://go.vansh.nyc/23P",
+        "locations": [
+            "Canonsburg, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "Simulation and Analysis Design Intern",
+        "source": "vanshb03",
+        "id": "66a2a412-2086-43fd-a91b-62f97a2c089f",
+        "date_posted": 1797534587,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
