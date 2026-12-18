@@ -92965,5 +92965,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797591995,
+        "url": "https://go.vansh.nyc/24x",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "AI & Automation Intern",
+        "source": "vanshb03",
+        "id": "f090b51b-beb3-4aee-9421-9b79b1a4f724",
+        "date_posted": 1797588837,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797591995,
+        "url": "https://go.vansh.nyc/24y",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "HR Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "aac9f0d2-80a0-4f60-affe-055378ad1c3f",
+        "date_posted": 1797588837,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797591995,
+        "url": "https://go.vansh.nyc/24z",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Arup",
+        "title": "Geospatial Digital Consulting Intern",
+        "source": "vanshb03",
+        "id": "52a118fb-f1ca-47f6-9197-524ebe39eab7",
+        "date_posted": 1797589161,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
