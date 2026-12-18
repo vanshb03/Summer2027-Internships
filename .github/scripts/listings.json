@@ -56692,13 +56692,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794240455,
+        "date_updated": 1797628696,
         "url": "https://go.vansh.nyc/1ov",
         "locations": [
             "Melbourne, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CesiumAstro",
         "title": "Embedded Software Engineer Intern",
         "source": "vanshb03",
@@ -56709,13 +56709,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794240455,
+        "date_updated": 1797628696,
         "url": "https://go.vansh.nyc/1ow",
         "locations": [
             "Melbourne, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CesiumAstro",
         "title": "Electrical Engineering Intern, FPGA",
         "source": "vanshb03",
@@ -83760,13 +83760,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796686603,
+        "date_updated": 1797628696,
         "url": "https://go.vansh.nyc/1Uj",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartsheet",
         "title": "Software Engineering Intern, Subscriptions Team",
         "source": "vanshb03",
@@ -84103,13 +84103,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796699226,
+        "date_updated": 1797628696,
         "url": "https://go.vansh.nyc/1UF",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartsheet",
         "title": "Software Engineering Intern, Vsactual",
         "source": "vanshb03",
@@ -93490,6 +93490,40 @@
         "source": "vanshb03",
         "id": "2daf2e8e-ff3b-4ce1-83e5-2a97c2c70762",
         "date_posted": 1797623215,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797628266,
+        "url": "https://go.vansh.nyc/25b",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Ambiq",
+        "title": "MCU Software Security Intern",
+        "source": "vanshb03",
+        "id": "02a258f9-12a4-40a3-9d4c-468235a5d19c",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797628266,
+        "url": "https://go.vansh.nyc/25c",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rubrik Job Board",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "ba1d3400-96f5-473c-875d-2e442bbc375c",
+        "date_posted": 1797552000,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
