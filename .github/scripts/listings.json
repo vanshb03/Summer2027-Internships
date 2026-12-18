@@ -93152,5 +93152,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797603087,
+        "url": "https://go.vansh.nyc/24J",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mercedes-Benz in the UK",
+        "title": "Software Developer Intern",
+        "source": "vanshb03",
+        "id": "224dd815-6abc-47dd-820c-c25ef11ec928",
+        "date_posted": 1797534255,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
