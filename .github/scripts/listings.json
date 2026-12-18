@@ -63706,13 +63706,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794512365,
+        "date_updated": 1797632224,
         "url": "https://go.vansh.nyc/1x3",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CarGurus",
         "title": "Data Platform Engineer Intern",
         "source": "vanshb03",
