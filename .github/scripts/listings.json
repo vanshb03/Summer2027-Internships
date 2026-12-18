@@ -92572,5 +92572,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797556036,
+        "url": "https://go.vansh.nyc/247",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Roblox",
+        "title": "Analytics Data Product Intern",
+        "source": "vanshb03",
+        "id": "124f0d8b-a58e-4d04-b043-40181b4b8419",
+        "date_posted": 1797553876,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797556255,
+        "url": "https://go.vansh.nyc/248",
+        "locations": [
+            "Melbourne, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Extant Aerospace",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "459e603f-7fb8-4fcc-83c2-44ec76bcdd78",
+        "date_posted": 1797556055,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
