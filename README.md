@@ -57,7 +57,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY | <a href="https://go.vansh.nyc/244?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Planet | Geometric Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/23O?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | ↳ | Radiometry Software Engineering Intern, Calibration & Validation | San Francisco, CA | <a href="https://go.vansh.nyc/23M?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
-| Paccar | Software Development Intern | McKinney, TX | <a href="https://go.vansh.nyc/23U?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Paccar | Data Analyst Intern | United States | <a href="https://go.vansh.nyc/24K?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| ↳ | Software Development Intern | McKinney, TX | <a href="https://go.vansh.nyc/23U?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | ↳ | Data Analyst Intern | McKinney, TX | <a href="https://go.vansh.nyc/23E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Northrop Grumman | Embedded Software Engineer Intern | Buffalo, NY | <a href="https://go.vansh.nyc/24E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | ↳ | Software Digital Engineering Intern | Buffalo, NY | <a href="https://go.vansh.nyc/24F?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
