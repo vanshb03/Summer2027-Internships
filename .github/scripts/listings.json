@@ -85031,13 +85031,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796815067,
+        "date_updated": 1797581906,
         "url": "https://go.vansh.nyc/1VJ",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Offers Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Tools for Humanity",
         "title": "Software Engineering Fellow",
         "season": "Summer",
