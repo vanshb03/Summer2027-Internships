@@ -93390,5 +93390,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797620789,
+        "url": "https://go.vansh.nyc/251",
+        "locations": [
+            "Upton, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Brookhaven Lab",
+        "title": "Student Assistant Intern, High-Frequency ASIC Design",
+        "source": "vanshb03",
+        "id": "3bafa589-ca57-4437-8ac4-1b1bebe7dbf1",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797620789,
+        "url": "https://go.vansh.nyc/252",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Boston Dynamics",
+        "title": "Software Intern, Multiple Teams",
+        "source": "vanshb03",
+        "id": "083a23f2-6ab1-4aeb-b8b0-365ac3062413",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797621089,
+        "url": "https://go.vansh.nyc/253",
+        "locations": [
+            "Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "IGM Financial",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "7a836e29-ab7c-48fd-88ef-d015f9985e7e",
+        "date_posted": 1797541302,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
