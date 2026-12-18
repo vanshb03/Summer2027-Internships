@@ -58,7 +58,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Novelis | Analytics & Data Consumption Co-op | Kennesaw, GA | <a href="https://go.vansh.nyc/22i?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Neptune Medical | FPGA and Embedded Vision Engineer Co-op | Burlingame, CA | <a href="https://go.vansh.nyc/21O?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Angi | Data Engineering Intern | Remote</br>United States | <a href="https://go.vansh.nyc/21J?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
-| Acumatica | Developer Intern | Montreal, Canada | <a href="https://go.vansh.nyc/21m?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | Solace | Software Developer in Test Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/1ZX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Scotiabank | Analyst Co-op, GWO | Toronto, Canada | <a href="https://go.vansh.nyc/1ZR?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Panasonic Holdings | Legal Technology & AI Intern | United States | <a href="https://go.vansh.nyc/212?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
@@ -487,6 +486,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Pinterest | Software Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/Y?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 24 |
 | Colgate-Palmolive | Software Development Intern | Piscataway, NJ | <a href="https://go.vansh.nyc/U?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
 | Shopify | Engineering and Data Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/G?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 19 |
+| Acumatica | Developer Intern | Montreal, Canada | 🔒 | Dec 15 |
 | Deloitte | Cyber Co-op, T&T | Toronto, Canada | 🔒 | Dec 10 |
 | VITALL | Software QA Intern | Remote</br>Canada</br>Toronto, Canada | 🔒 | Dec 09 |
 | Persona AI | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | 🔒 | Dec 09 |
