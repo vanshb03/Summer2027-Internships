@@ -93033,5 +93033,90 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797599189,
+        "url": "https://go.vansh.nyc/24B",
+        "locations": [
+            "Greensboro, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kontoor Brands",
+        "title": "Data Science Intern, Demand Planning",
+        "source": "vanshb03",
+        "id": "888c2558-f8e7-47d4-83d9-93faf6fd506a",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797599189,
+        "url": "https://go.vansh.nyc/24C",
+        "locations": [
+            "Westminster, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trimble",
+        "title": "Product Management Intern",
+        "source": "vanshb03",
+        "id": "5364a204-bb48-47ac-b534-bcc81821d57d",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797599189,
+        "url": "https://go.vansh.nyc/24D",
+        "locations": [
+            "Lincoln, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Regal Rexnord",
+        "title": "Information Technology Co-op",
+        "source": "vanshb03",
+        "id": "944687f3-b630-4959-836b-39a2ca779755",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797599189,
+        "url": "https://go.vansh.nyc/24E",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Northrop Grumman",
+        "title": "Embedded Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "35fa4464-28ec-467f-8f13-db6ecada72b6",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797599189,
+        "url": "https://go.vansh.nyc/24F",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Northrop Grumman",
+        "title": "Software Digital Engineering Intern",
+        "source": "vanshb03",
+        "id": "41bdc594-a1e5-4a40-8cd8-893380f6d510",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
