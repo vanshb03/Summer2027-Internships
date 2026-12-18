@@ -93169,5 +93169,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797606687,
+        "url": "https://go.vansh.nyc/24K",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Paccar",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "e338c123-2f05-4f5e-a23a-25f4e7db6915",
+        "date_posted": 1797519831,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
