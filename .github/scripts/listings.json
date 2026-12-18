@@ -81525,13 +81525,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796335706,
+        "date_updated": 1797635800,
         "url": "https://go.vansh.nyc/1RI",
         "locations": [
             "Atlanta, GA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Sonatype",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -93677,6 +93677,23 @@
         "source": "vanshb03",
         "id": "a55151c7-1d6b-4185-8a64-249b5d3ead67",
         "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797635476,
+        "url": "https://go.vansh.nyc/25o",
+        "locations": [
+            "Los Angeles, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Apex Technology, Inc.",
+        "title": "Software Engineering Intern, FPGA",
+        "source": "vanshb03",
+        "id": "5841b04d-aaf9-443f-a826-bb948411c649",
+        "date_posted": 1797626559,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
