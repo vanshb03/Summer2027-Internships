@@ -27737,13 +27737,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1797626807,
         "url": "https://go.vansh.nyc/Mw",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Coinbase",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -93438,6 +93438,58 @@
         "source": "vanshb03",
         "id": "7a836e29-ab7c-48fd-88ef-d015f9985e7e",
         "date_posted": 1797541302,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797626102,
+        "url": "https://go.vansh.nyc/255",
+        "locations": [
+            "Denver, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tepa Companies",
+        "title": "Environmental Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "205bb0da-2c76-4b75-9202-00b0fb08a6ab",
+        "date_posted": 1797620813,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797626206,
+        "url": "https://go.vansh.nyc/256",
+        "locations": [
+            "San Francisco, CA",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kira Learning",
+        "title": "AI Research Engineer Intern",
+        "source": "vanshb03",
+        "id": "aca00e8c-eae5-4928-8f7c-0c9d11e5ae87",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797626206,
+        "url": "https://go.vansh.nyc/257",
+        "locations": [
+            "Burlington, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Eaton",
+        "title": "Software Engineering Intern, Research and Development Engineering",
+        "source": "vanshb03",
+        "id": "2daf2e8e-ff3b-4ce1-83e5-2a97c2c70762",
+        "date_posted": 1797623215,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
