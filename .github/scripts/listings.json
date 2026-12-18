@@ -61804,13 +61804,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794395173,
+        "date_updated": 1797588992,
         "url": "https://go.vansh.nyc/1uy",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cisco",
         "title": "Software Engineer Intern, Embedded Systems I",
         "source": "vanshb03",
@@ -92778,5 +92778,192 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1797588399,
+        "url": "https://go.vansh.nyc/24m",
+        "locations": [
+            "Lenexa, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Centralized Supply Chain Services",
+        "title": "Data Quality Intern",
+        "source": "vanshb03",
+        "id": "75c2d1a0-a8c6-4587-9cee-97b8a620b8e2",
+        "date_posted": 1795160592,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588399,
+        "url": "https://go.vansh.nyc/24n",
+        "locations": [
+            "Newark, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Park National Bank",
+        "title": "Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "e0e1dbd4-0a2d-4d69-a314-94d52f395b59",
+        "date_posted": 1795160715,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588641,
+        "url": "https://go.vansh.nyc/24o",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "E-commerce Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "30f91089-b316-4bb9-af3e-6bae3cb1e2a6",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588641,
+        "url": "https://go.vansh.nyc/24p",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "Jr. Front-End Developer Intern",
+        "source": "vanshb03",
+        "id": "01be3af7-9d84-4921-858f-e7db74c2f986",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588641,
+        "url": "https://go.vansh.nyc/24q",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "AI Innovation Intern",
+        "source": "vanshb03",
+        "id": "5a138a2e-36fd-4b83-ade7-d14fb42036d1",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588641,
+        "url": "https://go.vansh.nyc/24r",
+        "locations": [
+            "Miami, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "Systems Analytics Intern",
+        "source": "vanshb03",
+        "id": "b623a3a1-14a0-4980-8df2-7136cd77ccc8",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588641,
+        "url": "https://go.vansh.nyc/24s",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "Site Reliability Engineering Intern",
+        "source": "vanshb03",
+        "id": "21e9b7bb-8151-4346-9e6f-8d3e0f3d8e74",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588641,
+        "url": "https://go.vansh.nyc/24t",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "Software Engineering Intern, eCommerce Platform",
+        "source": "vanshb03",
+        "id": "0cda3630-5cb7-4563-a5f8-39c8c52f30d4",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588641,
+        "url": "https://go.vansh.nyc/24u",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "Software Engineering Intern, Web Platform",
+        "source": "vanshb03",
+        "id": "8773c0f4-c7bb-4779-b5cc-5d51f0f07d9d",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588641,
+        "url": "https://go.vansh.nyc/24v",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "e0bbd6e6-54a6-42e1-a88a-b45f80d4afd5",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797588641,
+        "url": "https://go.vansh.nyc/24w",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "Test Automation Engineer Intern",
+        "source": "vanshb03",
+        "id": "5e80bee8-1f79-4c99-86f3-9cefc7f31173",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
