@@ -93527,5 +93527,158 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797633400,
+        "url": "https://go.vansh.nyc/25f",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Learfield",
+        "title": "Partner Intelligence Intern",
+        "source": "vanshb03",
+        "id": "1c311015-3bdf-4212-8f03-50969afa55c3",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797633400,
+        "url": "https://go.vansh.nyc/25g",
+        "locations": [
+            "Greensboro, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kontoor Brands",
+        "title": "Data & Analytics Intern, Analytics & Data Governance",
+        "source": "vanshb03",
+        "id": "59eca0f4-d265-4f8e-8314-59fbb198884c",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797633400,
+        "url": "https://go.vansh.nyc/25h",
+        "locations": [
+            "Blacksburg, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Moog",
+        "title": "Design Engineer Intern, Embedded Systems",
+        "source": "vanshb03",
+        "id": "025dcd82-2d7a-46e8-85b1-5f7b24937d52",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797633400,
+        "url": "https://go.vansh.nyc/25i",
+        "locations": [
+            "Bala Cynwyd, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tokio Marine North America Services",
+        "title": "Software Engineer Intern, Application Development",
+        "source": "vanshb03",
+        "id": "3c751bf9-5905-4c66-ab9a-450b4e741fc4",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797633757,
+        "url": "https://go.vansh.nyc/25j",
+        "locations": [
+            "Idaho Falls, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Idaho National Laboratory",
+        "title": "Automated Spectrum Test System Development (ASPECT 2.0) Intern",
+        "source": "vanshb03",
+        "id": "6608c502-a700-485e-9ba4-c17d109102ef",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797633757,
+        "url": "https://go.vansh.nyc/25k",
+        "locations": [
+            "Hanover, MD"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Software Engineer Intern, Cyber",
+        "source": "vanshb03",
+        "id": "e9153f0c-8009-480f-a976-513151089ba0",
+        "date_posted": 1797533416,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797633757,
+        "url": "https://go.vansh.nyc/25l",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Element Biosciences",
+        "title": "Software Automation Test Intern",
+        "source": "vanshb03",
+        "id": "e205b607-3cc4-40f8-af29-930925cdf130",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797633757,
+        "url": "https://go.vansh.nyc/25m",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Eulerity",
+        "title": "AI-First Product Manager Intern",
+        "source": "vanshb03",
+        "id": "7a516b12-bcc4-4a6b-ba8f-d603a2f0e997",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797633757,
+        "url": "https://go.vansh.nyc/25n",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Evolv Technologies",
+        "title": "Front-End Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "a55151c7-1d6b-4185-8a64-249b5d3ead67",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
