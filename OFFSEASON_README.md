@@ -92,7 +92,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | STV | Data Analyst Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1UB?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | ProArch | Cybersecurity Intern, Security Consulting | Rochester, NY | <a href="https://go.vansh.nyc/1TK?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | G2 | AI Engineering Intern | Chicago, IL | <a href="https://go.vansh.nyc/1Ut?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
-| Constellation Energy | AI Analyst Co-op | Baltimore, MD | <a href="https://go.vansh.nyc/1TS?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | ProArch | Cybersecurity Intern, Security Consulting | Atlanta, GA | <a href="https://go.vansh.nyc/1TF?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 05 |
 | Hammond Power Solutions | Software Developer Co-op, SharePoint & Automation | Guelph, Canada | <a href="https://go.vansh.nyc/1TJ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 05 |
 | The Home Depot | AI Machine Learning Developer Intern | Canada | <a href="https://go.vansh.nyc/1Td?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 04 |
@@ -493,6 +492,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Persona AI | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | 🔒 | Dec 09 |
 | ↳ | Data Collection Engineer Intern | Houston, TX | 🔒 | Dec 09 |
 | ↳ | Reinforcement Learning Engineer Intern | Houston, TX</br>Pensacola, FL | 🔒 | Dec 09 |
+| Constellation Energy | AI Analyst Co-op | Baltimore, MD | 🔒 | Dec 06 |
 | WSP | Web Developer Intern | Vancouver, Canada | 🔒 | Dec 03 |
 | L3Harris Technologies | Embedded Software Engineering Intern | Ottawa, Canada | 🔒 | Dec 03 |
 | PrizePicks | Data Science Intern 🛂 | Atlanta, GA</br>Remote</br>United States | 🔒 | Dec 02 |
