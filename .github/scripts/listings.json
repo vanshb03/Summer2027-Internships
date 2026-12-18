@@ -92606,5 +92606,40 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797563191,
+        "url": "https://go.vansh.nyc/249",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Prosper Global",
+        "title": "Geospatial Analytics & Mapping Intern",
+        "source": "vanshb03",
+        "id": "4c8c7911-11e9-496c-8972-e1433b5c1fe7",
+        "date_posted": 1797559575,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797563191,
+        "url": "https://go.vansh.nyc/24a",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corsair",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "0e858298-2413-42fd-9e65-b76ff9e3a277",
+        "date_posted": 1797561767,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
