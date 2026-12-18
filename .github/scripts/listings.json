@@ -93016,5 +93016,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797595608,
+        "url": "https://go.vansh.nyc/24A",
+        "locations": [
+            "Newton, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Global Partners",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "403ec9a0-ef1d-4a16-acc0-a275bdfc0abd",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
