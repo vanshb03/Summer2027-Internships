@@ -26480,13 +26480,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1797553046,
         "url": "https://go.vansh.nyc/Lo",
         "locations": [
             "Chandler, AZ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -27907,13 +27907,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1797553046,
         "url": "https://go.vansh.nyc/MG",
         "locations": [
             "Cary, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -28045,13 +28045,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1797553046,
         "url": "https://go.vansh.nyc/MO",
         "locations": [
             "Tulsa, OK"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Garmin",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -92535,6 +92535,40 @@
         "source": "vanshb03",
         "id": "7f989744-eeef-4e50-ab1a-fdfedb1173fe",
         "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797552420,
+        "url": "https://go.vansh.nyc/244",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Prophet",
+        "title": "Software Engineer Intern, AI Foundry & Digital Growth",
+        "source": "vanshb03",
+        "id": "5168c3bd-4ca3-4d91-b4ed-0c5dd525c630",
+        "date_posted": 1797542682,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797552420,
+        "url": "https://go.vansh.nyc/245",
+        "locations": [
+            "Richmond, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Dominion Energy",
+        "title": "Data Platform Engineer Intern",
+        "source": "vanshb03",
+        "id": "c0070e6d-0f6b-4421-9d09-c1cf44477112",
+        "date_posted": 1797550962,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
