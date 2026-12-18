@@ -93118,5 +93118,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797601287,
+        "url": "https://go.vansh.nyc/24G",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Lanteris Space",
+        "title": "V&V Infrastructure Intern",
+        "source": "vanshb03",
+        "id": "0202eac4-9d97-4818-97e8-a16862cb3a23",
+        "date_posted": 1797441669,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797601287,
+        "url": "https://go.vansh.nyc/24H",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "GM Financial",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "45b2d1e2-b50e-4f2b-b5e9-d91433e52350",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
