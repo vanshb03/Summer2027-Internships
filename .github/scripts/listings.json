@@ -85357,13 +85357,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796846864,
+        "date_updated": 1797637753,
         "url": "https://go.vansh.nyc/1W7",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Waymo",
         "title": "Infrastructure Software Engineer Intern, Simulation",
         "source": "vanshb03",
@@ -93694,6 +93694,91 @@
         "source": "vanshb03",
         "id": "5841b04d-aaf9-443f-a826-bb948411c649",
         "date_posted": 1797626559,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797636910,
+        "url": "https://go.vansh.nyc/25p",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Braze",
+        "title": "Application Security Intern",
+        "source": "vanshb03",
+        "id": "0cc3aa40-b436-47c8-9b0b-a8a93401b728",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797636910,
+        "url": "https://go.vansh.nyc/25q",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Eulerity",
+        "title": "Forward Deployed Engineer Intern",
+        "source": "vanshb03",
+        "id": "14c45e45-5112-45ac-b432-9b38c25d9909",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797636910,
+        "url": "https://go.vansh.nyc/25r",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Virtu Financial",
+        "title": "Site Reliability Engineer Intern",
+        "source": "vanshb03",
+        "id": "e2cbe39b-847a-4c18-bcf8-daf4da4d8bd1",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797637008,
+        "url": "https://go.vansh.nyc/25s",
+        "locations": [
+            "Charlottesville, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Apex Clean Energy",
+        "title": "Performance Engineering Associate Intern",
+        "source": "vanshb03",
+        "id": "973746a2-9b7d-498d-a02c-8b8402863f8c",
+        "date_posted": 1797628068,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797637432,
+        "url": "https://go.vansh.nyc/25t",
+        "locations": [
+            "Jupiter, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Technical College Student Intern",
+        "source": "vanshb03",
+        "id": "2147abf7-10b7-4e5d-a0e6-c2b61d023293",
+        "date_posted": 1797483600,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
