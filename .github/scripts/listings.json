@@ -92641,5 +92641,91 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797570408,
+        "url": "https://go.vansh.nyc/24c",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Humana",
+        "title": "Supply Chain & Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "ef6d4121-735a-436e-859e-28eb08e55e16",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797570408,
+        "url": "https://go.vansh.nyc/24d",
+        "locations": [
+            "Schaumburg, IL",
+            "Plantation, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Motorola Solutions",
+        "title": "Android Platform Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "dace4442-7524-49ec-9fbc-dec600d91725",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797570408,
+        "url": "https://go.vansh.nyc/24e",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RTX",
+        "title": "Networking and Machine Learning Research Intern",
+        "source": "vanshb03",
+        "id": "80af936e-c3b5-4bf7-8319-85012588213b",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797570448,
+        "url": "https://go.vansh.nyc/24f",
+        "locations": [
+            "Los Altos, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Toyota Research Institute",
+        "title": "Robotics Intern, Research Transfer and Operations",
+        "source": "vanshb03",
+        "id": "3d506fda-74fc-48c0-bc75-6f1374e7f2bf",
+        "date_posted": 1796353140,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797570683,
+        "url": "https://go.vansh.nyc/24g",
+        "locations": [
+            "Manchester, NH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marmon Holdings",
+        "title": "Data Science and Business Analytics Intern",
+        "source": "vanshb03",
+        "id": "bc1c9513-22f1-4cab-9975-d40c536007fa",
+        "date_posted": 1797469651,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
