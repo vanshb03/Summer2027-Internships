@@ -318,7 +318,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Amazon | Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo 🇺🇸 | Redmond, WA | <a href="https://go.vansh.nyc/1XU?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Zotec Partners | Information Security Intern | Carmel, IN | <a href="https://go.vansh.nyc/1W2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Waymo | Infrastructure Software Engineer Intern, Simulation | Mountain View, CA | <a href="https://go.vansh.nyc/1W7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
-| Tools for Humanity | Software Engineering Fellow | San Francisco, CA | <a href="https://go.vansh.nyc/1VJ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Teradyne | Software Engineering Intern | North Reading, MA | <a href="https://go.vansh.nyc/1Y5?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Smartsheet | Software Engineering Intern, Resource Management Team | Bellevue, WA | <a href="https://go.vansh.nyc/1X9?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Skyworks | RISC-5 Processing Intern | United States | <a href="https://go.vansh.nyc/1Wz?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
@@ -2499,6 +2498,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | PACCAR Technical Center | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA | 🔒 | Dec 10 |
 | ClearEdge | Software Engineer Intern, Artificial Intelligence/Machine Learning | Annapolis Junction, MD | 🔒 | Dec 10 |
 | ViaSat | Full-Stack Software Engineer Intern | Carlsbad, CA | 🔒 | Dec 09 |
+| Tools for Humanity | Software Engineering Fellow | San Francisco, CA | 🔒 | Dec 09 |
 | Redapt, Inc. | Artificial Intelligence (AI) Intern | Las Vegas, NV | 🔒 | Dec 09 |
 | nLIGHT | Software Engineer Intern | Camas, WA | 🔒 | Dec 09 |
 | ↳ | Software Engineering Intern | Camas, WA | 🔒 | Dec 09 |
