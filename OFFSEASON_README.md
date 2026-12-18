@@ -47,7 +47,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | TechInsights | Junior Data Analyst Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/23T?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Prosper Global | Geospatial Analytics & Mapping Intern | Remote</br>United States | <a href="https://go.vansh.nyc/249?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Pika | Growth Analytics Intern, Applied AI | Palo Alto, CA | <a href="https://go.vansh.nyc/24l?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
-| Eulerity | AI-First Product Manager Intern | New York, NY | <a href="https://go.vansh.nyc/25m?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Eulerity | Forward Deployed Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/25q?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| ↳ | AI-First Product Manager Intern | New York, NY | <a href="https://go.vansh.nyc/25m?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, Canada | <a href="https://go.vansh.nyc/23A?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Brookhaven Lab | Student Assistant Intern, High-Frequency ASIC Design | Upton, NY | <a href="https://go.vansh.nyc/251?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Vertiv | AI Intern | Huntsville, AL | <a href="https://go.vansh.nyc/23z?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
