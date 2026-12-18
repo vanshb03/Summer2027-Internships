@@ -92761,5 +92761,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797584701,
+        "url": "https://go.vansh.nyc/24l",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pika",
+        "title": "Growth Analytics Intern, Applied AI",
+        "source": "vanshb03",
+        "id": "a8bd3404-78dd-43c2-98e9-1354fd79d40f",
+        "date_posted": 1797557403,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
