@@ -49357,13 +49357,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793790501,
+        "date_updated": 1797614212,
         "url": "https://go.vansh.nyc/1gf",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Quantiq",
         "title": "Software Developer Intern",
         "source": "vanshb03",
@@ -90068,13 +90068,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797352541,
+        "date_updated": 1797614212,
         "url": "https://go.vansh.nyc/21m",
         "locations": [
             "Montreal, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Acumatica",
         "title": "Developer Intern",
         "source": "vanshb03",
@@ -92149,13 +92149,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1797525743,
+        "date_updated": 1797614212,
         "url": "https://go.vansh.nyc/23B",
         "locations": [
             "Little Canada, MN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Clear Lakes Dental Franchise",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
