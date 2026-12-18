@@ -92727,5 +92727,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797577843,
+        "url": "https://go.vansh.nyc/24h",
+        "locations": [
+            "Milwaukee, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marmon Holdings",
+        "title": "Data Engineering Co-op",
+        "source": "vanshb03",
+        "id": "938de7f1-c312-4076-94d9-1b204b3a2c1e",
+        "date_posted": 1797473241,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797577843,
+        "url": "https://go.vansh.nyc/24i",
+        "locations": [
+            "Hartselle, AL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marmon Holdings",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "07192a61-447e-456c-8d2c-54eac5ba7f65",
+        "date_posted": 1797473241,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
