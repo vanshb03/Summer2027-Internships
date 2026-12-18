@@ -71,6 +71,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Monolithic Power Systems, Inc. | iOS / iPadOS Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/23N?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Mercedes-Benz in the UK | Software Developer Intern | San Jose, CA | <a href="https://go.vansh.nyc/24J?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Investure | Software Engineer Intern | Charlottesville, VA | <a href="https://go.vansh.nyc/24V?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| IGM Financial | AI Intern | Canada | <a href="https://go.vansh.nyc/253?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | GM Financial | Data Engineer Intern | Fort Worth, TX | <a href="https://go.vansh.nyc/24H?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Extant Aerospace | Cybersecurity Intern | Melbourne, FL | <a href="https://go.vansh.nyc/248?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Dominion Energy | Data Platform Engineer Intern | Richmond, VA | <a href="https://go.vansh.nyc/245?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
@@ -86,6 +87,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Data Scientist Intern | Milpitas, CA | <a href="https://go.vansh.nyc/24a?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Copart | Software Engineer Intern, ERP | Dallas, TX | <a href="https://go.vansh.nyc/24L?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Clario | Software Engineer Intern | Menlo Park, CA | <a href="https://go.vansh.nyc/23x?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Boston Dynamics | Software Intern, Multiple Teams | Waltham, MA | <a href="https://go.vansh.nyc/252?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | University of Phoenix | Data Engineer Intern | Remote</br>United States | <a href="https://go.vansh.nyc/23p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Trimble | Product Management Intern | Westminster, CO | <a href="https://go.vansh.nyc/24C?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | TikTok | Software Engineer Intern, Video-on-Demand Algorithm | San Jose, CA | <a href="https://go.vansh.nyc/22F?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
