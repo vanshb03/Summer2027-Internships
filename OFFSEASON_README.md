@@ -48,6 +48,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Pika | Growth Analytics Intern, Applied AI | Palo Alto, CA | <a href="https://go.vansh.nyc/24l?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, Canada | <a href="https://go.vansh.nyc/23A?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Vertiv | AI Intern | Huntsville, AL | <a href="https://go.vansh.nyc/23z?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
+| Regal Rexnord | Information Technology Co-op | Lincoln, MO | <a href="https://go.vansh.nyc/24D?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Matrix Absence Management | Software Engineering Co-op | Philadelphia, PA | <a href="https://go.vansh.nyc/23H?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Marmon Holdings | Data Engineering Co-op | Milwaukee, WI | <a href="https://go.vansh.nyc/24h?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Independence Blue Cross | Sales Analytics & Reporting Analyst Co-op | Philadelphia, PA | <a href="https://go.vansh.nyc/23G?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
