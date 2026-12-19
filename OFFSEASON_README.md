@@ -76,7 +76,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Koch Industries | Software Engineer Co-op | Wichita, KS | <a href="https://go.vansh.nyc/1Zb?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Eulerity | Web Development Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/1Yp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Veradigm | Software Development Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1YC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| Hologic, Inc. | Software Engineer Co-op | Marlborough, MA | <a href="https://go.vansh.nyc/1XC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Etched | Datapath Architecture Intern | San Jose, CA | <a href="https://go.vansh.nyc/1Xg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | UntilLabs | Robotics & Software Intern | United States | <a href="https://go.vansh.nyc/1WA?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA | <a href="https://go.vansh.nyc/1VT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 09 |
@@ -489,6 +488,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Colgate-Palmolive | Software Development Intern | Piscataway, NJ | <a href="https://go.vansh.nyc/U?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
 | Shopify | Engineering and Data Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/G?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 19 |
 | Acumatica | Developer Intern | Montreal, Canada | 🔒 | Dec 15 |
+| Hologic, Inc. | Software Engineer Co-op | Marlborough, MA | 🔒 | Dec 10 |
 | Deloitte | Cyber Co-op, T&T | Toronto, Canada | 🔒 | Dec 10 |
 | VITALL | Software QA Intern | Remote</br>Canada</br>Toronto, Canada | 🔒 | Dec 09 |
 | Persona AI | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | 🔒 | Dec 09 |
