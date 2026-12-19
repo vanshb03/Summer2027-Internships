@@ -86661,13 +86661,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796955111,
+        "date_updated": 1797671888,
         "url": "https://go.vansh.nyc/1XC",
         "locations": [
             "Marlborough, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Hologic, Inc.",
         "title": "Software Engineer Co-op",
         "source": "vanshb03",
