@@ -94175,5 +94175,90 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797700263,
+        "url": "https://go.vansh.nyc/25U",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Applied Visions & Software Design Solutions",
+        "title": "Embedded Systems Engineering Intern",
+        "source": "vanshb03",
+        "id": "9f1bf134-6d05-4816-b66f-f708f59f8cf8",
+        "date_posted": 1797559100,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797700263,
+        "url": "https://go.vansh.nyc/25V",
+        "locations": [
+            "Morrisville, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teleflex",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "34759b06-6303-4eda-b2bd-f0fda633be39",
+        "date_posted": 1797585181,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797700263,
+        "url": "https://go.vansh.nyc/25W",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "PKFOD",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "0a6b520c-c2cb-4b0a-babf-8bd4317d4878",
+        "date_posted": 1797632483,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797700263,
+        "url": "https://go.vansh.nyc/25X",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Atlas Oil",
+        "title": "AI Projects Intern",
+        "source": "vanshb03",
+        "id": "6ce9745d-b11a-49e4-a02e-eee848e7580b",
+        "date_posted": 1797635973,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797700263,
+        "url": "https://go.vansh.nyc/25Y",
+        "locations": [
+            "Lenexa, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Corbion",
+        "title": "Data Lab Intern",
+        "source": "vanshb03",
+        "id": "97ecbee9-c28b-4b6f-b781-8ed33b74961e",
+        "date_posted": 1797636595,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
