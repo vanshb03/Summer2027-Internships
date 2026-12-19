@@ -94056,5 +94056,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797645989,
+        "url": "https://go.vansh.nyc/25N",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Proofpoint",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "25739243-a71e-4a80-b4ec-26cd795e3647",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797646019,
+        "url": "https://go.vansh.nyc/25O",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Jewelers Mutual Group",
+        "title": "Behavioral Analytics Intern",
+        "source": "vanshb03",
+        "id": "da121385-6067-4aa8-8f46-a3cef0a9dc8e",
+        "date_posted": 1795216676,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797646019,
+        "url": "https://go.vansh.nyc/25P",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Intercept",
+        "title": "Analytics & Intelligence Co-op",
+        "source": "vanshb03",
+        "id": "03ffacf1-9a71-47f8-803c-65b2f8910ee5",
+        "date_posted": 1795822851,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
