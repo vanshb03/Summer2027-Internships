@@ -94022,5 +94022,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797640592,
+        "url": "https://go.vansh.nyc/25K",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Forward Networks",
+        "title": "UI Engineer Intern",
+        "source": "vanshb03",
+        "id": "c5890449-95df-4dc2-ae16-4e21c699d427",
+        "date_posted": 1797632948,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797640610,
+        "url": "https://go.vansh.nyc/25L",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tactile Medical",
+        "title": "Data Analytics Intern, Enablement",
+        "source": "vanshb03",
+        "id": "b109e736-28e3-4734-b60a-b213a7f7c491",
+        "date_posted": 1796418942,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
