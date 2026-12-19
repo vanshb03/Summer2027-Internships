@@ -94260,5 +94260,235 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/25Z",
+        "locations": [
+            "Austin, TX",
+            "Chicago, IL",
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hudson River Trading",
+        "title": "Software Engineer Intern, C++ or Python",
+        "source": "vanshb03",
+        "id": "0ec292db-bcc8-44af-9377-dbd5966ca9e2",
+        "date_posted": 1783900800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/260",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Skyworks",
+        "title": "Data Engineering Co-op",
+        "source": "vanshb03",
+        "id": "dff003a7-b237-4ed7-9c5b-99cea5cc4ee6",
+        "date_posted": 1787875200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/261",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Schonfeld",
+        "title": "Business Analytics Intern",
+        "source": "vanshb03",
+        "id": "c7df9c8b-f7e4-42ad-ba0a-cd420a818eb0",
+        "date_posted": 1788480000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/262",
+        "locations": [
+            "Houston, TX",
+            "Dallas, TX",
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ernst & Young",
+        "title": "Vector Capitalization Intern, Multiple Teams",
+        "source": "vanshb03",
+        "id": "e3324d26-88eb-4dd5-8f74-d8e53f7579b6",
+        "date_posted": 1788480000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/263",
+        "locations": [
+            "Vienna, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Navy Federal",
+        "title": "Business Intelligence Analyst Intern",
+        "source": "vanshb03",
+        "id": "fe5dd062-9460-4875-90eb-54a400bd2778",
+        "date_posted": 1788912000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/264",
+        "locations": [
+            "Boulder, CO",
+            "San Diego, CA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Qualcomm",
+        "title": "Government Technologies Engineering Intern, Qgov",
+        "source": "vanshb03",
+        "id": "8134a787-aeb1-46c2-a795-2ae9284c2bbe",
+        "date_posted": 1789689600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/265",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Qualcomm",
+        "title": "Automotive Engineer Intern",
+        "source": "vanshb03",
+        "id": "b34913ca-6b59-49de-9900-3dde90a4953c",
+        "date_posted": 1789689600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/266",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Acuity",
+        "title": "Data and AI Intern",
+        "source": "vanshb03",
+        "id": "a84b23d3-af4f-40e7-8b65-4048f5d75925",
+        "date_posted": 1790553600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/267",
+        "locations": [
+            "Boston, MA",
+            "Austin, TX",
+            "Santa Clara, CA",
+            "Fort Collins, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tenstorrent",
+        "title": "RISC-5 CPU Intern",
+        "source": "vanshb03",
+        "id": "5524d208-55fd-4ead-8f47-ed78d2c9a143",
+        "date_posted": 1791331200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/268",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Propio",
+        "title": "AI Engineering Intern",
+        "source": "vanshb03",
+        "id": "9906b9d0-61dc-480e-aa42-8162ba4a457c",
+        "date_posted": 1792454400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797714597,
+        "url": "https://go.vansh.nyc/269",
+        "locations": [
+            "Beverly Hills, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Live Nation Entertainment",
+        "title": "Strategy and Analytics Intern",
+        "source": "vanshb03",
+        "id": "e90367e7-7cb0-4d5a-99f9-ab4efc1eed42",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1797714642,
+        "url": "https://go.vansh.nyc/26a",
+        "locations": [
+            "Sioux Falls, SD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "First PREMIER Bank",
+        "title": "Analytics Intern",
+        "source": "vanshb03",
+        "id": "ecd6688a-e0f6-4406-bb21-c79f5d39bddc",
+        "date_posted": 1795132800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797714796,
+        "url": "https://go.vansh.nyc/26b",
+        "locations": [
+            "Valencia, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Setpoint Medical Corporation",
+        "title": "Software/Firmware Engineering Co-op",
+        "source": "vanshb03",
+        "id": "0e13c4de-5885-4d94-b665-b8a58df97f8e",
+        "date_posted": 1797638400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
