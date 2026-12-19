@@ -94107,5 +94107,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797649590,
+        "url": "https://go.vansh.nyc/25Q",
+        "locations": [
+            "Berkeley, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Redwood Research",
+        "title": "Empirical Research Intern",
+        "source": "vanshb03",
+        "id": "3147c0dc-9a51-481e-8cca-3ed7de22f13d",
+        "date_posted": 1797638400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797649590,
+        "url": "https://go.vansh.nyc/25R",
+        "locations": [
+            "Redwood City, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Revolution Medicines",
+        "title": "R&D Information Operations Intern, Research Informatics",
+        "source": "vanshb03",
+        "id": "88606bde-7199-4e3e-9ca0-f3bd7851b3d0",
+        "date_posted": 1797639428,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797649622,
+        "url": "https://go.vansh.nyc/25S",
+        "locations": [
+            "Westford, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hewlett Packard Enterprise",
+        "title": "Product Line Manager Intern, Photonics & Optical Networking",
+        "source": "vanshb03",
+        "id": "36caafef-b8e8-462b-915a-5f5759fc627d",
+        "date_posted": 1795046400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
