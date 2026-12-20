@@ -94490,5 +94490,50 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797728702,
+        "url": "https://go.vansh.nyc/26c",
+        "locations": [
+            "Salt Lake City, UT",
+            "Indianapolis, IN",
+            "Houston, TX",
+            "Des Moines, IA",
+            "Detroit, MI",
+            "Tampa, FL",
+            "Dallas, TX",
+            "Greenville, SC",
+            "St. Louis, MO",
+            "Alpharetta, GA",
+            "Phoenix, AZ",
+            "Grandview Heights, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ernst & Young",
+        "title": "Data and Intelligence Delivery Intern, Assurance",
+        "source": "vanshb03",
+        "id": "ababe537-59bf-491c-938d-611c528b4ee4",
+        "date_posted": 1788739200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797728933,
+        "url": "https://go.vansh.nyc/26d",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Code Metal",
+        "title": "Research Intern, Formal Methods",
+        "source": "vanshb03",
+        "id": "66521329-736b-4066-bee5-f9362609a836",
+        "date_posted": 1797638400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
