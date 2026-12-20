@@ -46,6 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Unanet | AI Builder Intern | Remote</br>United States | <a href="https://go.vansh.nyc/26g?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Tepa Companies | Environmental Data Analyst Intern | Denver, CO | <a href="https://go.vansh.nyc/255?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Teleflex | Software Engineering Intern | Morrisville, NC | <a href="https://go.vansh.nyc/25V?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Setpoint Medical Corporation | Software/Firmware Engineering Co-op | Valencia, CA | <a href="https://go.vansh.nyc/26b?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
@@ -619,7 +620,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Pacific Defense | Software Engineering Intern | Mukilteo, WA | <a href="https://go.vansh.nyc/1S1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | NVIDIA | Software Engineering Intern, AI Inference Systems | Toronto, Canada | <a href="https://go.vansh.nyc/1Pq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Lazard | AI Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/1Rt?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
-| Idaho National Laboratory | Computational Science and AI/SI Intern | Idaho Falls, ID | <a href="https://go.vansh.nyc/1Rs?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | Hyundai Motor Company | Mobile App Validation Intern 🛂 | Superior Charter Township, MI | <a href="https://go.vansh.nyc/1St?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | ↳ | UX Prototype Intern | Irvine, CA | <a href="https://go.vansh.nyc/1QX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | GoFundMe | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1PN?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
@@ -2627,6 +2627,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Qualitest | AI & Data Center of Excellence Intern | Santa Clara, CA | 🔒 | Dec 02 |
 | Podium Automation | Software Engineer Intern | New York, NY | 🔒 | Dec 02 |
 | Mayo Clinic | Computational Pathology and AI Intern | Rochester, MN | 🔒 | Dec 02 |
+| Idaho National Laboratory | Computational Science and AI/SI Intern | Idaho Falls, ID | 🔒 | Dec 02 |
 | Garmin International | Software Engineer Intern | Olathe, KS | 🔒 | Dec 02 |
 | Zynga | Machine Learning Engineer Intern | Toronto, Canada | 🔒 | Dec 01 |
 | Tensordyne | System Software Intern, Embedded | Sunnyvale, CA | 🔒 | Dec 01 |
