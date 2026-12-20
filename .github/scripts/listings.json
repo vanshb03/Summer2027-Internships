@@ -81270,13 +81270,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796317875,
+        "date_updated": 1797758345,
         "url": "https://go.vansh.nyc/1Rs",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "Computational Science and AI/SI Intern",
         "source": "vanshb03",
@@ -94532,6 +94532,24 @@
         "source": "vanshb03",
         "id": "66521329-736b-4066-bee5-f9362609a836",
         "date_posted": 1797638400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797757968,
+        "url": "https://go.vansh.nyc/26g",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Unanet",
+        "title": "AI Builder Intern",
+        "source": "vanshb03",
+        "id": "11fe9f28-3c6a-47ba-9923-0a2c9191e450",
+        "date_posted": 1797613432,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
