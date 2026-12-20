@@ -46,6 +46,12 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Spectrum Brands | AI & Automation Development Intern | United States | <a href="https://go.vansh.nyc/26k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| Saint-Gobain | Manufacturing Data & Business Intelligence Intern | New York, NY | <a href="https://go.vansh.nyc/26p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| Chicago Transit Authority | Transit Data Analyst Intern | Chicago, IL | <a href="https://go.vansh.nyc/26l?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| ↳ | Safety Computer Asset/Data Analysis Intern | Chicago, IL | <a href="https://go.vansh.nyc/26m?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| ↳ | Safety Data Analyst Intern | Chicago, IL | <a href="https://go.vansh.nyc/26n?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| ↳ | Project and Data Analytics Intern | Chicago, IL | <a href="https://go.vansh.nyc/26o?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Unanet | AI Data Strategy Intern | Remote</br>United States | <a href="https://go.vansh.nyc/26h?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | ↳ | AI Builder Intern | Remote</br>United States | <a href="https://go.vansh.nyc/26g?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Tepa Companies | Environmental Data Analyst Intern | Denver, CO | <a href="https://go.vansh.nyc/255?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
