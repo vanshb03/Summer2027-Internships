@@ -46,9 +46,12 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| SPX Technologies | IT Intern | United States | <a href="https://go.vansh.nyc/26t?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Spectrum Brands | AI & Automation Development Intern | United States | <a href="https://go.vansh.nyc/26k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Saint-Gobain | Manufacturing Data & Business Intelligence Intern | New York, NY | <a href="https://go.vansh.nyc/26p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Chicago Transit Authority | Transit Data Analyst Intern | Chicago, IL | <a href="https://go.vansh.nyc/26l?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| Indiana Department of Correction | Governor's Intern, Office of Data and Analytics | United States | <a href="https://go.vansh.nyc/26s?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| Chicago Transit Authority | Transportation Planning Analytics Intern | Chicago, IL | <a href="https://go.vansh.nyc/26r?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| ↳ | Transit Data Analyst Intern | Chicago, IL | <a href="https://go.vansh.nyc/26l?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Safety Computer Asset/Data Analysis Intern | Chicago, IL | <a href="https://go.vansh.nyc/26m?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Safety Data Analyst Intern | Chicago, IL | <a href="https://go.vansh.nyc/26n?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Project and Data Analytics Intern | Chicago, IL | <a href="https://go.vansh.nyc/26o?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
