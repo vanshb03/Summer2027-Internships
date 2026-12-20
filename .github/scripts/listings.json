@@ -94571,5 +94571,124 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797786486,
+        "url": "https://go.vansh.nyc/26j",
+        "locations": [
+            "Frederick, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Oshkosh",
+        "title": "Autonomy Engineering Intern",
+        "source": "vanshb03",
+        "id": "e9f464f8-c353-4b78-a757-27fd159eaf01",
+        "date_posted": 1789430400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797786632,
+        "url": "https://go.vansh.nyc/26k",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Spectrum Brands",
+        "title": "AI & Automation Development Intern",
+        "source": "vanshb03",
+        "id": "5aba2ac0-f6fd-4b2a-92f8-b435a4fd9589",
+        "date_posted": 1797678593,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797786632,
+        "url": "https://go.vansh.nyc/26l",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chicago Transit Authority",
+        "title": "Transit Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "d6f8b055-f755-4b19-8f82-4d9430fe66ba",
+        "date_posted": 1797685540,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797786632,
+        "url": "https://go.vansh.nyc/26m",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chicago Transit Authority",
+        "title": "Safety Computer Asset/Data Analysis Intern",
+        "source": "vanshb03",
+        "id": "a9012444-3a28-4a2d-94ac-ee45968184eb",
+        "date_posted": 1797697960,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797786632,
+        "url": "https://go.vansh.nyc/26n",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chicago Transit Authority",
+        "title": "Safety Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "ff30553f-121f-4706-b864-7f19c7a749c0",
+        "date_posted": 1797711049,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797786632,
+        "url": "https://go.vansh.nyc/26o",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chicago Transit Authority",
+        "title": "Project and Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "a21007bc-d955-41d0-a2c4-72f518b443b1",
+        "date_posted": 1797714575,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797786632,
+        "url": "https://go.vansh.nyc/26p",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Saint-Gobain",
+        "title": "Manufacturing Data & Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "1e9c756a-52cd-4890-b095-f02c0290a1a2",
+        "date_posted": 1797715258,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
