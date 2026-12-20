@@ -94690,5 +94690,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797800703,
+        "url": "https://go.vansh.nyc/26r",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chicago Transit Authority",
+        "title": "Transportation Planning Analytics Intern",
+        "source": "vanshb03",
+        "id": "69373fc2-af1d-46c5-a8f0-b9947fe9bf6a",
+        "date_posted": 1797685237,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797800703,
+        "url": "https://go.vansh.nyc/26s",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Indiana Department of Correction",
+        "title": "Governor's Intern, Office of Data and Analytics",
+        "source": "vanshb03",
+        "id": "a0d79306-417f-4f74-bd85-18f8985d9d2b",
+        "date_posted": 1797685625,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797800704,
+        "url": "https://go.vansh.nyc/26t",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SPX Technologies",
+        "title": "IT Intern",
+        "source": "vanshb03",
+        "id": "d763eb12-605c-4c65-8108-e6aaccead920",
+        "date_posted": 1797690126,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
