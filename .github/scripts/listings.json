@@ -55866,13 +55866,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794211593,
+        "date_updated": 1797848080,
         "url": "https://go.vansh.nyc/1nJ",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Stripe",
         "title": "Data Analyst Intern",
         "source": "vanshb03",
