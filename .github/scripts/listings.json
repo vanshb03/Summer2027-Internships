@@ -23705,13 +23705,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1797891346,
         "url": "https://go.vansh.nyc/Gw",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DocuSign",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -74161,14 +74161,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795649723,
+        "date_updated": 1797891346,
         "url": "https://go.vansh.nyc/1JC",
         "locations": [
             "Seattle, WA",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Docusign",
         "title": "Product Manager Intern",
         "source": "vanshb03",
@@ -87741,13 +87741,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797095431,
+        "date_updated": 1797891346,
         "url": "https://go.vansh.nyc/1YR",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "DocuSign",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
