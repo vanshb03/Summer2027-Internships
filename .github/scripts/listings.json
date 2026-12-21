@@ -93154,13 +93154,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797603087,
+        "date_updated": 1797896757,
         "url": "https://go.vansh.nyc/24J",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mercedes-Benz in the UK",
         "title": "Software Developer Intern",
         "source": "vanshb03",
@@ -95182,6 +95182,40 @@
         "source": "vanshb03",
         "id": "98e0f684-7902-4748-8dfd-2fcf984edc89",
         "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797896304,
+        "url": "https://go.vansh.nyc/274",
+        "locations": [
+            "Duluth, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "WEG",
+        "title": "Application Engineer Intern",
+        "source": "vanshb03",
+        "id": "2e534051-7e80-4262-87a1-822e71ddfa85",
+        "date_posted": 1797544925,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797896444,
+        "url": "https://go.vansh.nyc/275",
+        "locations": [
+            "Boise, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Boise Cascade",
+        "title": "Data Integration Intern",
+        "source": "vanshb03",
+        "id": "7121efd2-e0b1-41f4-8e28-c02b91948bec",
+        "date_posted": 1797896325,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
