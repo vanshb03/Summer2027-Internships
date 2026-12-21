@@ -94843,5 +94843,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797829511,
+        "url": "https://go.vansh.nyc/26B",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Sandia National Laboratories",
+        "title": "Intern Rd Undergraduate Summer Computer Science Research Institute Csri Onsite",
+        "source": "vanshb03",
+        "id": "8ecf5f05-03f3-443e-8b9f-bd57df010a6d",
+        "date_posted": 1797815333,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
