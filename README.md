@@ -324,7 +324,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Baxter International | Commercial Analytics Intern | Deerfield, IL | <a href="https://go.vansh.nyc/20R?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | ↳ | Software Systems Engineer Intern | Raleigh, NC | <a href="https://go.vansh.nyc/20S?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | ↳ | R&D Software Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1ZH?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
-| Vizo Financial Corporate Credit Union | Software Development Intern | Middletown, PA</br>Remote</br>United States | <a href="https://go.vansh.nyc/1Zt?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | United Imaging | AI Engineer Intern | Bellevue, WA | <a href="https://go.vansh.nyc/1Zg?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Passive Logic | Embedded System Engineer Intern, Wireless Product | Holladay, UT | <a href="https://go.vansh.nyc/1Zs?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Medical Associates | IT Cybersecurity Intern | Dubuque, IA | <a href="https://go.vansh.nyc/1Zr?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
@@ -2581,6 +2580,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Heron Power | Software Engineering Intern, Connected Systems | Scotts Valley, CA | 🔒 | Dec 14 |
 | Siemens Digital Industries Software | Strategic Student Program Software Quality Assurance Intern, Ebs | Huntsville, AL | 🔒 | Dec 13 |
 | Innovative Defense Technologies | IT Security Engineer Intern | San Diego, CA | 🔒 | Dec 13 |
+| Vizo Financial Corporate Credit Union | Software Development Intern | Middletown, PA</br>Remote</br>United States | 🔒 | Dec 12 |
 | DocuSign | Product Manager Intern, Innovation 🛂 | San Francisco, CA | 🔒 | Dec 11 |
 | Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, Canada | 🔒 | Dec 11 |
 | ↳ | Electrical Design and Embedded Software Intern | Boucherville, Canada | 🔒 | Dec 11 |
