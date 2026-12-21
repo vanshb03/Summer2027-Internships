@@ -95099,5 +95099,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797887425,
+        "url": "https://go.vansh.nyc/26W",
+        "locations": [
+            "Omaha, NE"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Taleo Social Sourcing",
+        "title": "Computational Design Intern",
+        "source": "vanshb03",
+        "id": "d035366a-6474-41d8-b45e-aad27f16d0ed",
+        "date_posted": 1797800984,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797887425,
+        "url": "https://go.vansh.nyc/26X",
+        "locations": [
+            "Troy, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Henry Ford Health",
+        "title": "College Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "ecc5960a-6baa-443f-b33b-5841cd5056c4",
+        "date_posted": 1797876726,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
