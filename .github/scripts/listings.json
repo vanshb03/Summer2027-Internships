@@ -82743,13 +82743,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796447184,
+        "date_updated": 1797864268,
         "url": "https://go.vansh.nyc/1T8",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lazard",
         "title": "Data Governance Intern",
         "source": "vanshb03",
