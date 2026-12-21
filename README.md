@@ -120,7 +120,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Moog | Design Engineer Intern, Embedded Systems | Blacksburg, VA | <a href="https://go.vansh.nyc/25h?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Monolithic Power Systems, Inc. | iOS / iPadOS Engineering Intern | San Jose, CA | <a href="https://go.vansh.nyc/23N?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Mercedes-Benz in the UK | Software Developer Intern | San Jose, CA | <a href="https://go.vansh.nyc/24J?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
-| Lockheed Martin | Software Engineer Intern, Cyber 🇺🇸 | Hanover, MD | <a href="https://go.vansh.nyc/25k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Lockheed Martin | College Student Technical Intern 🇺🇸 | Manassas, VA | <a href="https://go.vansh.nyc/26C?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| ↳ | Software Engineer Intern, Cyber 🇺🇸 | Hanover, MD | <a href="https://go.vansh.nyc/25k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Learfield | Partner Intelligence Intern | Dallas, TX | <a href="https://go.vansh.nyc/25f?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Kontoor Brands | Data & Analytics Intern, Analytics & Data Governance | Greensboro, NC | <a href="https://go.vansh.nyc/25g?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Kira Learning | AI Research Engineer Intern | San Francisco, CA</br>New York, NY | <a href="https://go.vansh.nyc/256?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
