@@ -94860,5 +94860,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797860515,
+        "url": "https://go.vansh.nyc/26C",
+        "locations": [
+            "Manassas, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "College Student Technical Intern",
+        "source": "vanshb03",
+        "id": "53fe20c9-b657-4015-bed9-f2edf9761864",
+        "date_posted": 1797538014,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
