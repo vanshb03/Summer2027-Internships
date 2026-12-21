@@ -68,6 +68,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Insulet Corporation | Product Analytics Intern | United States | <a href="https://go.vansh.nyc/26T?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | <a href="https://go.vansh.nyc/26K?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Element Biosciences | Software Development Intern | San Diego, CA | <a href="https://go.vansh.nyc/271?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | <a href="https://go.vansh.nyc/273?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | AbbVie | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL | <a href="https://go.vansh.nyc/26u?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | SPX Technologies | IT Intern | Brentwood, MO | <a href="https://go.vansh.nyc/26t?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Spectrum Brands | AI & Automation Development Intern | United States | <a href="https://go.vansh.nyc/26k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |

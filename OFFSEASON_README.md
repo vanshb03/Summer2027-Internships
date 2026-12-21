@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| State Street | Software Engineer Intern, AI Engineering Technology | Boston, MA</br>Quincy, MA | <a href="https://go.vansh.nyc/272?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Teknor Apex Company | Analytics Engineer Co-op | Pawtucket, RI | <a href="https://go.vansh.nyc/24M?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | TechInsights | Junior Data Analyst Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/23T?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Prosper Global | Geospatial Analytics & Mapping Intern | Remote</br>United States | <a href="https://go.vansh.nyc/249?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
