@@ -53720,14 +53720,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794002933,
+        "date_updated": 1797867941,
         "url": "https://go.vansh.nyc/1lj",
         "locations": [
             "Austin, TX",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "fab2",
         "title": "Automation Software Engineering Intern",
         "source": "vanshb03",
@@ -53738,14 +53738,14 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794002933,
+        "date_updated": 1797867941,
         "url": "https://go.vansh.nyc/1lk",
         "locations": [
             "Austin, TX",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "fab2",
         "title": "Rust Software Engineering Intern, Chip Design Tools",
         "source": "vanshb03",
@@ -53774,14 +53774,14 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794002933,
+        "date_updated": 1797867941,
         "url": "https://go.vansh.nyc/1lm",
         "locations": [
             "Austin, TX",
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "fab2",
         "title": "Fab Software Engineering Intern",
         "source": "vanshb03",
