@@ -46,6 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Applied Research Associates | Data Science Intern 🇺🇸 | Alexandria, VA | <a href="https://go.vansh.nyc/26D?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern | Mason, OH | <a href="https://go.vansh.nyc/26v?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | ↳ | Strategic Student Program Software Engineering Intern | Costa Mesa, CA | <a href="https://go.vansh.nyc/26w?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | ↳ | Strategic Student Program AI Software Development Intern | Mason, OH | <a href="https://go.vansh.nyc/26x?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
