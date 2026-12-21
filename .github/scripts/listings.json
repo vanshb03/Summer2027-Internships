@@ -95013,5 +95013,57 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797883690,
+        "url": "https://go.vansh.nyc/26O",
+        "locations": [
+            "Boston, MA",
+            "Pittsburgh, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Motional",
+        "title": "Engineer Intern, Infrastructure, Onboard Operating System",
+        "source": "vanshb03",
+        "id": "cbb7459f-5fca-4086-ab15-86e65a0bfe42",
+        "date_posted": 1797872097,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797883690,
+        "url": "https://go.vansh.nyc/26P",
+        "locations": [
+            "Troy, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Henry Ford Health",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "54c95e11-f317-47db-8509-1ca8d26206d1",
+        "date_posted": 1797876726,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797883690,
+        "url": "https://go.vansh.nyc/26Q",
+        "locations": [
+            "Glen Rock, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SportsMed Physical Therapy",
+        "title": "Data & Reporting Analyst Intern",
+        "source": "vanshb03",
+        "id": "7d4ceaa9-919e-40d5-846c-b25573d10d40",
+        "date_posted": 1797882097,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
