@@ -26531,13 +26531,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1797882299,
         "url": "https://go.vansh.nyc/Lr",
         "locations": [
             "Pittsburgh, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Aerotech",
         "title": "Electrical/Computer Engineering Co-op",
         "source": "vanshb03",
@@ -49989,13 +49989,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793821139,
+        "date_updated": 1797882299,
         "url": "https://go.vansh.nyc/1gY",
         "locations": [
             "Berkeley, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Terranova",
         "title": "AI Intern",
         "source": "vanshb03",
@@ -94976,6 +94976,40 @@
         "source": "vanshb03",
         "id": "71d56453-8ec2-4b0d-b543-76a785577816",
         "date_posted": 1797874111,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797881903,
+        "url": "https://go.vansh.nyc/26M",
+        "locations": [
+            "Irving, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "New Western Acquisitions",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "87918a3a-69fa-4d43-b9e9-40893fc5fad3",
+        "date_posted": 1797880420,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797881903,
+        "url": "https://go.vansh.nyc/26N",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PURIS",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "8d0d2522-5fe2-42a9-a5b2-7eb84a15e351",
+        "date_posted": 1797880625,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
