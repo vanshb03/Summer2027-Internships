@@ -27686,13 +27686,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1797886007,
         "url": "https://go.vansh.nyc/Mt",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Coinbase",
         "title": "Analytics Engineer Intern",
         "source": "vanshb03",
@@ -95062,6 +95062,40 @@
         "source": "vanshb03",
         "id": "7d4ceaa9-919e-40d5-846c-b25573d10d40",
         "date_posted": 1797882097,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797885567,
+        "url": "https://go.vansh.nyc/26T",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Insulet Corporation",
+        "title": "Product Analytics Intern",
+        "source": "vanshb03",
+        "id": "e58d9ce2-c607-4e71-b16b-0fd240dd63b8",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797885567,
+        "url": "https://go.vansh.nyc/26U",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Business & Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "e3690091-6746-46e9-9647-b0e612ae5c8d",
+        "date_posted": 1797883381,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
