@@ -82282,13 +82282,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796423967,
+        "date_updated": 1797871493,
         "url": "https://go.vansh.nyc/1SB",
         "locations": [
             "Denver, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lux Aeterna",
         "title": "Software Engineering Intern, Ground & Operations",
         "source": "vanshb03",
@@ -90085,13 +90085,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1797354496,
+        "date_updated": 1797871493,
         "url": "https://go.vansh.nyc/21o",
         "locations": [
             "Overland Park, KS"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Quest Analytics",
         "title": "Data Engineer Intern",
         "source": "vanshb03",
