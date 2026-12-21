@@ -46,9 +46,12 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| SportsMed Physical Therapy | Data & Reporting Analyst Intern | Glen Rock, NJ | <a href="https://go.vansh.nyc/26Q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | PURIS | Software Engineer Intern | Minneapolis, MN | <a href="https://go.vansh.nyc/26N?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | New Western Acquisitions | Software Development Intern | Irving, TX | <a href="https://go.vansh.nyc/26M?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
-| Motional | Engineer Intern, Infrastructure, Data Foundry | Pittsburgh, PA | <a href="https://go.vansh.nyc/26E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| Motional | Engineer Intern, Infrastructure, Onboard Operating System | Boston, MA</br>Pittsburgh, PA | <a href="https://go.vansh.nyc/26O?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | Engineer Intern, Infrastructure, Data Foundry | Pittsburgh, PA | <a href="https://go.vansh.nyc/26E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| Henry Ford Health | Data Analytics Intern | Troy, MI | <a href="https://go.vansh.nyc/26P?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Centerfield | Software Engineer Intern | Los Angeles, CA | <a href="https://go.vansh.nyc/26L?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Applied Research Associates | Computational Science Intern | Alexandria, VA | <a href="https://go.vansh.nyc/26F?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | ↳ | Data Science Intern 🇺🇸 | Alexandria, VA | <a href="https://go.vansh.nyc/26D?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
