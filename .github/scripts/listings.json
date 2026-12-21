@@ -94741,5 +94741,107 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797815304,
+        "url": "https://go.vansh.nyc/26u",
+        "locations": [
+            "North Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AbbVie",
+        "title": "Undergraduate Business Technology Solutions Intern, Data & Software Engineering",
+        "source": "vanshb03",
+        "id": "5153c339-fd53-452c-94b5-ebf851391450",
+        "date_posted": 1797802437,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797815505,
+        "url": "https://go.vansh.nyc/26v",
+        "locations": [
+            "Mason, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program Software Development Intern",
+        "source": "vanshb03",
+        "id": "ebcc48a0-2e01-4b32-bda0-d3f88712b3a9",
+        "date_posted": 1797815333,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797815505,
+        "url": "https://go.vansh.nyc/26w",
+        "locations": [
+            "Costa Mesa, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "241a5662-6790-4ed7-b79d-ed052f6169e7",
+        "date_posted": 1797815333,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797815505,
+        "url": "https://go.vansh.nyc/26x",
+        "locations": [
+            "Mason, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program AI Software Development Intern",
+        "source": "vanshb03",
+        "id": "7323b04c-e1cc-4978-8612-018ffb24be11",
+        "date_posted": 1797815333,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797815505,
+        "url": "https://go.vansh.nyc/26y",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program Infrastructure Security Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "b41a981e-205b-4439-a860-80f36ca76fec",
+        "date_posted": 1797815333,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797815505,
+        "url": "https://go.vansh.nyc/26z",
+        "locations": [
+            "Maryland Heights, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens Digital Industries Software",
+        "title": "Strategic Student Program Software Development Intern",
+        "source": "vanshb03",
+        "id": "c4779c8d-e853-4e8d-b736-1783bcf8d137",
+        "date_posted": 1797815333,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
