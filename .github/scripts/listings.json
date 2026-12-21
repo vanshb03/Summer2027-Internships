@@ -80498,13 +80498,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1796285207,
+        "date_updated": 1797869778,
         "url": "https://go.vansh.nyc/1QG",
         "locations": [
             "McLean, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Attain Partners",
         "title": "Data Analytics Intern",
         "source": "vanshb03",
@@ -83966,13 +83966,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796690244,
+        "date_updated": 1797869778,
         "url": "https://go.vansh.nyc/1Uw",
         "locations": [
             "Brea, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "RAVE Aerospace",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -89108,13 +89108,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797287775,
+        "date_updated": 1797869778,
         "url": "https://go.vansh.nyc/20e",
         "locations": [
             "Brea, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "RAVE Aerospace",
         "title": "Engineering Analytics Intern",
         "source": "vanshb03",
@@ -94891,6 +94891,40 @@
         "source": "vanshb03",
         "id": "08d3baae-e7d4-42ec-9e70-c29a240534a6",
         "date_posted": 1797865696,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797869304,
+        "url": "https://go.vansh.nyc/26E",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Motional",
+        "title": "Engineer Intern, Infrastructure, Data Foundry",
+        "source": "vanshb03",
+        "id": "3fae6dbd-f618-4aa9-b48c-04be2f75a24a",
+        "date_posted": 1797863557,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797869304,
+        "url": "https://go.vansh.nyc/26F",
+        "locations": [
+            "Alexandria, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Applied Research Associates",
+        "title": "Computational Science Intern",
+        "source": "vanshb03",
+        "id": "e8794d99-82d5-4173-9ad0-eb45753b4533",
+        "date_posted": 1797867210,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
