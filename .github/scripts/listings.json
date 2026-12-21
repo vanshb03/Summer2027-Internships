@@ -11561,13 +11561,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792370268,
+        "date_updated": 1797893082,
         "url": "https://go.vansh.nyc/b3",
         "locations": [
             "Redondo Beach, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Impulse Space",
         "title": "Enterprise Software Engineer Intern",
         "source": "vanshb03",
@@ -95130,6 +95130,23 @@
         "source": "vanshb03",
         "id": "ecc5960a-6baa-443f-b33b-5841cd5056c4",
         "date_posted": 1797876726,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797892812,
+        "url": "https://go.vansh.nyc/271",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Element Biosciences",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "871e2ad7-a1af-4953-9808-2e37f332e112",
+        "date_posted": 1797811200,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
