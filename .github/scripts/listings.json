@@ -39551,13 +39551,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793491587,
+        "date_updated": 1797880540,
         "url": "https://go.vansh.nyc/13i",
         "locations": [
             "Los Angeles, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Parallel Systems",
         "title": "Product Management Intern",
         "source": "vanshb03",
@@ -87330,13 +87330,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797019773,
+        "date_updated": 1797880540,
         "url": "https://go.vansh.nyc/1Ym",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartsheet",
         "title": "Software Engineering Intern, AI Experience Team",
         "source": "vanshb03",
@@ -92013,13 +92013,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797476760,
+        "date_updated": 1797880540,
         "url": "https://go.vansh.nyc/23s",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartsheet",
         "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
         "source": "vanshb03",
@@ -94942,6 +94942,40 @@
         "source": "vanshb03",
         "id": "c3c75b58-863b-415d-af27-637a3014b81f",
         "date_posted": 1797878293,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797880096,
+        "url": "https://go.vansh.nyc/26K",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "General Dynamics Information Technology",
+        "title": "Data Analytics Associate Intern",
+        "source": "vanshb03",
+        "id": "20ca20a7-547c-4947-af34-5c4376f7275f",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797880265,
+        "url": "https://go.vansh.nyc/26L",
+        "locations": [
+            "Los Angeles, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Centerfield",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "71d56453-8ec2-4b0d-b543-76a785577816",
+        "date_posted": 1797874111,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
