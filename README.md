@@ -52,11 +52,13 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | New Western Acquisitions | Software Development Intern | Irving, TX | <a href="https://go.vansh.nyc/26M?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Motional | Engineer Intern, Infrastructure, Onboard Operating System | Boston, MA</br>Pittsburgh, PA | <a href="https://go.vansh.nyc/26O?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | ↳ | Engineer Intern, Infrastructure, Data Foundry | Pittsburgh, PA | <a href="https://go.vansh.nyc/26E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
-| Henry Ford Health | Data Analytics Intern | Troy, MI | <a href="https://go.vansh.nyc/26P?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| Henry Ford Health | College Data Analytics Intern | Troy, MI | <a href="https://go.vansh.nyc/26X?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | Data Analytics Intern | Troy, MI | <a href="https://go.vansh.nyc/26P?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Centerfield | Software Engineer Intern | Los Angeles, CA | <a href="https://go.vansh.nyc/26L?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Applied Research Associates | Computational Science Intern | Alexandria, VA | <a href="https://go.vansh.nyc/26F?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | ↳ | Data Science Intern 🇺🇸 | Alexandria, VA | <a href="https://go.vansh.nyc/26D?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Acima | Cybersecurity Intern | Plano, TX | <a href="https://go.vansh.nyc/26J?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| Taleo Social Sourcing | Computational Design Intern | Omaha, NE | <a href="https://go.vansh.nyc/26W?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern | Mason, OH | <a href="https://go.vansh.nyc/26v?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | ↳ | Strategic Student Program Software Engineering Intern | Costa Mesa, CA | <a href="https://go.vansh.nyc/26w?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | ↳ | Strategic Student Program AI Software Development Intern | Mason, OH | <a href="https://go.vansh.nyc/26x?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
