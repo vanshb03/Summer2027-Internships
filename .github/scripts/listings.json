@@ -95150,5 +95150,40 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797894524,
+        "url": "https://go.vansh.nyc/272",
+        "locations": [
+            "Boston, MA",
+            "Quincy, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "State Street",
+        "title": "Software Engineer Intern, AI Engineering Technology",
+        "source": "vanshb03",
+        "id": "0a77b1ee-3c48-439f-ae2b-b6934f9dcf62",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797894524,
+        "url": "https://go.vansh.nyc/273",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Callaway Golf",
+        "title": "Artificial Intelligence Intern",
+        "source": "vanshb03",
+        "id": "98e0f684-7902-4748-8dfd-2fcf984edc89",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
