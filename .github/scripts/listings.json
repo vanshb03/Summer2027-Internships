@@ -44798,13 +44798,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793662521,
+        "date_updated": 1797875064,
         "url": "https://go.vansh.nyc/1bi",
         "locations": [
             "Torrance, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Divergent Technologies",
         "title": "Production Business Intelligence Intern",
         "source": "vanshb03",
@@ -51077,13 +51077,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793873370,
+        "date_updated": 1797875064,
         "url": "https://go.vansh.nyc/1id",
         "locations": [
             "Albuquerque, NM"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Stellar Science",
         "title": "Scientific Software Developer Co-op",
         "source": "vanshb03",
@@ -81748,13 +81748,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796342849,
+        "date_updated": 1797875064,
         "url": "https://go.vansh.nyc/1RW",
         "locations": [
             "Mukilteo, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Pacific Defense",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -81816,13 +81816,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796344955,
+        "date_updated": 1797875064,
         "url": "https://go.vansh.nyc/1S1",
         "locations": [
             "Mukilteo, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Pacific Defense",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -84552,13 +84552,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796760542,
+        "date_updated": 1797875064,
         "url": "https://go.vansh.nyc/1Va",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "The American Housing Corporation",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
