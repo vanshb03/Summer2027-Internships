@@ -47634,13 +47634,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793740130,
+        "date_updated": 1797878738,
         "url": "https://go.vansh.nyc/1eg",
         "locations": [
             "Toronto, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "EQ Bank",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -84484,13 +84484,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796758753,
+        "date_updated": 1797878738,
         "url": "https://go.vansh.nyc/1V5",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartsheet",
         "title": "Software Engineering Intern, Knowledge Graph",
         "source": "vanshb03",
@@ -85408,13 +85408,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796854140,
+        "date_updated": 1797878738,
         "url": "https://go.vansh.nyc/1Wc",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartsheet",
         "title": "Software Engineering Intern, Agent Engineering",
         "source": "vanshb03",
@@ -86213,13 +86213,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796938790,
+        "date_updated": 1797878738,
         "url": "https://go.vansh.nyc/1X9",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Smartsheet",
         "title": "Software Engineering Intern, Resource Management Team",
         "source": "vanshb03",
@@ -94925,6 +94925,23 @@
         "source": "vanshb03",
         "id": "e8794d99-82d5-4173-9ad0-eb45753b4533",
         "date_posted": 1797867210,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797878409,
+        "url": "https://go.vansh.nyc/26J",
+        "locations": [
+            "Plano, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Acima",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "c3c75b58-863b-415d-af27-637a3014b81f",
+        "date_posted": 1797878293,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
