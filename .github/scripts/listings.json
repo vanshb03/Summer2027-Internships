@@ -78451,7 +78451,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796171781,
+        "date_updated": 1797833749,
         "url": "https://go.vansh.nyc/1Ow",
         "locations": [
             "Louisville, KY",
@@ -78459,7 +78459,7 @@
             "Allentown, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "PPL",
         "title": "AI Governance & Automation Intern",
         "source": "vanshb03",
