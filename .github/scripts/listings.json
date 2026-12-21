@@ -88354,7 +88354,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797224906,
+        "date_updated": 1797862513,
         "url": "https://go.vansh.nyc/1Zt",
         "locations": [
             "Middletown, PA",
@@ -88362,7 +88362,7 @@
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Vizo Financial Corporate Credit Union",
         "title": "Software Development Intern",
         "source": "vanshb03",
