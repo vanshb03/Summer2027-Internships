@@ -80566,13 +80566,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796285208,
+        "date_updated": 1797983152,
         "url": "https://go.vansh.nyc/1QK",
         "locations": [
             "Foster City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Zoox",
         "title": "Software Engineer Intern, Mobile Developer Experience",
         "source": "vanshb03",
@@ -95752,6 +95752,142 @@
         "source": "vanshb03",
         "id": "8ab0abf1-03c2-4f97-aead-eb80a16d42fa",
         "date_posted": 1797962934,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797982693,
+        "url": "https://go.vansh.nyc/27H",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CYLNDR Studios",
+        "title": "Junior Developer Intern",
+        "source": "vanshb03",
+        "id": "14a15b5c-04f4-4495-b926-b477f064fa85",
+        "date_posted": 1797976162,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797982693,
+        "url": "https://go.vansh.nyc/27I",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tapestry",
+        "title": "Software Engineer Intern, Backend",
+        "source": "vanshb03",
+        "id": "7c7095e2-91ed-411f-9814-b9f43ae88217",
+        "date_posted": 1797976675,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797982693,
+        "url": "https://go.vansh.nyc/27J",
+        "locations": [
+            "Burnaby, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Encepta",
+        "title": "Software Developer Co-op",
+        "source": "vanshb03",
+        "id": "9d2bfc92-b3c4-410d-927d-62768e3f74b3",
+        "date_posted": 1797980691,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797982693,
+        "url": "https://go.vansh.nyc/27K",
+        "locations": [
+            "Burnaby, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Encepta",
+        "title": "Data Architecture Co-op",
+        "source": "vanshb03",
+        "id": "46ce7760-f128-4d08-ae45-ec4f5d4dd811",
+        "date_posted": 1797980692,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797982840,
+        "url": "https://go.vansh.nyc/27L",
+        "locations": [
+            "Boise, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "WPS",
+        "title": "Applications Integration Intern",
+        "source": "vanshb03",
+        "id": "b6cd379e-22f6-4042-8bf6-8fae8ed63d4c",
+        "date_posted": 1797887052,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797982892,
+        "url": "https://go.vansh.nyc/27M",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Coherent Corp.",
+        "title": "Supply Chain Data Management & APS Readiness Intern",
+        "source": "vanshb03",
+        "id": "2721826f-e27e-434e-9574-9a6e39f8aa00",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797982892,
+        "url": "https://go.vansh.nyc/27N",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Element Biosciences",
+        "title": "Embedded System Intern",
+        "source": "vanshb03",
+        "id": "f09b9ac6-bdae-4a9e-aa79-a7e61cfb1941",
+        "date_posted": 1797973284,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797982892,
+        "url": "https://go.vansh.nyc/27O",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kepler Communications Inc.",
+        "title": "Embedded Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "0ffaf923-0785-4b2e-a613-08cee15c9175",
+        "date_posted": 1797976119,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
