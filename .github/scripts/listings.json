@@ -95219,5 +95219,107 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797898100,
+        "url": "https://go.vansh.nyc/278",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Baxter International",
+        "title": "Embedded Software Intern, R&D",
+        "source": "vanshb03",
+        "id": "9c392c4c-3f15-469c-ab27-20bf9eeff155",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797898100,
+        "url": "https://go.vansh.nyc/279",
+        "locations": [
+            "Round Lake, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Baxter International",
+        "title": "Research and Development Intern, Embedded Software",
+        "source": "vanshb03",
+        "id": "80308b23-85b5-4b23-9df6-a6bc8010bf66",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797898100,
+        "url": "https://go.vansh.nyc/27a",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ryder System",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "2ce3988f-1276-41fd-854f-d5f1f23a398f",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797898100,
+        "url": "https://go.vansh.nyc/27b",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Echo Neurotechnologies",
+        "title": "Machine Learning Intern",
+        "source": "vanshb03",
+        "id": "01b3cf10-11af-4df2-abad-227bbb343775",
+        "date_posted": 1797893733,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797898100,
+        "url": "https://go.vansh.nyc/27c",
+        "locations": [
+            "Lexington Park, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ManTech",
+        "title": "C/C++ Developer Intern",
+        "source": "vanshb03",
+        "id": "9690a79a-9ec5-4f38-8920-ef94b6ac7d82",
+        "date_posted": 1797896296,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797898204,
+        "url": "https://go.vansh.nyc/27d",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RaceTrac",
+        "title": "Payment Analytics Intern",
+        "source": "vanshb03",
+        "id": "d6c76f7e-4efe-4cab-9661-ca8620a8b5c5",
+        "date_posted": 1795996800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
