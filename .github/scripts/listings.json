@@ -95511,5 +95511,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1797948483,
+        "url": "https://go.vansh.nyc/27p",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kodiak Robotics",
+        "title": "Software Intern",
+        "source": "vanshb03",
+        "id": "364ca451-0244-444f-bc7a-e4cce39a70b6",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
