@@ -46,6 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Bosch | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA | <a href="https://go.vansh.nyc/27t?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | SportsMed Physical Therapy | Data & Reporting Analyst Intern | Glen Rock, NJ | <a href="https://go.vansh.nyc/26Q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Rolls-Royce Motorcars | Software Engineer Co-op, Data/AI | Greenville, SC | <a href="https://go.vansh.nyc/27i?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | ↳ | Digitalization Software Developer Intern | Woodruff, SC | <a href="https://go.vansh.nyc/27j?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
@@ -77,6 +78,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Strategic Student Program Software Development Intern | Maryland Heights, MO | <a href="https://go.vansh.nyc/26z?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Sandia National Laboratories | Intern Rd Undergraduate Summer Computer Science Research Institute Csri Onsite 🇺🇸 | Albuquerque, NM | <a href="https://go.vansh.nyc/26B?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Ryder System | AI Intern | Remote</br>United States | <a href="https://go.vansh.nyc/27a?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/27s?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Insulet Corporation | Product Analytics Intern | United States | <a href="https://go.vansh.nyc/26T?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | <a href="https://go.vansh.nyc/26K?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Element Biosciences | Software Development Intern | San Diego, CA | <a href="https://go.vansh.nyc/271?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
