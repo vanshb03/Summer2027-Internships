@@ -423,7 +423,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | National Laboratory of the Rockies | Undergraduate/Graduate Cyber Security Research Intern, 5G | Golden, CO | <a href="https://go.vansh.nyc/1nS?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 04 |
 | First Solar (US) | Software Engineer Intern | Perrysburg, OH | <a href="https://go.vansh.nyc/Vk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 04 |
 | Marvell | Firmware Engineer Intern | Ottawa, Canada | <a href="https://go.vansh.nyc/Ej?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 01 |
-| Rivian | Design Verification Co-op, Neural Engine | Palo Alto, CA | <a href="https://go.vansh.nyc/E5?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
 | Peraton | Software Engineering Co-op | San Diego, CA | <a href="https://go.vansh.nyc/1o9?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
 | Plot Technologies | Applied AI Co-op | New York, NY | <a href="https://go.vansh.nyc/1eP?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 29 |
 | Honeywell | Artificial Intelligence/Machine Learning Co-op | United States | <a href="https://go.vansh.nyc/1o5?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 29 |
@@ -898,7 +897,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Stand Together | Analytics Intern | Chicago, IL | 🔒 | Oct 01 |
 | Regeneron Pharmaceuticals | Data Science & Digital Innovation Co-op, Preclinical Manufacturing & Research IT | Tarrytown, NY | 🔒 | Oct 01 |
 | Skyband Systems | Software Engineer Intern | Kirkland, WA | 🔒 | Sep 30 |
-| Rivian | Engineering Co-op, Machine Learning Hardware | Palo Alto, CA | 🔒 | Sep 30 |
+| Rivian | Design Verification Co-op, Neural Engine | Palo Alto, CA | 🔒 | Sep 30 |
+| ↳ | Engineering Co-op, Machine Learning Hardware | Palo Alto, CA | 🔒 | Sep 30 |
 | ↳ | Engineer Co-op, Design-for-Test | Palo Alto, CA | 🔒 | Sep 30 |
 | Cisco | Software Engineer II Co-op | Maynard, MA | 🔒 | Sep 30 |
 | ↳ | Software Engineer I Co-op | Maynard, MA | 🔒 | Sep 30 |
