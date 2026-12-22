@@ -95290,13 +95290,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797898100,
+        "date_updated": 1797947227,
         "url": "https://go.vansh.nyc/27c",
         "locations": [
             "Lexington Park, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ManTech",
         "title": "C/C++ Developer Intern",
         "source": "vanshb03",
