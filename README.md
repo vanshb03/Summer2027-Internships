@@ -522,7 +522,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | University of Phoenix | Application Engineer Intern | Remote</br>United States | <a href="https://go.vansh.nyc/20G?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | Trace3 | Software Engineer Intern | Colorado Springs, CO | <a href="https://go.vansh.nyc/1Up?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | The Aerospace Corporation | Data Engineer Intern | Chantilly, VA | <a href="https://go.vansh.nyc/1Vz?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
-| Textron | Software Engineer 1 Intern | Hunt Valley, MD</br>Cockeysville, MD | <a href="https://go.vansh.nyc/1U1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | Takeda | R&D Quality Data Science Intern | Lexington, MA | <a href="https://go.vansh.nyc/1V2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | T-Mobile | Software Engineering Intern, AI & Data Intelligence | Bellevue, WA | <a href="https://go.vansh.nyc/1Vu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | State of North Carolina | Application Development Intern | United States | <a href="https://go.vansh.nyc/1U9?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
@@ -2628,6 +2627,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Gd Ais | Software Engineer Intern, Crypto and Cross Domain Solutions 🇺🇸 | Scottsdale, AZ | 🔒 | Dec 08 |
 | Absci | AI Research Intern, Antibody Design | New York, NY | 🔒 | Dec 08 |
 | ViaSat | Cybersecurity Software Engineer Intern | Carlsbad, CA | 🔒 | Dec 07 |
+| Textron | Software Engineer 1 Intern | Hunt Valley, MD</br>Cockeysville, MD | 🔒 | Dec 07 |
 | Smartsheet | Software Engineering Intern, Subscriptions Team | Bellevue, WA | 🔒 | Dec 07 |
 | ↳ | Software Engineering Intern, Vsactual | Bellevue, WA | 🔒 | Dec 07 |
 | ↳ | Software Engineer Intern, Find Team | Bellevue, WA | 🔒 | Dec 07 |
