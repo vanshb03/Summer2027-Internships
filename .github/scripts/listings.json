@@ -59482,13 +59482,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794330527,
+        "date_updated": 1797968673,
         "url": "https://go.vansh.nyc/1rx",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Substrate",
         "title": "Systems Software Engineer Intern",
         "source": "vanshb03",
@@ -82573,13 +82573,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796431020,
+        "date_updated": 1797968673,
         "url": "https://go.vansh.nyc/1SY",
         "locations": [
             "Bellevue, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TerraPower",
         "title": "Digital Twin Developer Intern",
         "source": "vanshb03",
@@ -95632,6 +95632,23 @@
         "source": "vanshb03",
         "id": "59c710f5-4566-4972-8392-5ce90093fb17",
         "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797968279,
+        "url": "https://go.vansh.nyc/27y",
+        "locations": [
+            "Harrisburg, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Phoenix Contact",
+        "title": "Business Intelligence Intern",
+        "source": "vanshb03",
+        "id": "20b7cf95-c8a0-405c-84ee-e33a4b038bc8",
+        "date_posted": 1797958559,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
