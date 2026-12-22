@@ -9223,13 +9223,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1797979522,
         "url": "https://go.vansh.nyc/8Q",
         "locations": [
             "Perry, OK"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "The Toro Company",
         "title": "IT Business Analyst Intern, Ditch Witch",
         "source": "vanshb03",
@@ -95735,6 +95735,23 @@
         "source": "vanshb03",
         "id": "e7665161-924e-44d9-a84e-0f405498b618",
         "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797979251,
+        "url": "https://go.vansh.nyc/27G",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "T-Mobile",
+        "title": "CyberSecurity Engineer Intern",
+        "source": "vanshb03",
+        "id": "8ab0abf1-03c2-4f97-aead-eb80a16d42fa",
+        "date_posted": 1797962934,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
