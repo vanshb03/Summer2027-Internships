@@ -95356,5 +95356,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797905482,
+        "url": "https://go.vansh.nyc/27g",
+        "locations": [
+            "Research Triangle Park, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cisco",
+        "title": "Site Reliability Engineer I Intern",
+        "source": "vanshb03",
+        "id": "9ae72b16-a89b-463c-81a3-9b59558f5bb0",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
