@@ -95704,5 +95704,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797977291,
+        "url": "https://go.vansh.nyc/27D",
+        "locations": [
+            "Pottstown, PA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "AeroVironment",
+        "title": "Software Engineering Intern, Underwater Robotics",
+        "source": "vanshb03",
+        "id": "393ac784-a3d1-4e5f-9d78-17a0dffb00b0",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797977291,
+        "url": "https://go.vansh.nyc/27E",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Amentum",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "e7665161-924e-44d9-a84e-0f405498b618",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
