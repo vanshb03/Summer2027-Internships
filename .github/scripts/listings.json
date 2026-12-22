@@ -95477,5 +95477,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797915903,
+        "url": "https://go.vansh.nyc/27n",
+        "locations": [
+            "Palm Beach Gardens, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TMRW Sports",
+        "title": "Technical Intern, AI & Business Solutions",
+        "source": "vanshb03",
+        "id": "1cc2a04c-c678-431d-9b87-31be0df4c9b2",
+        "date_posted": 1795120190,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1797916088,
+        "url": "https://go.vansh.nyc/27o",
+        "locations": [
+            "Somerset, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "BEUMER Group",
+        "title": "AI Development Intern",
+        "source": "vanshb03",
+        "id": "0e676690-437a-480d-bee9-8fc9caa7c0da",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
