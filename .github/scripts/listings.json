@@ -37886,13 +37886,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793403332,
+        "date_updated": 1797975872,
         "url": "https://go.vansh.nyc/11w",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Elucid",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -83520,14 +83520,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796661378,
+        "date_updated": 1797975872,
         "url": "https://go.vansh.nyc/1U1",
         "locations": [
             "Hunt Valley, MD",
             "Cockeysville, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Textron",
         "title": "Software Engineer 1 Intern",
         "source": "vanshb03",
