@@ -95322,5 +95322,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797899932,
+        "url": "https://go.vansh.nyc/27e",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Acuity",
+        "title": "Data & Business Analyst Intern",
+        "source": "vanshb03",
+        "id": "b2470b10-936d-41aa-afbb-3ffa1620b2c6",
+        "date_posted": 1797897425,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797899932,
+        "url": "https://go.vansh.nyc/27f",
+        "locations": [
+            "Irving, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Riddell",
+        "title": "AI and Automation Intern",
+        "source": "vanshb03",
+        "id": "464ce26e-d453-4007-a99a-10a604922dc7",
+        "date_posted": 1797897983,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
