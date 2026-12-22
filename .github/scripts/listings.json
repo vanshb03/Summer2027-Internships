@@ -24515,13 +24515,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793016276,
+        "date_updated": 1797965173,
         "url": "https://go.vansh.nyc/Hh",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Controls, Automation & Embedded Software Intern",
         "source": "vanshb03",
@@ -25480,13 +25480,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793021626,
+        "date_updated": 1797965173,
         "url": "https://go.vansh.nyc/Jb",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineer Co-op, Product Lifecycle Management",
         "source": "vanshb03",
@@ -95581,6 +95581,40 @@
         "source": "vanshb03",
         "id": "a3d46485-87aa-489a-9068-70fab426033c",
         "date_posted": 1797948077,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797964914,
+        "url": "https://go.vansh.nyc/27u",
+        "locations": [
+            "Round Lake, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Takeda",
+        "title": "Business Excellence Intern",
+        "source": "vanshb03",
+        "id": "6611ed48-983f-4b15-a813-f660c044109f",
+        "date_posted": 1797878487,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797964914,
+        "url": "https://go.vansh.nyc/27v",
+        "locations": [
+            "Aiken, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Savannah River National Laboratory",
+        "title": "Global Security Software Engineer Undergraduate Intern",
+        "source": "vanshb03",
+        "id": "226a7295-5b31-483d-a568-e13aa0de3dee",
+        "date_posted": 1797897600,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
