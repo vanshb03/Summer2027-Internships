@@ -95550,5 +95550,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797957302,
+        "url": "https://go.vansh.nyc/27s",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "Treasury Accounting AI Solution Engineer Intern",
+        "source": "vanshb03",
+        "id": "814da04e-d264-4b37-8fa8-799249196dad",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797957514,
+        "url": "https://go.vansh.nyc/27t",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bosch",
+        "title": "Software Engineer Intern, Agentic AI Platform",
+        "source": "vanshb03",
+        "id": "a3d46485-87aa-489a-9068-70fab426033c",
+        "date_posted": 1797948077,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
