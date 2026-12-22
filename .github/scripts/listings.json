@@ -7854,13 +7854,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1787327082,
+        "date_updated": 1797972279,
         "url": "https://go.vansh.nyc/7y",
         "locations": [
             "Delaware, OH"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Vertiv",
         "title": "Product Management Intern, MBA",
         "source": "vanshb03",
