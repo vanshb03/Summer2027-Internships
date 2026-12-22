@@ -21075,13 +21075,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1797966884,
         "url": "https://go.vansh.nyc/E5",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Design Verification Co-op, Neural Engine",
         "source": "vanshb03",
@@ -24532,13 +24532,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793016276,
+        "date_updated": 1797966884,
         "url": "https://go.vansh.nyc/Hi",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -24549,13 +24549,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793016276,
+        "date_updated": 1797966884,
         "url": "https://go.vansh.nyc/Hj",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Artificial Intelligence, Machine Learning, & Data Intern",
         "source": "vanshb03",
@@ -24566,13 +24566,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793016276,
+        "date_updated": 1797966884,
         "url": "https://go.vansh.nyc/Hk",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Rivian",
         "title": "Cybersecurity Intern",
         "source": "vanshb03",
@@ -95614,6 +95614,23 @@
         "title": "Global Security Software Engineer Undergraduate Intern",
         "source": "vanshb03",
         "id": "226a7295-5b31-483d-a568-e13aa0de3dee",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797966622,
+        "url": "https://go.vansh.nyc/27x",
+        "locations": [
+            "Idaho Falls, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Idaho National Laboratory",
+        "title": "Embedded Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "59c710f5-4566-4972-8392-5ce90093fb17",
         "date_posted": 1797897600,
         "company_url": "",
         "is_visible": true,
