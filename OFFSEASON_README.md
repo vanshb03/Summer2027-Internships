@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| BEUMER Group | AI Development Intern | Somerset, NJ | <a href="https://go.vansh.nyc/27o?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | State Street | Software Engineer Intern, AI Engineering Technology | Boston, MA</br>Quincy, MA | <a href="https://go.vansh.nyc/272?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Teknor Apex Company | Analytics Engineer Co-op | Pawtucket, RI | <a href="https://go.vansh.nyc/24M?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | TechInsights | Junior Data Analyst Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/23T?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
@@ -161,6 +162,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | AFL | Web Design/Development Intern | Duncan, SC | <a href="https://go.vansh.nyc/1Fd?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | TMX Group | DevOps Analyst Intern | Montreal, Canada | <a href="https://go.vansh.nyc/1FF?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
 | ↳ | Junior Vulnerability Management Analyst Intern | Toronto, Canada | <a href="https://go.vansh.nyc/1Fp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
+| TMRW Sports | Technical Intern, AI & Business Solutions | Palm Beach Gardens, FL | <a href="https://go.vansh.nyc/27n?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
 | REXA | Software Engineer Intern | Middleborough, MA | <a href="https://go.vansh.nyc/1Eg?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
 | Peripheral | Software Engineering Intern, Viewer | Toronto, Canada | <a href="https://go.vansh.nyc/1CX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
 | MDA | Engineering Student Intern, AI/ML Specialist | Richmond, Canada | <a href="https://go.vansh.nyc/1DO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 19 |
