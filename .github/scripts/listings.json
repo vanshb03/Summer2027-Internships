@@ -16731,13 +16731,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792731778,
+        "date_updated": 1797909346,
         "url": "https://go.vansh.nyc/fS",
         "locations": [
             "Acton, MA"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Insulet Corporation",
         "title": "Software Development Engineer in Test Co-op",
         "source": "vanshb03",
@@ -16816,13 +16816,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792731778,
+        "date_updated": 1797909346,
         "url": "https://go.vansh.nyc/fX",
         "locations": [
             "Research Triangle Park, NC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cisco",
         "title": "Software Consulting Engineer I Intern",
         "source": "vanshb03",
@@ -95370,6 +95370,110 @@
         "source": "vanshb03",
         "id": "9ae72b16-a89b-463c-81a3-9b59558f5bb0",
         "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797908900,
+        "url": "https://go.vansh.nyc/27h",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bosch",
+        "title": "Foundation Models Intern, AI/ML",
+        "source": "vanshb03",
+        "id": "cb84d892-86fb-49b6-9b25-7810a3e3719b",
+        "date_posted": 1797898439,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797908900,
+        "url": "https://go.vansh.nyc/27i",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rolls-Royce Motorcars",
+        "title": "Software Engineer Co-op, Data/AI",
+        "source": "vanshb03",
+        "id": "d6e74f28-21a1-4672-9e97-b09a30af6e01",
+        "date_posted": 1797905704,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797908900,
+        "url": "https://go.vansh.nyc/27j",
+        "locations": [
+            "Woodruff, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rolls-Royce Motorcars",
+        "title": "Digitalization Software Developer Intern",
+        "source": "vanshb03",
+        "id": "9bbf3f69-b86d-439d-af60-19201fb63f6a",
+        "date_posted": 1797905705,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797908900,
+        "url": "https://go.vansh.nyc/27k",
+        "locations": [
+            "Woodruff, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rolls-Royce Motorcars",
+        "title": "Production Digitalization Intern, Data/Computer Science",
+        "source": "vanshb03",
+        "id": "2b4833ab-577d-4188-bac0-3f6d00e107bf",
+        "date_posted": 1797905706,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797908900,
+        "url": "https://go.vansh.nyc/27l",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rolls-Royce Motorcars",
+        "title": "IT Innovation & Research Intern",
+        "source": "vanshb03",
+        "id": "f4efbfad-28f6-42c2-a25d-c532e1af80de",
+        "date_posted": 1797905711,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797909061,
+        "url": "https://go.vansh.nyc/27m",
+        "locations": [
+            "Bellevue, WA",
+            "Overland Park, KS",
+            "Frisco, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "T-Mobile",
+        "title": "CSOC Intern",
+        "source": "vanshb03",
+        "id": "b120d544-7c02-48b3-bc7d-07b44213a152",
+        "date_posted": 1797721532,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
