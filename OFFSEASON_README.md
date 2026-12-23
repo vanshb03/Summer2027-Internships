@@ -45,6 +45,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Tapestry | Software Engineer Intern, Backend | New York, NY | <a href="https://go.vansh.nyc/27I?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Nowadays | Product Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/282?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
+| MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op, Group 11-80 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/285?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Encepta | Software Developer Co-op | Burnaby, Canada | <a href="https://go.vansh.nyc/27J?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | ↳ | Data Architecture Co-op | Burnaby, Canada | <a href="https://go.vansh.nyc/27K?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | BEUMER Group | AI Development Intern | Somerset, NJ | <a href="https://go.vansh.nyc/27o?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
