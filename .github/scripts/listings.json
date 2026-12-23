@@ -28395,13 +28395,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793024036,
+        "date_updated": 1798042629,
         "url": "https://go.vansh.nyc/N8",
         "locations": [
             "Indianapolis, IN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Barnes & Thornburg",
         "title": "Information Security Intern",
         "source": "vanshb03",
@@ -96147,6 +96147,74 @@
         "source": "vanshb03",
         "id": "8a62ebbd-4ed0-4b79-9bd0-9f3d490896ef",
         "date_posted": 1798033489,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798042104,
+        "url": "https://go.vansh.nyc/288",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Faith Technologies",
+        "title": "Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "ec90684b-2254-4bad-b713-c85e6e1bdb82",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798042104,
+        "url": "https://go.vansh.nyc/289",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "QuEra Computing",
+        "title": "Applied AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "140e790b-bca4-4673-a047-14ceba68f53a",
+        "date_posted": 1798031824,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798042104,
+        "url": "https://go.vansh.nyc/28a",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kepler Communications Inc.",
+        "title": "Flight Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "0771d763-59c6-4ca7-9cdd-5f93956c5ca1",
+        "date_posted": 1798041376,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798042332,
+        "url": "https://go.vansh.nyc/28b",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Koniag Cyber",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "101d93cb-5cf5-45df-aad7-48d3a3e6494c",
+        "date_posted": 1797973374,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
