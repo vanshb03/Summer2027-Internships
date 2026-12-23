@@ -81884,13 +81884,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1796371626,
+        "date_updated": 1798024469,
         "url": "https://go.vansh.nyc/1S9",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Capula",
         "title": "Trading and Research Intern",
         "source": "vanshb03",
@@ -96065,5 +96065,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798024082,
+        "url": "https://go.vansh.nyc/282",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Nowadays",
+        "title": "Product Engineer Intern",
+        "source": "vanshb03",
+        "id": "05fdade2-321a-4625-bfaf-af1f0bc01312",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
