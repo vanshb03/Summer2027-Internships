@@ -64779,13 +64779,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794526582,
+        "date_updated": 1798038813,
         "url": "https://go.vansh.nyc/1y5",
         "locations": [
             "Bohemia, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "North Atlantic Industries",
         "title": "Embedded Software Engineer Intern",
         "source": "vanshb03",
@@ -83726,13 +83726,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796683130,
+        "date_updated": 1798038813,
         "url": "https://go.vansh.nyc/1Ug",
         "locations": [
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Austin Sensing Company",
         "title": "Software Test Engineer Intern",
         "source": "vanshb03",
