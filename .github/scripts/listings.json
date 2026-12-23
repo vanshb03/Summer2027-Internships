@@ -51026,13 +51026,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793873370,
+        "date_updated": 1798056874,
         "url": "https://go.vansh.nyc/1ia",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Prospect Equities",
         "title": "Backend / Frontend Developer Intern",
         "source": "vanshb03",
@@ -51094,13 +51094,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793873370,
+        "date_updated": 1798056874,
         "url": "https://go.vansh.nyc/1ie",
         "locations": [
             "Ottawa, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TechInsights",
         "title": "Software Development Co-op",
         "source": "vanshb03",
@@ -96282,6 +96282,23 @@
         "title": "Embedded Systems Intern",
         "source": "vanshb03",
         "id": "d8b96f20-30be-4420-91b1-5cb4f5fa7c25",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798056461,
+        "url": "https://go.vansh.nyc/28i",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NetApp",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "e39be15a-4bc4-48f3-a35d-8216d7635e28",
         "date_posted": 1797984000,
         "company_url": "",
         "is_visible": true,
