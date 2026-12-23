@@ -3835,13 +3835,13 @@
         "season": "Fall"
     },
     {
-        "date_updated": 1784879117,
+        "date_updated": 1798058692,
         "url": "https://go.vansh.nyc/3O",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Phonely",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -57135,13 +57135,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794251217,
+        "date_updated": 1798058692,
         "url": "https://go.vansh.nyc/1oX",
         "locations": [
             "Cambridge, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lila Sciences",
         "title": "IT/OT Security Analyst Co-op",
         "source": "vanshb03",
@@ -96303,5 +96303,124 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798058102,
+        "url": "https://go.vansh.nyc/28o",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Murata",
+        "title": "Test Engineering Software Development Intern",
+        "source": "vanshb03",
+        "id": "16617789-956a-4342-b419-b6ec6db9cc1a",
+        "date_posted": 1797379200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798058103,
+        "url": "https://go.vansh.nyc/28p",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Veolia",
+        "title": "Manufacturing Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "d333fec7-db62-4371-9f58-c0d283f9fd62",
+        "date_posted": 1798040673,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798058103,
+        "url": "https://go.vansh.nyc/28q",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Roadside Tolling and Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "3867a633-dc0b-4e25-b79a-8b95d033b05a",
+        "date_posted": 1798054765,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798058110,
+        "url": "https://go.vansh.nyc/28r",
+        "locations": [
+            "Hamilton Township, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MACOM",
+        "title": "Linear Photonics Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "d30bfba5-e89e-43a2-b22b-f66395dea295",
+        "date_posted": 1797895080,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798058316,
+        "url": "https://go.vansh.nyc/28s",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Neurocrine Biosciences",
+        "title": "R&D IT Analyst & Applied AI Intern",
+        "source": "vanshb03",
+        "id": "aac529f0-d2fc-40cb-9b09-865ec70de860",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798058316,
+        "url": "https://go.vansh.nyc/28t",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Neurocrine Biosciences",
+        "title": "Clinical Solutions Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "9dbf4243-c8a0-4be1-a463-7ac59df3c0da",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798058316,
+        "url": "https://go.vansh.nyc/28u",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Thomson Reuters",
+        "title": "Research Engineer Intern",
+        "source": "vanshb03",
+        "id": "67e582a1-3ab1-4d21-b67b-44d6b5d1834b",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
