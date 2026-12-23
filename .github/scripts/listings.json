@@ -96456,5 +96456,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798062021,
+        "url": "https://go.vansh.nyc/28x",
+        "locations": [
+            "Edmonton, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PCL Construction",
+        "title": "Student AI Developer Intern",
+        "source": "vanshb03",
+        "id": "8efde5ae-710f-486a-ab62-f3cbf8b59e47",
+        "date_posted": 1798061893,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
