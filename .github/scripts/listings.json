@@ -93001,13 +93001,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797591995,
+        "date_updated": 1798040647,
         "url": "https://go.vansh.nyc/24z",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Arup",
         "title": "Geospatial Digital Consulting Intern",
         "source": "vanshb03",
@@ -96133,5 +96133,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798040281,
+        "url": "https://go.vansh.nyc/287",
+        "locations": [
+            "Bethesda, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "United Educators",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "8a62ebbd-4ed0-4b79-9bd0-9f3d490896ef",
+        "date_posted": 1798033489,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
