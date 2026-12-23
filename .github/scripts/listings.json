@@ -71473,13 +71473,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795295744,
+        "date_updated": 1798044208,
         "url": "https://go.vansh.nyc/1Gk",
         "locations": [
             "Billerica, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Fabri",
         "title": "DevOps, IT & Cybersecurity Intern",
         "source": "vanshb03",
