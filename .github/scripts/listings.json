@@ -19094,13 +19094,13 @@
         "is_visible": true
     },
     {
-        "date_updated": 1792917728,
+        "date_updated": 1797992533,
         "url": "https://go.vansh.nyc/Bz",
         "locations": [
             "San Mateo, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Skydio",
         "title": "Flight Test Intern",
         "season": "Summer",
