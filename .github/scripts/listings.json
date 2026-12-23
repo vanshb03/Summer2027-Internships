@@ -96473,5 +96473,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798065610,
+        "url": "https://go.vansh.nyc/28y",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Wavestone",
+        "title": "Undergraduate Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "745c8897-3eb7-4099-be2a-c832b3088997",
+        "date_posted": 1798050322,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798065610,
+        "url": "https://go.vansh.nyc/28z",
+        "locations": [
+            "Lehi, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Weave",
+        "title": "Data Engineer Intern",
+        "source": "vanshb03",
+        "id": "630b7ef8-e568-477e-8baf-dbe333848cc9",
+        "date_posted": 1798061873,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798065610,
+        "url": "https://go.vansh.nyc/28A",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Vallourec",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "bbe9791b-49ce-4fcd-8c74-41cdf0e2e19e",
+        "date_posted": 1798065494,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
