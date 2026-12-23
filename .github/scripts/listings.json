@@ -95891,5 +95891,95 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1797984527,
+        "url": "https://go.vansh.nyc/27Q",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Leidos",
+        "title": "AI/Automation Development Intern, Assessment & Authorization",
+        "source": "vanshb03",
+        "id": "57e58ade-9177-4c24-b37b-68c64b62a30e",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797984527,
+        "url": "https://go.vansh.nyc/27R",
+        "locations": [
+            "Washington, DC",
+            "New York, NY",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Illinois Tool Works",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "9ad08949-5bea-4847-9b8b-8753bae5ba9c",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797984527,
+        "url": "https://go.vansh.nyc/27S",
+        "locations": [
+            "Greenville, SC",
+            "Gilbert, AZ",
+            "Clearwater, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TD Synnex",
+        "title": "AI Pioneer Intern",
+        "source": "vanshb03",
+        "id": "3d8e4f12-660c-49bc-a55a-222a16167dcb",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797984527,
+        "url": "https://go.vansh.nyc/27T",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Synopsys",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "46f61c46-ce43-43d5-8f23-5ce886cc71c3",
+        "date_posted": 1797982218,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1797984627,
+        "url": "https://go.vansh.nyc/27U",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "eeba3f30-b506-4fc2-b152-deb74a398032",
+        "date_posted": 1796771225,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
