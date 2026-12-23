@@ -47702,7 +47702,7 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793741936,
+        "date_updated": 1798035207,
         "url": "https://go.vansh.nyc/1ek",
         "locations": [
             "Remote",
@@ -47710,7 +47710,7 @@
             "Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Colonist",
         "title": "Product Developer Intern",
         "source": "vanshb03",
