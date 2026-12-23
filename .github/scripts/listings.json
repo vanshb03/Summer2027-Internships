@@ -96524,5 +96524,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798067448,
+        "url": "https://go.vansh.nyc/28B",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Evolv Technologies",
+        "title": "ML Engineer Intern, Edge AI & Model Optimization",
+        "source": "vanshb03",
+        "id": "762d27ec-7433-4fe3-966a-e14b6a829767",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
