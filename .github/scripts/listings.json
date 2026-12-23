@@ -12102,13 +12102,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792443416,
+        "date_updated": 1798055018,
         "url": "https://go.vansh.nyc/by",
         "locations": [
             "Scotts Valley, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Heron Power",
         "title": "Firmware Engineering Intern",
         "source": "vanshb03",
