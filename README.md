@@ -570,7 +570,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ConocoPhillips | Information Technology Intern | Bartlesville, OK</br>Houston, TX</br>Anchorage, AK | <a href="https://go.vansh.nyc/1UQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | ByteDance | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA | <a href="https://go.vansh.nyc/1UD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | Baxter International | Data Science Intern | Round Lake, IL | <a href="https://go.vansh.nyc/221?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
-| Austin Sensing Company | Software Test Engineer Intern | Austin, TX | <a href="https://go.vansh.nyc/1Ug?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | Zebra Technologies | Firmware/Software Engineer Intern | Lincolnshire, IL | <a href="https://go.vansh.nyc/1Uv?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | Underwriters Laboratories | Data Science Intern | Remote</br>United States | <a href="https://go.vansh.nyc/1Uy?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | Takeda | Process Data Engineer Intern | Lexington, MA | <a href="https://go.vansh.nyc/1UP?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
@@ -2649,6 +2648,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | IDEMIA North America | Software Engineering Intern | Reston, VA | 🔒 | Dec 07 |
 | Haskell | System Analytics Intern | Atlanta, GA | 🔒 | Dec 07 |
 | GRVTY | AI Scientist Intern | Cambridge, MA | 🔒 | Dec 07 |
+| Austin Sensing Company | Software Test Engineer Intern | Austin, TX | 🔒 | Dec 07 |
 | Smartsheet | Software Engineering Intern, Table Team | Bellevue, WA | 🔒 | Dec 06 |
 | Clyde Companies | Enterprise Business Solutions Intern | Lindon, UT | 🔒 | Dec 06 |
 | Cintas | IT Intern, Security, Governance, Risk, & Compliance | Mason, OH | 🔒 | Dec 05 |
