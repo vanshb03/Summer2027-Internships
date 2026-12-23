@@ -96082,5 +96082,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798027807,
+        "url": "https://go.vansh.nyc/283",
+        "locations": [
+            "Colorado Springs, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Capstone Research Corporation",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "04c2f1ba-1d5b-43fa-92df-64f05e6c54bd",
+        "date_posted": 1797922800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798027807,
+        "url": "https://go.vansh.nyc/284",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Robert Bosch LLC",
+        "title": "Software Engineering Intern, Agentic AI Platform",
+        "source": "vanshb03",
+        "id": "843d8a83-a9bd-4983-98e7-de9d0bc2125e",
+        "date_posted": 1797948078,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798027807,
+        "url": "https://go.vansh.nyc/285",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Student-Applied AI Engineer Co-op, Group 11-80",
+        "source": "vanshb03",
+        "id": "35d4fd71-d290-457a-988d-cea131e30a22",
+        "date_posted": 1797956100,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
