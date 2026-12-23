@@ -37766,13 +37766,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793399756,
+        "date_updated": 1798069535,
         "url": "https://go.vansh.nyc/11a",
         "locations": [
             "Manassas, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Sophinea",
         "title": "Mobile App Developer Intern",
         "source": "vanshb03",
@@ -96538,6 +96538,40 @@
         "source": "vanshb03",
         "id": "762d27ec-7433-4fe3-966a-e14b6a829767",
         "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798069106,
+        "url": "https://go.vansh.nyc/28D",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Adobe",
+        "title": "GTM AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "d530a129-47cc-418a-ad69-1ab3eb804c42",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798069297,
+        "url": "https://go.vansh.nyc/28E",
+        "locations": [
+            "Mississauga, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TD Synnex",
+        "title": "AI Pioneer Intern",
+        "source": "vanshb03",
+        "id": "0928de24-7bcf-4bff-8407-450ccf6ad907",
+        "date_posted": 1797965107,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
