@@ -50,6 +50,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | United Educators | Data Engineer Intern | Bethesda, MD | <a href="https://go.vansh.nyc/287?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | QuEra Computing | Applied AI Engineer Intern | Boston, MA | <a href="https://go.vansh.nyc/289?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Port Authority NY NJ | Roadside Tolling and Data Analytics Intern | New York, NY | <a href="https://go.vansh.nyc/28q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| Kepler Communications Inc. | Guidance, Navigation and Control (GNC) Software Intern | Toronto, Canada | <a href="https://go.vansh.nyc/28w?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | T-Mobile | CyberSecurity Engineer Intern | Atlanta, GA | <a href="https://go.vansh.nyc/27G?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Synopsys | AI Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/27T?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Robert Bosch LLC | Software Engineering Intern, Agentic AI Platform | Sunnyvale, CA | <a href="https://go.vansh.nyc/284?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
@@ -59,6 +60,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Neurocrine Biosciences | R&D IT Analyst & Applied AI Intern | San Diego, CA | <a href="https://go.vansh.nyc/28s?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | ↳ | Clinical Solutions Data Engineering Intern | San Diego, CA | <a href="https://go.vansh.nyc/28t?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | NetApp | AI Intern | San Jose, CA | <a href="https://go.vansh.nyc/28i?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
+| Lockheed Martin | Cyber Software Engineer Intern 🇺🇸 | Herndon, VA | <a href="https://go.vansh.nyc/28v?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Kontoor Brands | Information Security Intern | Greensboro, NC | <a href="https://go.vansh.nyc/280?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Koniag Cyber | Cybersecurity Intern | Minneapolis, MN | <a href="https://go.vansh.nyc/28b?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | General Dynamics Information Technology | Technical Intern 🇺🇸 | Falls Church, VA | <a href="https://go.vansh.nyc/281?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
