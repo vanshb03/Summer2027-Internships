@@ -95033,13 +95033,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797883690,
+        "date_updated": 1798002963,
         "url": "https://go.vansh.nyc/26P",
         "locations": [
             "Troy, MI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Henry Ford Health",
         "title": "Data Analytics Intern",
         "source": "vanshb03",
@@ -95118,13 +95118,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797887425,
+        "date_updated": 1798002963,
         "url": "https://go.vansh.nyc/26X",
         "locations": [
             "Troy, MI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Henry Ford Health",
         "title": "College Data Analytics Intern",
         "source": "vanshb03",
@@ -95977,6 +95977,91 @@
         "source": "vanshb03",
         "id": "eeba3f30-b506-4fc2-b152-deb74a398032",
         "date_posted": 1796771225,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798002302,
+        "url": "https://go.vansh.nyc/27X",
+        "locations": [
+            "Lake Success, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Northwell Health",
+        "title": "Software Engineer Intern, Urology",
+        "source": "vanshb03",
+        "id": "8472358d-8988-4ea7-b0cc-910de1653b62",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798002302,
+        "url": "https://go.vansh.nyc/27Y",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Western Digital",
+        "title": "Information Technology Intern",
+        "source": "vanshb03",
+        "id": "9a5e43a3-e131-4f49-95ab-0839874b3202",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798002303,
+        "url": "https://go.vansh.nyc/27Z",
+        "locations": [
+            "Cleveland, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Medical Mutual of Ohio",
+        "title": "IT Intern",
+        "source": "vanshb03",
+        "id": "7d8824aa-c173-4f50-ac88-47355bfd5cc5",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798002472,
+        "url": "https://go.vansh.nyc/280",
+        "locations": [
+            "Greensboro, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kontoor Brands",
+        "title": "Information Security Intern",
+        "source": "vanshb03",
+        "id": "aa19d8e5-0abb-42d1-9a31-4dc66bb72265",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798002472,
+        "url": "https://go.vansh.nyc/281",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "General Dynamics Information Technology",
+        "title": "Technical Intern",
+        "source": "vanshb03",
+        "id": "9a087935-52d2-49bb-9240-9f6c4f1fcec7",
+        "date_posted": 1797984000,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
