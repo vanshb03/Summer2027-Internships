@@ -1883,7 +1883,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Process Engineering Intern | San Mateo, CA | <a href="https://go.vansh.nyc/BC?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 25 |
 | ↳ | Product Design Engineer Intern | San Mateo, CA | <a href="https://go.vansh.nyc/BB?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 25 |
 | ↳ | Autonomy Engineer Intern, Computer Vision / Deep Learning | San Mateo, CA | <a href="https://go.vansh.nyc/BA?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 25 |
-| ↳ | Flight Test Intern | San Mateo, CA | <a href="https://go.vansh.nyc/Bz?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 25 |
 | ↳ | Wireless Hardware Engineer Intern | San Mateo, CA | <a href="https://go.vansh.nyc/i?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 25 |
 | Hewlett Packard Enterprise | AI/ML Developer Intern | San Jose, CA | <a href="https://go.vansh.nyc/BM?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 25 |
 | HCSC | Product Engineer Intern | Chicago, IL</br>Richardson, TX | <a href="https://go.vansh.nyc/T7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 25 |
@@ -3638,7 +3637,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Altera | Undergrad Technical Intern | Toronto, Canada | 🔒 | Oct 26 |
 | AbbVie | Cybersecurity Intern, Business Technology Solutions | North Chicago, IL | 🔒 | Oct 26 |
 | Wells Fargo | Technology Intern, Data Engineering | Iselin, NJ</br>Charlotte, NC</br>Irving, TX | 🔒 | Oct 25 |
-| Skydio | Hardware Test and Reliability Intern | San Mateo, CA | 🔒 | Oct 25 |
+| Skydio | Flight Test Intern | San Mateo, CA | 🔒 | Oct 25 |
+| ↳ | Hardware Test and Reliability Intern | San Mateo, CA | 🔒 | Oct 25 |
 | Shield AI | Software Engineer Intern | San Diego, CA | 🔒 | Oct 25 |
 | Royal Bank of Canada | Developer Intern | Vancouver, Canada | 🔒 | Oct 25 |
 | ↳ | Data Engineer Intern | Vancouver, Canada | 🔒 | Oct 25 |
