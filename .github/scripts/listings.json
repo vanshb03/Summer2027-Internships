@@ -96422,5 +96422,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1798060281,
+        "url": "https://go.vansh.nyc/28v",
+        "locations": [
+            "Herndon, VA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Cyber Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "8cee232f-2325-4bd3-ab5b-624230bec1b7",
+        "date_posted": 1797975290,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798060282,
+        "url": "https://go.vansh.nyc/28w",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kepler Communications Inc.",
+        "title": "Guidance, Navigation and Control (GNC) Software Intern",
+        "source": "vanshb03",
+        "id": "f7aac34b-a97b-4c36-97cd-7e676073cb96",
+        "date_posted": 1798055904,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
