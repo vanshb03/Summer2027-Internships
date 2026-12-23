@@ -12749,13 +12749,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792511227,
+        "date_updated": 1798010063,
         "url": "https://go.vansh.nyc/ca",
         "locations": [
             "Toronto, ON, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Citco",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
