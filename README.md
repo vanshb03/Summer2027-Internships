@@ -46,7 +46,10 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Weave | Data Engineer Intern | Lehi, UT | <a href="https://go.vansh.nyc/28z?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| Wavestone | Undergraduate Cybersecurity Intern 🛂 | Pittsburgh, PA | <a href="https://go.vansh.nyc/28y?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | <a href="https://go.vansh.nyc/28p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| Vallourec | Data Analyst Intern | Houston, TX | <a href="https://go.vansh.nyc/28A?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | United Educators | Data Engineer Intern | Bethesda, MD | <a href="https://go.vansh.nyc/287?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | QuEra Computing | Applied AI Engineer Intern | Boston, MA | <a href="https://go.vansh.nyc/289?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Port Authority NY NJ | Roadside Tolling and Data Analytics Intern | New York, NY | <a href="https://go.vansh.nyc/28q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
