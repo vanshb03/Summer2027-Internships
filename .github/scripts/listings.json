@@ -96218,5 +96218,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798049423,
+        "url": "https://go.vansh.nyc/28c",
+        "locations": [
+            "Grand Rapids, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NHA",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "ed8c05fd-2cbf-4954-99bd-4094452b0f48",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
