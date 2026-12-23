@@ -651,7 +651,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Crane Co. | Software Engineer Intern | Lynnwood, WA | <a href="https://go.vansh.nyc/1Tp?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | Colorfuel | Software Developer Intern | Minneapolis, MN | <a href="https://go.vansh.nyc/1Sv?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | Chicago White Sox | Research & Development Intern | Chicago, IL | <a href="https://go.vansh.nyc/1Sx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
-| Capula | Trading and Research Intern | New York, NY | <a href="https://go.vansh.nyc/1S9?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | Cantor Fitzgerald | FPGA Technology Intern | New York, NY | <a href="https://go.vansh.nyc/1YL?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | Arkansas Blue Cross | Data Engineer Intern | Little Rock, AR | <a href="https://go.vansh.nyc/1Sk?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | ↳ | Data Integration Developer Intern | Little Rock, AR | <a href="https://go.vansh.nyc/1Sl?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
@@ -2678,6 +2677,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Pacific Defense | Software Engineer Intern | Mukilteo, WA | 🔒 | Dec 03 |
 | CARIAD | Engineer I Intern, VLA Data | Mountain View, CA | 🔒 | Dec 03 |
 | ↳ | Engineer Intern, VLA Triage & Infrastructure Optimization | Mountain View, CA | 🔒 | Dec 03 |
+| Capula | Trading and Research Intern | New York, NY | 🔒 | Dec 03 |
 | Vertiv | Software Engineering Intern | Austin, TX | 🔒 | Dec 02 |
 | Sonatype | Software Engineer Intern 🛂 | Atlanta, GA | 🔒 | Dec 02 |
 | Qualitest | AI & Data Center of Excellence Intern | Santa Clara, CA | 🔒 | Dec 02 |
