@@ -142,7 +142,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | The Home Depot | Product & Engineering Co-op | Atlanta, GA | <a href="https://go.vansh.nyc/1LX?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | State Street | Software Engineer Intern | Boston, MA | <a href="https://go.vansh.nyc/1LI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | QuEra Computing | Site Reliability Engineer Co-op | Boston, MA | <a href="https://go.vansh.nyc/1If?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| PCL Construction | Cybersecurity Intern | Edmonton, Canada | <a href="https://go.vansh.nyc/1In?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Paccar | Vehicle Software Integration Engineer Intern | United States | <a href="https://go.vansh.nyc/1Km?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Kiewit | Cloud Security Intern, Technology Group | Omaha, NE | <a href="https://go.vansh.nyc/1Il?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Ahold Delhaize | Software Engineer Distribution & Transportation Co-op | United States | <a href="https://go.vansh.nyc/1Kp?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
@@ -504,6 +503,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Wyvern | Data Science Intern | Remote</br>Canada | 🔒 | Nov 26 |
 | Noblis | AI/ML Research Intern | United States | 🔒 | Nov 25 |
 | Super | Data Engineering Intern | Toronto, Canada | 🔒 | Nov 24 |
+| PCL Construction | Cybersecurity Intern | Edmonton, Canada | 🔒 | Nov 24 |
 | Hitachi | Data and Business Intelligence Analyst Intern | Toronto, Canada | 🔒 | Nov 24 |
 | Kinaxis | Data Foundations Intern, Data & Analytics | Ottawa, Canada</br>Remote</br>Canada | 🔒 | Nov 23 |
 | Exowatt | Software & AI Intern | Austin, TX | 🔒 | Nov 23 |
