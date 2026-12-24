@@ -96796,5 +96796,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798139426,
+        "url": "https://go.vansh.nyc/28T",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "West Monroe",
+        "title": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+        "source": "vanshb03",
+        "id": "40586374-ffda-4ae0-b258-147860e55d85",
+        "date_posted": 1798044871,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798139426,
+        "url": "https://go.vansh.nyc/28U",
+        "locations": [
+            "Los Angeles, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "West Monroe",
+        "title": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+        "source": "vanshb03",
+        "id": "3832bd2f-133d-4084-8dc0-138dda407ba0",
+        "date_posted": 1798044871,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798139426,
+        "url": "https://go.vansh.nyc/28V",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "West Monroe",
+        "title": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+        "source": "vanshb03",
+        "id": "8eed4cea-fe2c-4d51-8148-9e99ba609ed9",
+        "date_posted": 1798044871,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
