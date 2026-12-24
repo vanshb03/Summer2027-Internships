@@ -96694,5 +96694,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798125022,
+        "url": "https://go.vansh.nyc/28N",
+        "locations": [
+            "Midvale, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Zions Bancorporation",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f729196f-2a15-42da-9f49-13dbbaf7332b",
+        "date_posted": 1798061221,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
