@@ -97002,5 +97002,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798148261,
+        "url": "https://go.vansh.nyc/297",
+        "locations": [
+            "Reston, VA"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Fannie Mae",
+        "title": "Cybersecurity Program Intern, Enterprise",
+        "source": "vanshb03",
+        "id": "c38105fc-a1f7-47d4-b73a-d82d701245a6",
+        "date_posted": 1798070400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
