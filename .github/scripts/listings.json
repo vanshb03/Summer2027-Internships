@@ -96677,5 +96677,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798099706,
+        "url": "https://go.vansh.nyc/28M",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Faith Technologies",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "d79e2198-3bf8-44a8-a9c7-6bedc0b6790c",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
