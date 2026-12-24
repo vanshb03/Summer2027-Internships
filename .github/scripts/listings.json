@@ -96711,5 +96711,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798126685,
+        "url": "https://go.vansh.nyc/28O",
+        "locations": [
+            "Cottage Grove, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Summit Credit Union",
+        "title": "Software/Application Engineer Intern",
+        "source": "vanshb03",
+        "id": "99d8510a-bc70-4bfd-84e9-2bb81a53f286",
+        "date_posted": 1798125681,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798126685,
+        "url": "https://go.vansh.nyc/28P",
+        "locations": [
+            "Cottage Grove, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Summit Credit Union",
+        "title": "Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "dfdc777f-a440-4eff-9860-ff754e08cfa5",
+        "date_posted": 1798125681,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
