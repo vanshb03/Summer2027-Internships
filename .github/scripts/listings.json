@@ -96881,5 +96881,126 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798144717,
+        "url": "https://go.vansh.nyc/290",
+        "locations": [
+            "Tustin, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kaiser Permanente",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "1574aeb6-e431-4260-bf09-cfc9a3ab62f5",
+        "date_posted": 1798142242,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798144868,
+        "url": "https://go.vansh.nyc/291",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pegasystems",
+        "title": "UI Engineering Intern",
+        "source": "vanshb03",
+        "id": "df2a4f69-36dd-40a2-9f34-5b579bddfa4d",
+        "date_posted": 1798005600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798144868,
+        "url": "https://go.vansh.nyc/292",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pegasystems",
+        "title": "Software Engineering Intern, Customer Service and GenAI",
+        "source": "vanshb03",
+        "id": "9dcd726f-f054-4810-801e-6f8668029604",
+        "date_posted": 1798005600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798144868,
+        "url": "https://go.vansh.nyc/293",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pegasystems",
+        "title": "Product Management Intern",
+        "source": "vanshb03",
+        "id": "68a897c1-89b7-4a3b-af96-176674487ad1",
+        "date_posted": 1798005600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798144868,
+        "url": "https://go.vansh.nyc/294",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pegasystems",
+        "title": "Cloud Engineering Intern",
+        "source": "vanshb03",
+        "id": "86c9c298-8e85-4a4f-a09a-ab366ff4bbfe",
+        "date_posted": 1798005600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798144868,
+        "url": "https://go.vansh.nyc/295",
+        "locations": [
+            "Waltham, MA",
+            "Manchester, NH",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pegasystems",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "91fe0596-b083-4113-a494-419ce4a17f0a",
+        "date_posted": 1798046580,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798144868,
+        "url": "https://go.vansh.nyc/296",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pegasystems",
+        "title": "UX Engineering Intern",
+        "source": "vanshb03",
+        "id": "407ad8f2-668e-43a2-a08c-c4866d7e677a",
+        "date_posted": 1798048080,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
