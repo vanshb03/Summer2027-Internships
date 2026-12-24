@@ -44,7 +44,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Thomson Reuters | Research Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/28u?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| Tapestry | Software Engineer Intern, Backend | New York, NY | <a href="https://go.vansh.nyc/27I?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Nowadays | Product Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/282?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op, Group 11-80 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/285?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Encepta | Software Developer Co-op | Burnaby, Canada | <a href="https://go.vansh.nyc/27J?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
@@ -482,6 +481,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Pinterest | Software Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/Y?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 24 |
 | Colgate-Palmolive | Software Development Intern | Piscataway, NJ | <a href="https://go.vansh.nyc/U?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
 | Shopify | Engineering and Data Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/G?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 19 |
+| Tapestry | Software Engineer Intern, Backend | New York, NY | 🔒 | Dec 22 |
 | Prosper Global | Geospatial Analytics & Mapping Intern | Remote</br>United States | 🔒 | Dec 17 |
 | Acumatica | Developer Intern | Montreal, Canada | 🔒 | Dec 15 |
 | Panasonic Holdings | Legal Technology & AI Intern | United States | 🔒 | Dec 14 |
