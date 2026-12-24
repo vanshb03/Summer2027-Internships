@@ -96745,5 +96745,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798128486,
+        "url": "https://go.vansh.nyc/28Q",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Evolve Technology",
+        "title": "Applied Scientist Intern, CV and Sensor Fusion",
+        "source": "vanshb03",
+        "id": "18f28883-6b2d-455c-ba0d-bedb163284a1",
+        "date_posted": 1798126276,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
