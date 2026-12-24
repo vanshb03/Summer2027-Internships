@@ -96762,5 +96762,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798130102,
+        "url": "https://go.vansh.nyc/28R",
+        "locations": [
+            "Columbus, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cummins",
+        "title": "Information Technology Intern",
+        "source": "vanshb03",
+        "id": "c680f089-4450-4175-9921-a96ab6c7cb81",
+        "date_posted": 1798070400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
