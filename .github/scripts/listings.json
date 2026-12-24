@@ -96626,5 +96626,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798072717,
+        "url": "https://go.vansh.nyc/28J",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Silna Health",
+        "title": "AI Deployment Analyst Intern",
+        "source": "vanshb03",
+        "id": "a4662d69-57af-4a09-b6cd-cd7e190c58db",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798072717,
+        "url": "https://go.vansh.nyc/28K",
+        "locations": [
+            "Okemos, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Delta Dental",
+        "title": "Application Development Intern",
+        "source": "vanshb03",
+        "id": "1e998603-58eb-42d6-b5f0-5a9449fc08e4",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
