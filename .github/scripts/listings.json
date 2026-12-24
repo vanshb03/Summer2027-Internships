@@ -96660,5 +96660,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1798074599,
+        "url": "https://go.vansh.nyc/28L",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ByteDance",
+        "title": "Software Engineer Project Intern, AI Agent Security",
+        "source": "vanshb03",
+        "id": "f2e4a42b-4782-4e63-b28b-89c42b10b4a3",
+        "date_posted": 1798074482,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
