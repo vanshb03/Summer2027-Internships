@@ -96847,5 +96847,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798142918,
+        "url": "https://go.vansh.nyc/28X",
+        "locations": [
+            "Newark, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Public Service Enterprise Group",
+        "title": "IT Intern, EAPS Integration",
+        "source": "vanshb03",
+        "id": "0a8ebb13-11c4-453b-b419-ac9f2749fc43",
+        "date_posted": 1798141554,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798142959,
+        "url": "https://go.vansh.nyc/28Y",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sunoco",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "8c789767-fe19-4b9c-9f86-60465cc25d84",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
