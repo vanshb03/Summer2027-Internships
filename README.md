@@ -50,6 +50,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Data Analyst Intern | Cottage Grove, WI | <a href="https://go.vansh.nyc/28P?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Evolve Technology | Applied Scientist Intern, CV and Sensor Fusion | Waltham, MA | <a href="https://go.vansh.nyc/28Q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Zions Bancorporation | Software Engineer Intern | Midvale, UT | <a href="https://go.vansh.nyc/28N?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern | New York, NY | <a href="https://go.vansh.nyc/28T?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| ↳ | Cybersecurity & Cloud and Infrastructure Consulting Intern | Los Angeles, CA | <a href="https://go.vansh.nyc/28U?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| ↳ | Cybersecurity & Cloud and Infrastructure Consulting Intern | Chicago, IL | <a href="https://go.vansh.nyc/28V?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Weave | Data Engineer Intern | Lehi, UT | <a href="https://go.vansh.nyc/28z?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Wavestone | Undergraduate Cybersecurity Intern 🛂 | Pittsburgh, PA | <a href="https://go.vansh.nyc/28y?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | <a href="https://go.vansh.nyc/28p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
