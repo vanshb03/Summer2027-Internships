@@ -54412,13 +54412,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794071313,
+        "date_updated": 1798078554,
         "url": "https://go.vansh.nyc/1m5",
         "locations": [
             "Kent, WA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Stoke Space",
         "title": "Software Intern",
         "source": "vanshb03",
