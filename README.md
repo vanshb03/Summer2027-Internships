@@ -58,6 +58,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | OceanX | Data & AI Intern | New York, NY | <a href="https://go.vansh.nyc/28G?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Kepler Communications Inc. | Guidance, Navigation and Control (GNC) Software Intern | Toronto, Canada | <a href="https://go.vansh.nyc/28w?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Cincinnati Financial | Data Science Intern | Fairfield, OH | <a href="https://go.vansh.nyc/28H?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| ByteDance | Software Engineer Project Intern, AI Agent Security | San Jose, CA | <a href="https://go.vansh.nyc/28L?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | TD Synnex | AI Pioneer Intern | Mississauga, Canada | <a href="https://go.vansh.nyc/28E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | T-Mobile | CyberSecurity Engineer Intern | Atlanta, GA | <a href="https://go.vansh.nyc/27G?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Synopsys | AI Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/27T?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
