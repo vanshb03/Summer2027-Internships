@@ -96575,5 +96575,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798070911,
+        "url": "https://go.vansh.nyc/28G",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "OceanX",
+        "title": "Data & AI Intern",
+        "source": "vanshb03",
+        "id": "1ce2839d-3764-4efb-80a6-4e977e2e84c4",
+        "date_posted": 1798061334,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798070911,
+        "url": "https://go.vansh.nyc/28H",
+        "locations": [
+            "Fairfield, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cincinnati Financial",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "5e15e468-935d-4d4b-aec4-0b6d08333b39",
+        "date_posted": 1798069475,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798070911,
+        "url": "https://go.vansh.nyc/28I",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Vallourec",
+        "title": "Business Development Data & Analytics Intern",
+        "source": "vanshb03",
+        "id": "82b6e849-297f-47cc-a1fd-0a3c284edde0",
+        "date_posted": 1798069950,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
