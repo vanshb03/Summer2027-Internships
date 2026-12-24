@@ -92608,14 +92608,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797563191,
+        "date_updated": 1798119967,
         "url": "https://go.vansh.nyc/249",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Prosper Global",
         "title": "Geospatial Analytics & Mapping Intern",
         "source": "vanshb03",
