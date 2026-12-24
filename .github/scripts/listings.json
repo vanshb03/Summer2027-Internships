@@ -96169,13 +96169,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1798042104,
+        "date_updated": 1798121600,
         "url": "https://go.vansh.nyc/289",
         "locations": [
             "Boston, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "QuEra Computing",
         "title": "Applied AI Engineer Intern",
         "source": "vanshb03",
