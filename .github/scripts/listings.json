@@ -96779,5 +96779,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798137642,
+        "url": "https://go.vansh.nyc/28S",
+        "locations": [
+            "Grand Rapids, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Koniag Cyber Solutions",
+        "title": "Cybersecurity Intern",
+        "source": "vanshb03",
+        "id": "ec9e2ac4-9609-4894-a43f-999ed116b9bd",
+        "date_posted": 1798019952,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
