@@ -95774,13 +95774,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797982693,
+        "date_updated": 1798153991,
         "url": "https://go.vansh.nyc/27I",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Tapestry",
         "title": "Software Engineer Intern, Backend",
         "source": "vanshb03",
