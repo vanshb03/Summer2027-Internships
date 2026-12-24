@@ -54,7 +54,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | State Street | Software Engineer Intern, AI Engineering Technology | Boston, MA</br>Quincy, MA | <a href="https://go.vansh.nyc/272?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Teknor Apex Company | Analytics Engineer Co-op | Pawtucket, RI | <a href="https://go.vansh.nyc/24M?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | TechInsights | Junior Data Analyst Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/23T?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
-| Prosper Global | Geospatial Analytics & Mapping Intern | Remote</br>United States | <a href="https://go.vansh.nyc/249?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Pika | Growth Analytics Intern, Applied AI | Palo Alto, CA | <a href="https://go.vansh.nyc/24l?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Eulerity | Forward Deployed Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/25q?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | ↳ | AI-First Product Manager Intern | New York, NY | <a href="https://go.vansh.nyc/25m?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
@@ -483,6 +482,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Pinterest | Software Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/Y?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 24 |
 | Colgate-Palmolive | Software Development Intern | Piscataway, NJ | <a href="https://go.vansh.nyc/U?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
 | Shopify | Engineering and Data Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/G?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 19 |
+| Prosper Global | Geospatial Analytics & Mapping Intern | Remote</br>United States | 🔒 | Dec 17 |
 | Acumatica | Developer Intern | Montreal, Canada | 🔒 | Dec 15 |
 | Panasonic Holdings | Legal Technology & AI Intern | United States | 🔒 | Dec 14 |
 | Hologic, Inc. | Software Engineer Co-op | Marlborough, MA | 🔒 | Dec 10 |
