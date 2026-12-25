@@ -57,6 +57,18 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | 3D Tech Intern | Huntsville, AL | <a href="https://go.vansh.nyc/29n?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Software Development Intern, EDA | Burlington, MA | <a href="https://go.vansh.nyc/29o?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Physical Design & Product Engineering Intern, EDA | Santa Clara, CA | <a href="https://go.vansh.nyc/29p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| New York Life Insurance Company | IBM i Developer Intern | Tampa, FL | <a href="https://go.vansh.nyc/29E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Mapei | Analytics Specialist Intern | Deerfield Beach, FL | <a href="https://go.vansh.nyc/29I?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Lockheed Martin | Software Engineer Intern, RMS Core | Orlando, FL | <a href="https://go.vansh.nyc/29J?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Software Engineer Intern, Space | Littleton, CO | <a href="https://go.vansh.nyc/29K?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Cyber Software Engineer Intern, Space | Herndon, VA | <a href="https://go.vansh.nyc/29L?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Software Engineer Intern, Technical Space | Herndon, VA | <a href="https://go.vansh.nyc/29M?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | AI Software Engineer Intern, Enterprise Business Services | United States | <a href="https://go.vansh.nyc/29N?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Engineering Intern, RMS Core | Mt Laurel, NJ | <a href="https://go.vansh.nyc/29O?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Software Engineer Intern, Space | Huntsville, AL | <a href="https://go.vansh.nyc/29P?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Autodesk | Cloud Developer Intern, Time Tracking | Montreal, Canada | <a href="https://go.vansh.nyc/29F?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Software Developer Intern, Time Tracking | Montreal, Canada | <a href="https://go.vansh.nyc/29G?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Software Developer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/29H?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Summit Credit Union | Information Secruity Internship | Cottage Grove, WI | <a href="https://go.vansh.nyc/29D?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | Software/Application Engineer Intern | Cottage Grove, WI | <a href="https://go.vansh.nyc/28O?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | Data Analyst Intern | Cottage Grove, WI | <a href="https://go.vansh.nyc/28P?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
