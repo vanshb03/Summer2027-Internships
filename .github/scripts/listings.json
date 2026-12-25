@@ -57152,13 +57152,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1794251217,
+        "date_updated": 1798240433,
         "url": "https://go.vansh.nyc/1oY",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Lila Sciences",
         "title": "Applied AI Platform Engineer Co-op, Software",
         "source": "vanshb03",
@@ -97856,5 +97856,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798240089,
+        "url": "https://go.vansh.nyc/29Y",
+        "locations": [
+            "Fort Lauderdale, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Moss & Associates",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "f3172cb5-ffa2-4269-aa39-dca03c728090",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
