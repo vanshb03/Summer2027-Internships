@@ -97736,5 +97736,125 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798230902,
+        "url": "https://go.vansh.nyc/29R",
+        "locations": [
+            "Perrysburg, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "First Solar (US)",
+        "title": "Product Strategy & AI Intern",
+        "source": "vanshb03",
+        "id": "c5c4142d-e800-47fb-94ae-172bb419a1f9",
+        "date_posted": 1798227971,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798231094,
+        "url": "https://go.vansh.nyc/29S",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Deloitte",
+        "title": "Analyst Intern, Financial Engineering & Modeling",
+        "source": "vanshb03",
+        "id": "b9aececb-62da-4644-af2a-0b6edadb9a1c",
+        "date_posted": 1798229453,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798231094,
+        "url": "https://go.vansh.nyc/29T",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Deloitte",
+        "title": "Analyst Intern, Analytic Insights",
+        "source": "vanshb03",
+        "id": "feacc8ec-c652-4e69-b140-979f45fc508f",
+        "date_posted": 1798229477,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798231094,
+        "url": "https://go.vansh.nyc/29U",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Deloitte",
+        "title": "Technology and Transformation Intern, AI and Data, Data Modernization and Migration",
+        "source": "vanshb03",
+        "id": "ff438c53-8fba-46b7-abc4-b6cd73926994",
+        "date_posted": 1798229481,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798231094,
+        "url": "https://go.vansh.nyc/29V",
+        "locations": [
+            "Montreal, Canada",
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Deloitte",
+        "title": "Tech & Transformation Co-op, Engineering",
+        "source": "vanshb03",
+        "id": "bef26141-0b78-46be-a6a5-f0dfe816fdf8",
+        "date_posted": 1798229482,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798231094,
+        "url": "https://go.vansh.nyc/29W",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Deloitte",
+        "title": "Tech & Transformation Intern, AI & Data, Data Modernization & Migration",
+        "source": "vanshb03",
+        "id": "81a0ad09-89ca-43db-ae0e-3b5a7d040489",
+        "date_posted": 1798229482,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798231255,
+        "url": "https://go.vansh.nyc/29X",
+        "locations": [
+            "Virginia Beach, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Chartway Federal Credit Union",
+        "title": "Core Developer Intern",
+        "source": "vanshb03",
+        "id": "048ddc62-ea17-43c2-af45-fc0643093416",
+        "date_posted": 1798092000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
