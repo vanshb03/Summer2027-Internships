@@ -97362,5 +97362,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798222058,
+        "url": "https://go.vansh.nyc/29t",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bloom Energy",
+        "title": "System Test Engineering Software Intern",
+        "source": "vanshb03",
+        "id": "9a7332ad-97c6-4e72-ab39-29ba4f64fe84",
+        "date_posted": 1798156800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
