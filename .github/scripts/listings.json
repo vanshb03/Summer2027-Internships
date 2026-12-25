@@ -97053,5 +97053,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798160912,
+        "url": "https://go.vansh.nyc/29a",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "General Dynamics Information Technology",
+        "title": "Cloud Developer Intern",
+        "source": "vanshb03",
+        "id": "72dbcd73-dcc9-472d-9cfc-f20a138508bc",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
