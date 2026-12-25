@@ -64,6 +64,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Faith Technologies | Digital Analyst Intern | Menasha, WI | <a href="https://go.vansh.nyc/29e?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Evolve Technology | Applied Scientist Intern, CV and Sensor Fusion | Waltham, MA | <a href="https://go.vansh.nyc/28Q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Evolv Technologies | Applied Scientist Intern, CV & Sensor Fusion | Waltham, MA | <a href="https://go.vansh.nyc/298?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| Bloom Energy | System Test Engineering Software Intern | Fremont, CA | <a href="https://go.vansh.nyc/29t?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Airborne Maintenance and Engineering Services | Software Engineer Intern | Wilmington, OH | <a href="https://go.vansh.nyc/29c?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Zions Bancorporation | Software Engineer Intern | Midvale, UT | <a href="https://go.vansh.nyc/28N?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern | New York, NY | <a href="https://go.vansh.nyc/28T?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
