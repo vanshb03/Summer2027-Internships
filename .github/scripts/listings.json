@@ -97104,5 +97104,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798186209,
+        "url": "https://go.vansh.nyc/29d",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Phlux Technologies",
+        "title": "Software Engineer Co-op",
+        "source": "vanshb03",
+        "id": "70205b2a-93bb-401e-9e24-ed63353b5f5f",
+        "date_posted": 1798156800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
