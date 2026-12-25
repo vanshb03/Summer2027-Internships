@@ -43,6 +43,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| First Solar (US) | Product Strategy & AI Intern | Perrysburg, OH | <a href="https://go.vansh.nyc/29R?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Deloitte | Tech & Transformation Co-op, Engineering | Montreal, Canada</br>Toronto, Canada | <a href="https://go.vansh.nyc/29V?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Co-operators | Full-Stack Developer Co-op | Kitchener, Canada | <a href="https://go.vansh.nyc/29f?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Phlux Technologies | Software Engineer Co-op | Pittsburgh, PA | <a href="https://go.vansh.nyc/29d?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | American Trim | Artificial Intelligence Co-op | Sidney, OH | <a href="https://go.vansh.nyc/29b?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
