@@ -86162,13 +86162,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796933404,
+        "date_updated": 1798182803,
         "url": "https://go.vansh.nyc/1X5",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "Large Language Models (LLM) Testing and Analysis Intern",
         "source": "vanshb03",
