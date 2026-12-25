@@ -46,6 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Co-operators | Full-Stack Developer Co-op | Kitchener, Canada | <a href="https://go.vansh.nyc/29f?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Phlux Technologies | Software Engineer Co-op | Pittsburgh, PA | <a href="https://go.vansh.nyc/29d?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | American Trim | Artificial Intelligence Co-op | Sidney, OH | <a href="https://go.vansh.nyc/29b?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| Viavi Solutions | Software Engineering Co-op | Bothell, WA | <a href="https://go.vansh.nyc/29B?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Thomson Reuters | Research Engineer Intern | Toronto, Canada | <a href="https://go.vansh.nyc/28u?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Nowadays | Product Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/282?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op, Group 11-80 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/285?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
