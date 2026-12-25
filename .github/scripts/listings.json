@@ -97172,5 +97172,160 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798214905,
+        "url": "https://go.vansh.nyc/29h",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Southern First Bank",
+        "title": "Development/Programming Intern",
+        "source": "vanshb03",
+        "id": "9933c9c9-9e3e-4828-b55f-c4d8463bbb7e",
+        "date_posted": 1798212835,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798214905,
+        "url": "https://go.vansh.nyc/29i",
+        "locations": [
+            "Mason, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "Software Development Intern, LCS",
+        "source": "vanshb03",
+        "id": "298b9407-7336-437d-8139-352a6447416c",
+        "date_posted": 1798212994,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798214905,
+        "url": "https://go.vansh.nyc/29j",
+        "locations": [
+            "Mason, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "Software Developer Intern, Lifecycle Collaboration Software",
+        "source": "vanshb03",
+        "id": "54bbd1de-9687-4cb7-bc23-fb4348599c34",
+        "date_posted": 1798212995,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798214905,
+        "url": "https://go.vansh.nyc/29k",
+        "locations": [
+            "Costa Mesa, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "Software Engineer Intern, Product Engineering Software",
+        "source": "vanshb03",
+        "id": "f7e14faf-7fbc-4739-bc78-6e70e10f5564",
+        "date_posted": 1798213620,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798214905,
+        "url": "https://go.vansh.nyc/29l",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "Software Development Intern, Simulation and Test Solutions",
+        "source": "vanshb03",
+        "id": "b9c84ce6-7649-457d-8fb0-be084fa70dca",
+        "date_posted": 1798213622,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798214905,
+        "url": "https://go.vansh.nyc/29m",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
+        "source": "vanshb03",
+        "id": "4e6d2b5e-0e58-43fb-9621-29c4c4b60408",
+        "date_posted": 1798213757,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798214905,
+        "url": "https://go.vansh.nyc/29n",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "3D Tech Intern",
+        "source": "vanshb03",
+        "id": "ad37585b-ce3d-45be-bdd9-70960e88d5ca",
+        "date_posted": 1798213881,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798214905,
+        "url": "https://go.vansh.nyc/29o",
+        "locations": [
+            "Burlington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "Software Development Intern, EDA",
+        "source": "vanshb03",
+        "id": "b1706b0c-852e-4f4f-a6d6-c0163d83aa11",
+        "date_posted": 1798214124,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798214905,
+        "url": "https://go.vansh.nyc/29p",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "Physical Design & Product Engineering Intern, EDA",
+        "source": "vanshb03",
+        "id": "44af1bb1-50e1-4ea4-b878-02189b5d61c7",
+        "date_posted": 1798214124,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
