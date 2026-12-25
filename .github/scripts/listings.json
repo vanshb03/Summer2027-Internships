@@ -97121,5 +97121,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798193254,
+        "url": "https://go.vansh.nyc/29e",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Faith Technologies",
+        "title": "Digital Analyst Intern",
+        "source": "vanshb03",
+        "id": "902e3193-c30f-41f1-b742-90e6269a94e9",
+        "date_posted": 1798156800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
