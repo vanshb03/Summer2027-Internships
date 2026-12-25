@@ -97138,5 +97138,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798200471,
+        "url": "https://go.vansh.nyc/29f",
+        "locations": [
+            "Kitchener, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Co-operators",
+        "title": "Full-Stack Developer Co-op",
+        "source": "vanshb03",
+        "id": "0c733755-fe0d-40c1-957a-7a6dd39e1929",
+        "date_posted": 1798196309,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
