@@ -97070,5 +97070,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798168076,
+        "url": "https://go.vansh.nyc/29b",
+        "locations": [
+            "Sidney, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "American Trim",
+        "title": "Artificial Intelligence Co-op",
+        "source": "vanshb03",
+        "id": "74bd1d8d-08ef-455a-af1b-e6885fc6ab2f",
+        "date_posted": 1798164248,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798168076,
+        "url": "https://go.vansh.nyc/29c",
+        "locations": [
+            "Wilmington, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Airborne Maintenance and Engineering Services",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "73a77893-fea2-4b99-84bb-5ee00789fbab",
+        "date_posted": 1798165805,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
