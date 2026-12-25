@@ -97379,5 +97379,107 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798224009,
+        "url": "https://go.vansh.nyc/29v",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Nabors",
+        "title": "RigLINE Intern",
+        "source": "vanshb03",
+        "id": "de5145d5-90ed-4a0a-8d1f-3666cd437470",
+        "date_posted": 1794597823,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798224009,
+        "url": "https://go.vansh.nyc/29w",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Nabors",
+        "title": "AI Center of Excellence Intern",
+        "source": "vanshb03",
+        "id": "c617c581-f3b9-475e-8a9f-d127567429a5",
+        "date_posted": 1794953679,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798224009,
+        "url": "https://go.vansh.nyc/29x",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Dalio Family Office",
+        "title": "Data & AI Intern",
+        "source": "vanshb03",
+        "id": "584587d8-34a1-474e-bf5f-2e582dd3d15c",
+        "date_posted": 1798073276,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798224009,
+        "url": "https://go.vansh.nyc/29y",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trinity",
+        "title": "Information Risk Management Intern",
+        "source": "vanshb03",
+        "id": "180e449f-2c65-4724-bbbb-6c4f82bfad9a",
+        "date_posted": 1798087118,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798224009,
+        "url": "https://go.vansh.nyc/29z",
+        "locations": [
+            "Tonawanda, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Linde",
+        "title": "Generative Artificial Intelligence & Machine Learning Intern",
+        "source": "vanshb03",
+        "id": "9ae72fb7-9d76-4e18-a0af-65d616b9b42e",
+        "date_posted": 1798090532,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798224009,
+        "url": "https://go.vansh.nyc/29A",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ASICS",
+        "title": "Sales AI and Analytics Intern",
+        "source": "vanshb03",
+        "id": "f90ed01f-ec51-4afb-9987-e7379fa4f6d2",
+        "date_posted": 1798120720,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
