@@ -97327,5 +97327,40 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798216506,
+        "url": "https://go.vansh.nyc/29q",
+        "locations": [
+            "Mason, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "AI Software Developer Intern, T&I",
+        "source": "vanshb03",
+        "id": "c7df1d25-286a-4b8c-82c6-ea1e1cf80e6f",
+        "date_posted": 1798213621,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798216675,
+        "url": "https://go.vansh.nyc/29r",
+        "locations": [
+            "Troy, MI",
+            "Livonia, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Siemens",
+        "title": "Software Development Intern, Lifecycle Collaboration Software",
+        "source": "vanshb03",
+        "id": "9871b56a-23d5-4d74-8359-baa2e0f7fc2c",
+        "date_posted": 1798214374,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
