@@ -47,7 +47,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Southern First Bank | Development/Programming Intern | Greenville, SC | <a href="https://go.vansh.nyc/29h?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
-| Siemens | Software Development Intern, LCS | Mason, OH | <a href="https://go.vansh.nyc/29i?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Siemens | Software Development Intern, Lifecycle Collaboration Software | Troy, MI</br>Livonia, MI | <a href="https://go.vansh.nyc/29r?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | AI Software Developer Intern, T&I | Mason, OH | <a href="https://go.vansh.nyc/29q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Software Development Intern, LCS | Mason, OH | <a href="https://go.vansh.nyc/29i?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Software Developer Intern, Lifecycle Collaboration Software | Mason, OH | <a href="https://go.vansh.nyc/29j?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Software Engineer Intern, Product Engineering Software | Costa Mesa, CA | <a href="https://go.vansh.nyc/29k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Software Development Intern, Simulation and Test Solutions | Remote</br>United States | <a href="https://go.vansh.nyc/29l?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
