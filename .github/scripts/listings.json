@@ -97532,5 +97532,209 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29E",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "New York Life Insurance Company",
+        "title": "IBM i Developer Intern",
+        "source": "vanshb03",
+        "id": "24bf6ceb-c645-4fef-88a3-99ffefffe825",
+        "date_posted": 1798227257,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29F",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Autodesk",
+        "title": "Cloud Developer Intern, Time Tracking",
+        "source": "vanshb03",
+        "id": "b68aff46-2656-4433-b58e-87ac41ab84de",
+        "date_posted": 1798227531,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29G",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Autodesk",
+        "title": "Software Developer Intern, Time Tracking",
+        "source": "vanshb03",
+        "id": "cd42985d-9c07-4a57-88e6-5d70b44e7e0a",
+        "date_posted": 1798227532,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29H",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Autodesk",
+        "title": "Software Developer Intern",
+        "source": "vanshb03",
+        "id": "46b93c74-c9b2-4bda-8ef1-5c7f592fa3b9",
+        "date_posted": 1798227549,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29I",
+        "locations": [
+            "Deerfield Beach, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mapei",
+        "title": "Analytics Specialist Intern",
+        "source": "vanshb03",
+        "id": "1074e03f-0316-4120-af07-4602de42411d",
+        "date_posted": 1798228033,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29J",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Software Engineer Intern, RMS Core",
+        "source": "vanshb03",
+        "id": "5e125bc5-813e-40b7-9a70-94f29da69be4",
+        "date_posted": 1798228474,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29K",
+        "locations": [
+            "Littleton, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Software Engineer Intern, Space",
+        "source": "vanshb03",
+        "id": "f837e263-3ed4-43e6-89cb-bed7ebe1fa18",
+        "date_posted": 1798228476,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29L",
+        "locations": [
+            "Herndon, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Cyber Software Engineer Intern, Space",
+        "source": "vanshb03",
+        "id": "1a4caa56-f596-4436-8674-637a067dd068",
+        "date_posted": 1798228477,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29M",
+        "locations": [
+            "Herndon, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Software Engineer Intern, Technical Space",
+        "source": "vanshb03",
+        "id": "f4829cc5-f718-4c22-b94c-a6e905086b53",
+        "date_posted": 1798228478,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29N",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "AI Software Engineer Intern, Enterprise Business Services",
+        "source": "vanshb03",
+        "id": "8c83d038-9f70-4c2f-a6b8-83340f13f9f0",
+        "date_posted": 1798228483,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29O",
+        "locations": [
+            "Mt Laurel, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Engineering Intern, RMS Core",
+        "source": "vanshb03",
+        "id": "d60091d0-1c8c-4b00-b1bc-74c18ae063d8",
+        "date_posted": 1798228486,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798229297,
+        "url": "https://go.vansh.nyc/29P",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lockheed Martin",
+        "title": "Software Engineer Intern, Space",
+        "source": "vanshb03",
+        "id": "6a3e9674-9967-4fbb-9ab4-235c20cecb10",
+        "date_posted": 1798228523,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
