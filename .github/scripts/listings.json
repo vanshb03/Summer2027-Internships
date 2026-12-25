@@ -97155,5 +97155,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798211289,
+        "url": "https://go.vansh.nyc/29g",
+        "locations": [
+            "Round Lake, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Takeda",
+        "title": "Manufacturing Science AI/ML Intern",
+        "source": "vanshb03",
+        "id": "67dfc946-3e48-4ce9-9485-f02f723dfb10",
+        "date_posted": 1797984000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
