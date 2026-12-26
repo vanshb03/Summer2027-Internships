@@ -48,6 +48,10 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Yazaki | Software Engineer Intern, EI Software | Canton, MI | <a href="https://go.vansh.nyc/2a7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | TGS | Data Science Intern, R&T | Houston, TX | <a href="https://go.vansh.nyc/2ag?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| STMicroelectronics | Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/2aH?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development | Carmel, IN | <a href="https://go.vansh.nyc/2aI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | ASIC Design Verification Intern, Mixed Verification Engineering | Coppell, TX | <a href="https://go.vansh.nyc/2aK?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/2aL?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | SPX Technologies | Embedded Software Engineer Intern | Fremont, CA | <a href="https://go.vansh.nyc/2a5?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Software Engineer Intern, Generative AI | Elk Grove Village, IL | <a href="https://go.vansh.nyc/2a6?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Purdue University | Undergraduate Realtime Simulation Programmer Intern | West Lafayette, IN | <a href="https://go.vansh.nyc/2a9?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
@@ -66,6 +70,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Software Engineer Intern | Columbia, MD | <a href="https://go.vansh.nyc/2ar?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Hubbell | Engineering Intern, Software | St. Louis, MO | <a href="https://go.vansh.nyc/2aw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Engineering Intern, AI Software | Herndon, VA | <a href="https://go.vansh.nyc/2am?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| Design Ready Controls | Software Developer Intern | Brooklyn Park, MN | <a href="https://go.vansh.nyc/2aD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Canadian National Railway | Software Engineering Developer Intern | Canada | <a href="https://go.vansh.nyc/2aj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Software Engineer Intern | Canada | <a href="https://go.vansh.nyc/2ak?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Onboard and Network Developer Intern | Canada | <a href="https://go.vansh.nyc/2al?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |

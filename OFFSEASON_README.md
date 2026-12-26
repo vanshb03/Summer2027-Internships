@@ -43,9 +43,15 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Teradyne | AI Engineer Intern | North Reading, MA | <a href="https://go.vansh.nyc/2aC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| STMicroelectronics | Software Algorithm Embedded Intern, Algorithm Development Engineering | Santa Clara, CA | <a href="https://go.vansh.nyc/2aG?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | Software Algorithm/Embedded Intern, Algorithm Developer Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/2aJ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| RevSpring | Software Co-op | Boston, MA | <a href="https://go.vansh.nyc/2aF?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Lincoln Electric | Software Engineer Intern | Hamilton, Canada | <a href="https://go.vansh.nyc/2ah?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Liebherr | Software Development Intern | Newport News, VA | <a href="https://go.vansh.nyc/2as?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| FEG Investment Advisors | Software Engineer Intern | Cincinnati, OH | <a href="https://go.vansh.nyc/2aE?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | CRH | Data Engineering Intern | Atlanta, GA | <a href="https://go.vansh.nyc/2ao?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| Arrow Senior Living | Analytics Intern | St. Charles, MO | <a href="https://go.vansh.nyc/2aM?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Alstom | Data Science & AI Intern, Quality | St-Bruno-de-Montarville, Canada | <a href="https://go.vansh.nyc/2at?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | First Solar (US) | Product Strategy & AI Intern | Perrysburg, OH | <a href="https://go.vansh.nyc/29R?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Deloitte | Tech & Transformation Co-op, Engineering | Montreal, Canada</br>Toronto, Canada | <a href="https://go.vansh.nyc/29V?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
