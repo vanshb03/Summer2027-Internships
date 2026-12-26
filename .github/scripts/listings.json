@@ -98638,5 +98638,193 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798319148,
+        "url": "https://go.vansh.nyc/2aO",
+        "locations": [
+            "Scarborough, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trench Group",
+        "title": "AI & ML Intern",
+        "source": "vanshb03",
+        "id": "6c36a8f8-c4a6-4b71-899a-de4533272c13",
+        "date_posted": 1798300002,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798319327,
+        "url": "https://go.vansh.nyc/2aP",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MonoSol",
+        "title": "Application Development Intern",
+        "source": "vanshb03",
+        "id": "f1c2cee0-64ca-4628-a79a-0bbc39c4aea6",
+        "date_posted": 1798314322,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798319421,
+        "url": "https://go.vansh.nyc/2aQ",
+        "locations": [
+            "Montreal, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CDPQ",
+        "title": "Quantitative Finance Intern",
+        "source": "vanshb03",
+        "id": "d5ad95e2-f2ac-412b-85d1-e09a181fc09f",
+        "date_posted": 1797292800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Fall"
+    },
+    {
+        "date_updated": 1798319421,
+        "url": "https://go.vansh.nyc/2aR",
+        "locations": [
+            "Charlotte, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Selective Insurance",
+        "title": "IT Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "f25ae88f-74e5-4633-82da-4e97e21ade56",
+        "date_posted": 1797465600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798319421,
+        "url": "https://go.vansh.nyc/2aS",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Take Two",
+        "title": "Data Intelligence Analyst Intern",
+        "source": "vanshb03",
+        "id": "fa453d5f-f82e-475b-9a60-1f1bbbda764b",
+        "date_posted": 1797542739,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798319421,
+        "url": "https://go.vansh.nyc/2aT",
+        "locations": [
+            "Franklinton, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Novonesis",
+        "title": "Data Pipeline Operations Intern",
+        "source": "vanshb03",
+        "id": "2d3ce189-98a7-4d28-a24d-2abeb17f101f",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798319421,
+        "url": "https://go.vansh.nyc/2aU",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Publishers Circulation Fulfillment",
+        "title": "Software Development Intern, IT",
+        "source": "vanshb03",
+        "id": "07549d71-61ca-4615-a96c-64f7415c8882",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798319421,
+        "url": "https://go.vansh.nyc/2aV",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sargent & Lundy",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "540a7a93-58d6-4259-8acb-17f9a0fc049a",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798319421,
+        "url": "https://go.vansh.nyc/2aW",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sargent & Lundy",
+        "title": "AI & Automation Intern",
+        "source": "vanshb03",
+        "id": "57825273-f524-44d1-a720-f8194d3682d7",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798319421,
+        "url": "https://go.vansh.nyc/2aX",
+        "locations": [
+            "Wilmington, DE"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sargent & Lundy",
+        "title": "AI & Automation Intern",
+        "source": "vanshb03",
+        "id": "174b07c1-9149-4bdc-b120-8eed6248be68",
+        "date_posted": 1797811200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798319573,
+        "url": "https://go.vansh.nyc/2aY",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PSEG",
+        "title": "IT Intern, EAPS Integration",
+        "source": "vanshb03",
+        "id": "e3e95bd9-e335-4249-9e29-67a47c3c4554",
+        "date_posted": 1798202253,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
