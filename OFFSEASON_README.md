@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Trench Group | AI & ML Intern | Scarborough, Canada | <a href="https://go.vansh.nyc/2aO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Teradyne | AI Engineer Intern | North Reading, MA | <a href="https://go.vansh.nyc/2aC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | STMicroelectronics | Software Algorithm Embedded Intern, Algorithm Development Engineering | Santa Clara, CA | <a href="https://go.vansh.nyc/2aG?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Software Algorithm/Embedded Intern, Algorithm Developer Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/2aJ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
@@ -71,6 +72,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Teknor Apex Company | Analytics Engineer Co-op | Pawtucket, RI | <a href="https://go.vansh.nyc/24M?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | TechInsights | Junior Data Analyst Co-op | Ottawa, Canada | <a href="https://go.vansh.nyc/23T?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Pika | Growth Analytics Intern, Applied AI | Palo Alto, CA | <a href="https://go.vansh.nyc/24l?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Novonesis | Data Pipeline Operations Intern | Franklinton, NC | <a href="https://go.vansh.nyc/2aT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Eulerity | Forward Deployed Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/25q?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | ↳ | AI-First Product Manager Intern | New York, NY | <a href="https://go.vansh.nyc/25m?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, Canada | <a href="https://go.vansh.nyc/23A?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
@@ -90,6 +92,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Commonwealth of Massachusetts | IT Application Business Analyst Developer Co-op | Boston, MA | <a href="https://go.vansh.nyc/20L?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | GIS AI Data Engineer Co-op | Boston, MA | <a href="https://go.vansh.nyc/20M?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | ↳ | GIS Data Analyst Co-op | Boston, MA | <a href="https://go.vansh.nyc/20N?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| CDPQ | Quantitative Finance Intern | Montreal, Canada | <a href="https://go.vansh.nyc/2aQ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | Ralliant | Firmware Engineering Co-op | Solon, OH | <a href="https://go.vansh.nyc/200?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Ewing Marion Kauffman Foundation | Data & AI Analyst Intern | Kansas City, MO | <a href="https://go.vansh.nyc/20P?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | Bloom Energy | Procurement Data Analyst Intern | San Jose, CA | <a href="https://go.vansh.nyc/20T?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
