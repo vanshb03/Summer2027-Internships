@@ -97975,5 +97975,481 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2a5",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SPX Technologies",
+        "title": "Embedded Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "4d8c662c-7094-4771-99f6-9be3d0e1e40e",
+        "date_posted": 1798279901,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2a6",
+        "locations": [
+            "Elk Grove Village, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SPX Technologies",
+        "title": "Software Engineer Intern, Generative AI",
+        "source": "vanshb03",
+        "id": "7309675c-a62f-416a-9e1c-29f93359e6f7",
+        "date_posted": 1798279904,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2a7",
+        "locations": [
+            "Canton, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Yazaki",
+        "title": "Software Engineer Intern, EI Software",
+        "source": "vanshb03",
+        "id": "bf8367f9-066a-4861-a00d-6e87fb51d37e",
+        "date_posted": 1798279982,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2a8",
+        "locations": [
+            "Fenton, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Miller Industries, LLC",
+        "title": "Design Automation Development Intern",
+        "source": "vanshb03",
+        "id": "80137caa-625c-42ed-adbc-08e5b014544f",
+        "date_posted": 1798280088,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2a9",
+        "locations": [
+            "West Lafayette, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Purdue University",
+        "title": "Undergraduate Realtime Simulation Programmer Intern",
+        "source": "vanshb03",
+        "id": "85b1b889-ff21-4fb6-8865-bcb7d66f2833",
+        "date_posted": 1798280315,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2aa",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Student Technical Assistant Intern, Computational Scientist/Engineer",
+        "source": "vanshb03",
+        "id": "1c406889-a8d2-4287-8902-f116bb8eeeb3",
+        "date_posted": 1798280606,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ab",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Research Program Intern, Embedded and AI Systems",
+        "source": "vanshb03",
+        "id": "a991398f-cb14-4fb5-a5a8-e894e3d2697a",
+        "date_posted": 1798280606,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ac",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Research Program Intern, AI & Machine Learning Researcher",
+        "source": "vanshb03",
+        "id": "ddcb42ac-b71d-4780-a9f7-8f2b2e5b6e5c",
+        "date_posted": 1798280607,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ad",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Research Program Intern, Air Traffic Control Systems",
+        "source": "vanshb03",
+        "id": "700b8536-bd7f-4c5a-a521-0cd1f337f079",
+        "date_posted": 1798280608,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ae",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Research Program Intern, Homeland Sensors and Analytics",
+        "source": "vanshb03",
+        "id": "08227aec-7a80-4376-8bf6-e68e3e292281",
+        "date_posted": 1798280608,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2af",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Research Program Intern, AI and Geospatial Analysis for Natural Hazards",
+        "source": "vanshb03",
+        "id": "c0404aea-369a-4ff6-914f-c75171ee546a",
+        "date_posted": 1798280609,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ag",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TGS",
+        "title": "Data Science Intern, R&T",
+        "source": "vanshb03",
+        "id": "03a66c74-ca77-4c26-9764-64d30deddd8d",
+        "date_posted": 1798281042,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ah",
+        "locations": [
+            "Hamilton, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Lincoln Electric",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "18ad4cca-2974-4e14-b7fc-2d3350cba80f",
+        "date_posted": 1798281127,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ai",
+        "locations": [
+            "St Charles, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Arrow Senior Living",
+        "title": "Analytics Intern",
+        "source": "vanshb03",
+        "id": "837e9689-553c-4884-9d00-b165d9c2a8c4",
+        "date_posted": 1798281393,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2aj",
+        "locations": [
+            "Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Canadian National Railway",
+        "title": "Software Engineering Developer Intern",
+        "source": "vanshb03",
+        "id": "b08763ee-8bd1-48ab-8ec7-55011b8bc440",
+        "date_posted": 1798281544,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ak",
+        "locations": [
+            "Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Canadian National Railway",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "7efa2c99-c010-4706-9c84-1fd59fc3a331",
+        "date_posted": 1798281544,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2al",
+        "locations": [
+            "Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Canadian National Railway",
+        "title": "Onboard and Network Developer Intern",
+        "source": "vanshb03",
+        "id": "54978e24-60e2-405d-a03b-2a98a3ece1c9",
+        "date_posted": 1798281544,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2am",
+        "locations": [
+            "Herndon, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hubbell",
+        "title": "Engineering Intern, AI Software",
+        "source": "vanshb03",
+        "id": "e0d09b3b-90df-416c-9c77-8688e74140d4",
+        "date_posted": 1798281759,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2an",
+        "locations": [
+            "Alpharetta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Landis+Gyr",
+        "title": "Software Engineering Intern, IoT & Device Data Analytics",
+        "source": "vanshb03",
+        "id": "74f55d0a-f889-46ca-8f25-1312e806dc57",
+        "date_posted": 1798282310,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ao",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CRH",
+        "title": "Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "5e111abd-da64-4c7f-b422-5d3b84a96c25",
+        "date_posted": 1798282423,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ap",
+        "locations": [
+            "Nisku, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Precision Drilling Corporation",
+        "title": "Rig Automation Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "4d7b7a58-09f5-4899-890e-71ac25832f29",
+        "date_posted": 1798282859,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2aq",
+        "locations": [
+            "Crane, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Huntington Ingalls Industries",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f420f7d2-b2c3-4795-9aee-32acf77fc3b0",
+        "date_posted": 1798282967,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2ar",
+        "locations": [
+            "Columbia, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Huntington Ingalls Industries",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "c15b51c4-8351-4ae1-ba88-9afc9a760be0",
+        "date_posted": 1798282968,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2as",
+        "locations": [
+            "Newport News, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Liebherr",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "85c60cb3-0c03-4b7b-9d71-ea2abd2f8ff7",
+        "date_posted": 1798284388,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2at",
+        "locations": [
+            "St-Bruno-de-Montarville, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Alstom",
+        "title": "Data Science & AI Intern, Quality",
+        "source": "vanshb03",
+        "id": "6a180715-ef11-4e7b-8a09-525ef63833ad",
+        "date_posted": 1798284596,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2au",
+        "locations": [
+            "White Plains, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "New York Power Authority",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "fc93ed69-0d76-4d72-b840-bd504c9bf1b7",
+        "date_posted": 1798284873,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290507,
+        "url": "https://go.vansh.nyc/2av",
+        "locations": [
+            "White Plains, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "New York Power Authority",
+        "title": "Data Management Intern",
+        "source": "vanshb03",
+        "id": "8955f150-2b5d-470f-86fc-cfa05fe98028",
+        "date_posted": 1798284873,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798290567,
+        "url": "https://go.vansh.nyc/2aw",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Hubbell",
+        "title": "Engineering Intern, Software",
+        "source": "vanshb03",
+        "id": "c0c06928-a603-4bb8-af7b-d66dbe24a240",
+        "date_posted": 1798281760,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
