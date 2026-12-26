@@ -97941,5 +97941,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798254518,
+        "url": "https://go.vansh.nyc/2a3",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "University of Texas at Austin",
+        "title": "Analytics Intern",
+        "source": "vanshb03",
+        "id": "2beeaa44-4435-47b9-b45d-04d2b8888569",
+        "date_posted": 1795392000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
