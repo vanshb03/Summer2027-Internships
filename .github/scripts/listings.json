@@ -98451,5 +98451,192 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aC",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teradyne",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "b5bfcf14-12f9-4ca1-8a1b-b069db8cc7ad",
+        "date_posted": 1798298559,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aD",
+        "locations": [
+            "Brooklyn Park, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Design Ready Controls",
+        "title": "Software Developer Intern",
+        "source": "vanshb03",
+        "id": "80bcc6cc-9467-4217-a194-5f8bb139919c",
+        "date_posted": 1798298919,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aE",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "FEG Investment Advisors",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "ad678361-324a-46ba-a7c7-b21cb0b1853d",
+        "date_posted": 1798299686,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aF",
+        "locations": [
+            "Boston, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RevSpring",
+        "title": "Software Co-op",
+        "source": "vanshb03",
+        "id": "2f0d568f-7d23-4ba4-9108-71fda2ba1f8b",
+        "date_posted": 1798301012,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aG",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "STMicroelectronics",
+        "title": "Software Algorithm Embedded Intern, Algorithm Development Engineering",
+        "source": "vanshb03",
+        "id": "56ae29bf-2272-446b-91e1-4237e6667719",
+        "date_posted": 1798301779,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aH",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "STMicroelectronics",
+        "title": "Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer",
+        "source": "vanshb03",
+        "id": "8985011c-6782-4154-8467-3eb5cee52f07",
+        "date_posted": 1798301779,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aI",
+        "locations": [
+            "Carmel, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "STMicroelectronics",
+        "title": "Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development",
+        "source": "vanshb03",
+        "id": "52c412c2-e6c7-435e-b5e8-fba235b8e88e",
+        "date_posted": 1798301780,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aJ",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "STMicroelectronics",
+        "title": "Software Algorithm/Embedded Intern, Algorithm Developer Engineer",
+        "source": "vanshb03",
+        "id": "b30c2cec-c10a-475e-9634-8c6c432c3cac",
+        "date_posted": 1798301780,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aK",
+        "locations": [
+            "Coppell, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "STMicroelectronics",
+        "title": "ASIC Design Verification Intern, Mixed Verification Engineering",
+        "source": "vanshb03",
+        "id": "8d93ef63-601f-43b4-81e4-285636e7a8d1",
+        "date_posted": 1798301781,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798304884,
+        "url": "https://go.vansh.nyc/2aL",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "STMicroelectronics",
+        "title": "Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer",
+        "source": "vanshb03",
+        "id": "06015a9f-fa13-440b-93f1-a6af2bcaa2f3",
+        "date_posted": 1798301782,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798305100,
+        "url": "https://go.vansh.nyc/2aM",
+        "locations": [
+            "St. Charles, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Arrow Senior Living",
+        "title": "Analytics Intern",
+        "source": "vanshb03",
+        "id": "19354c45-65a4-4b7d-a32f-a3240e04e104",
+        "date_posted": 1798304959,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
