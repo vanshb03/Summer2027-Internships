@@ -97958,5 +97958,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798258068,
+        "url": "https://go.vansh.nyc/2a4",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Applied Materials",
+        "title": "Product Line Management Intern",
+        "source": "vanshb03",
+        "id": "63e58b28-b13c-4064-8643-cca300ecc672",
+        "date_posted": 1796342400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
