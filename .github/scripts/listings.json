@@ -34386,13 +34386,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793171118,
+        "date_updated": 1798276488,
         "url": "https://go.vansh.nyc/X9",
         "locations": [
             "Schenectady, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Wabtec",
         "title": "Software Engineering Co-op",
         "source": "vanshb03",
