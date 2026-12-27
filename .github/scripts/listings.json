@@ -98895,5 +98895,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798348059,
+        "url": "https://go.vansh.nyc/2b5",
+        "locations": [
+            "Arlington, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CrowdStrike",
+        "title": "Threat Intelligence Launch Intern",
+        "source": "vanshb03",
+        "id": "a4d90cc2-5930-4ffd-9487-40e4a7212749",
+        "date_posted": 1798329600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798348102,
+        "url": "https://go.vansh.nyc/2b6",
+        "locations": [
+            "Kansas City, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Spotlight",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "0e6add3d-ca89-4e27-bbe9-7f2c16ac8a5d",
+        "date_posted": 1796226642,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
