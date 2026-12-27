@@ -98826,5 +98826,74 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798333679,
+        "url": "https://go.vansh.nyc/2aZ",
+        "locations": [
+            "Grand Rapids, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Fishbeck",
+        "title": "Data Science and AI/Machine Learning Intern",
+        "source": "vanshb03",
+        "id": "b34013db-435c-4c74-91a4-a8d764ebc9f8",
+        "date_posted": 1798326512,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798333679,
+        "url": "https://go.vansh.nyc/2b0",
+        "locations": [
+            "Van Buren Twp, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Advanced Assembly Products",
+        "title": "AI & Automation Engineer Intern",
+        "source": "vanshb03",
+        "id": "54a6ae07-6477-415d-9aa9-c9fecf5bd47c",
+        "date_posted": 1798326617,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798333679,
+        "url": "https://go.vansh.nyc/2b1",
+        "locations": [
+            "Florence, SC",
+            "Greenville, SC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ACS Technologies",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "61a932ab-818b-438e-888b-582ae75504f9",
+        "date_posted": 1798328532,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798333839,
+        "url": "https://go.vansh.nyc/2b2",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ventrilo.ai",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "5931c8f9-0888-4b82-aa24-4a01b7adf8ea",
+        "date_posted": 1798224605,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
