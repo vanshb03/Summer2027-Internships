@@ -93341,13 +93341,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797617489,
+        "date_updated": 1798391675,
         "url": "https://go.vansh.nyc/24Y",
         "locations": [
             "Orlando, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Disney",
         "title": "AI Software Engineering Intern",
         "source": "vanshb03",
@@ -94160,13 +94160,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797653500,
+        "date_updated": 1798391675,
         "url": "https://go.vansh.nyc/25T",
         "locations": [
             "Orlando, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Disney",
         "title": "Site Reliability Engineering Intern",
         "source": "vanshb03",
@@ -99011,6 +99011,40 @@
         "source": "vanshb03",
         "id": "cc506cf6-ce95-438d-a39b-5b08249157d9",
         "date_posted": 1798280214,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798391419,
+        "url": "https://go.vansh.nyc/2bd",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Research Program Intern, CI Cybersecurity, Energy Systems",
+        "source": "vanshb03",
+        "id": "2a190e51-92f6-4b9f-9103-7d4bab0ed958",
+        "date_posted": 1798185600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798391419,
+        "url": "https://go.vansh.nyc/2be",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "sponsorship": "U.S. Citizenship is Required",
+        "active": true,
+        "company_name": "MIT Lincoln Laboratory",
+        "title": "Cyber Security Co-op",
+        "source": "vanshb03",
+        "id": "78a1ab65-ad55-481c-a9c0-da0aa3a4c76f",
+        "date_posted": 1798185600,
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
