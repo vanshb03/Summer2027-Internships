@@ -58,6 +58,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | CRH | Data Engineering Intern | Atlanta, GA | <a href="https://go.vansh.nyc/2ao?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Arrow Senior Living | Analytics Intern | St. Charles, MO | <a href="https://go.vansh.nyc/2aM?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Alstom | Data Science & AI Intern, Quality | St-Bruno-de-Montarville, Canada | <a href="https://go.vansh.nyc/2at?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| MIT Lincoln Laboratory | Cyber Security Co-op 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2be?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | First Solar (US) | Product Strategy & AI Intern | Perrysburg, OH | <a href="https://go.vansh.nyc/29R?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Deloitte | Tech & Transformation Co-op, Engineering | Montreal, Canada</br>Toronto, Canada | <a href="https://go.vansh.nyc/29V?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Co-operators | Full-Stack Developer Co-op | Kitchener, Canada | <a href="https://go.vansh.nyc/29f?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
