@@ -51,6 +51,10 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Lincoln Electric | Software Engineer Intern | Hamilton, Canada | <a href="https://go.vansh.nyc/2ah?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Liebherr | Software Development Intern | Newport News, VA | <a href="https://go.vansh.nyc/2as?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | FEG Investment Advisors | Software Engineer Intern | Cincinnati, OH | <a href="https://go.vansh.nyc/2aE?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ENGIE | AI Governance & Agent Development Intern | Houston, TX | <a href="https://go.vansh.nyc/2b9?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | Application Development Intern, Grid Scale Renewables GIS | Houston, TX | <a href="https://go.vansh.nyc/2ba?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | Data Transformation Intern | Houston, TX | <a href="https://go.vansh.nyc/2bb?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | Application Integration Intern | Houston, TX | <a href="https://go.vansh.nyc/2bc?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | CRH | Data Engineering Intern | Atlanta, GA | <a href="https://go.vansh.nyc/2ao?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Arrow Senior Living | Analytics Intern | St. Charles, MO | <a href="https://go.vansh.nyc/2aM?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Alstom | Data Science & AI Intern, Quality | St-Bruno-de-Montarville, Canada | <a href="https://go.vansh.nyc/2at?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
