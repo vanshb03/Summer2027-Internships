@@ -98946,5 +98946,73 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798376881,
+        "url": "https://go.vansh.nyc/2b9",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ENGIE",
+        "title": "AI Governance & Agent Development Intern",
+        "source": "vanshb03",
+        "id": "5d982aaf-dd13-4e30-8b9e-833aa346fea3",
+        "date_posted": 1798280178,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798376881,
+        "url": "https://go.vansh.nyc/2ba",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ENGIE",
+        "title": "Application Development Intern, Grid Scale Renewables GIS",
+        "source": "vanshb03",
+        "id": "c79d0eb2-112f-4c7d-aac6-8cc0e2007a62",
+        "date_posted": 1798280206,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798376881,
+        "url": "https://go.vansh.nyc/2bb",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ENGIE",
+        "title": "Data Transformation Intern",
+        "source": "vanshb03",
+        "id": "ad518937-5bd0-4736-88db-6214bf38f8ca",
+        "date_posted": 1798280213,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798376881,
+        "url": "https://go.vansh.nyc/2bc",
+        "locations": [
+            "Houston, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ENGIE",
+        "title": "Application Integration Intern",
+        "source": "vanshb03",
+        "id": "cc506cf6-ce95-438d-a39b-5b08249157d9",
+        "date_posted": 1798280214,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
