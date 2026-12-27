@@ -99048,5 +99048,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798405880,
+        "url": "https://go.vansh.nyc/2bg",
+        "locations": [
+            "Earth City, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MiTek",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "5ae6a78c-a8bf-4a4b-b412-11152a2acda5",
+        "date_posted": 1798304959,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798405880,
+        "url": "https://go.vansh.nyc/2bh",
+        "locations": [
+            "Greenwood Village, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MiTek",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "1a5b60e0-fcc6-48aa-9aae-5735255c0c6f",
+        "date_posted": 1798304959,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798405880,
+        "url": "https://go.vansh.nyc/2bi",
+        "locations": [
+            "Greenwood Village, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MiTek",
+        "title": "Software Engineering Intern, Structure",
+        "source": "vanshb03",
+        "id": "e1adf800-09cd-4234-9b9c-581a1c28057f",
+        "date_posted": 1798304959,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
