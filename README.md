@@ -59,6 +59,9 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | New York Power Authority | AI Engineer Intern | White Plains, NY | <a href="https://go.vansh.nyc/2au?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Data Management Intern | White Plains, NY | <a href="https://go.vansh.nyc/2av?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | MonoSol | Application Development Intern | Chicago, IL | <a href="https://go.vansh.nyc/2aP?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| MiTek | Data Scientist Intern | Earth City, MO | <a href="https://go.vansh.nyc/2bg?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | AI Intern | Greenwood Village, CO | <a href="https://go.vansh.nyc/2bh?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | Software Engineering Intern, Structure | Greenwood Village, CO | <a href="https://go.vansh.nyc/2bi?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | MIT Lincoln Laboratory | Student Technical Assistant Intern, Computational Scientist/Engineer | Lexington, MA | <a href="https://go.vansh.nyc/2aa?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Research Program Intern, Embedded and AI Systems | Lexington, MA | <a href="https://go.vansh.nyc/2ab?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Research Program Intern, AI & Machine Learning Researcher | Lexington, MA | <a href="https://go.vansh.nyc/2ac?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
