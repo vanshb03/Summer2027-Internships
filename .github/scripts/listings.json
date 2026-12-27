@@ -38128,13 +38128,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793412414,
+        "date_updated": 1798362857,
         "url": "https://go.vansh.nyc/11T",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Beli",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -38145,13 +38145,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793412414,
+        "date_updated": 1798362857,
         "url": "https://go.vansh.nyc/11U",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Beli",
         "title": "Data Science Intern",
         "source": "vanshb03",
@@ -98926,6 +98926,23 @@
         "source": "vanshb03",
         "id": "0e6add3d-ca89-4e27-bbe9-7f2c16ac8a5d",
         "date_posted": 1796226642,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798362302,
+        "url": "https://go.vansh.nyc/2b7",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CLEAR",
+        "title": "Conversational AI & Member Experience Intern",
+        "source": "vanshb03",
+        "id": "21e288e3-cc3f-49d9-9182-9dc13c9c2b92",
+        "date_posted": 1798337873,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
