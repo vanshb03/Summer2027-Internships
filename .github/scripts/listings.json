@@ -91411,13 +91411,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797449987,
+        "date_updated": 1798487047,
         "url": "https://go.vansh.nyc/22P",
         "locations": [
             "Campbell, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Barracuda Networks",
         "title": "Data Engineer Intern",
         "source": "vanshb03",
@@ -98198,13 +98198,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1798290507,
+        "date_updated": 1798487047,
         "url": "https://go.vansh.nyc/2ai",
         "locations": [
             "St Charles, MO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Arrow Senior Living",
         "title": "Analytics Intern",
         "source": "vanshb03",
@@ -98623,13 +98623,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1798305100,
+        "date_updated": 1798487047,
         "url": "https://go.vansh.nyc/2aM",
         "locations": [
             "St. Charles, MO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Arrow Senior Living",
         "title": "Analytics Intern",
         "source": "vanshb03",
@@ -99218,6 +99218,160 @@
         "source": "vanshb03",
         "id": "241787d8-a08a-4039-bc91-35eb30fc0e00",
         "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798486644,
+        "url": "https://go.vansh.nyc/2bt",
+        "locations": [
+            "Calgary, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ARC Resources",
+        "title": "Enablement and Reporting Intern",
+        "source": "vanshb03",
+        "id": "37e9c2fe-b4bd-4abd-9c47-c97c3900a24b",
+        "date_posted": 1798484574,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798486644,
+        "url": "https://go.vansh.nyc/2bu",
+        "locations": [
+            "Calgary, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ARC Resources",
+        "title": "Information Management Intern",
+        "source": "vanshb03",
+        "id": "c205f51d-da1b-4503-a3da-175642f6f9a8",
+        "date_posted": 1798484575,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798486644,
+        "url": "https://go.vansh.nyc/2bv",
+        "locations": [
+            "Calgary, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ARC Resources",
+        "title": "Data Services Co-op",
+        "source": "vanshb03",
+        "id": "568342a2-0146-4264-bccd-7fa344d2ebd6",
+        "date_posted": 1798484583,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798486644,
+        "url": "https://go.vansh.nyc/2bw",
+        "locations": [
+            "Austin, TX",
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RWE",
+        "title": "AI Engineer Intern",
+        "source": "vanshb03",
+        "id": "87059253-39b9-48f2-8029-d446cef29999",
+        "date_posted": 1798484667,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798486644,
+        "url": "https://go.vansh.nyc/2bx",
+        "locations": [
+            "Calgary, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trans Mountain",
+        "title": "IT Enablement & Innovation Intern",
+        "source": "vanshb03",
+        "id": "f4d8ed24-4e78-4f71-8cdc-3b03cb1b5f2c",
+        "date_posted": 1798484891,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798486644,
+        "url": "https://go.vansh.nyc/2by",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MTSI",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "596261f3-aa64-4d70-b024-d211b193b6e4",
+        "date_posted": 1798485042,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798486644,
+        "url": "https://go.vansh.nyc/2bz",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Technology & Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "040c04bb-ee88-46b3-8657-7a8d47c2cb3b",
+        "date_posted": 1798485639,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798486644,
+        "url": "https://go.vansh.nyc/2bA",
+        "locations": [
+            "Goleta, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Leonardo DRS",
+        "title": "Embedded Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "931fb9f9-93a8-4486-a2f6-e6e76667198a",
+        "date_posted": 1798485653,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798486671,
+        "url": "https://go.vansh.nyc/2bB",
+        "locations": [
+            "Davidson, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ingersoll Rand",
+        "title": "AI SAP Intern, Center of Excellence",
+        "source": "vanshb03",
+        "id": "4eadc91a-8cdf-4fe7-b2ff-876ba10b0d9b",
+        "date_posted": 1798484728,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
