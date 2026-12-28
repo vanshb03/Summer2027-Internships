@@ -43,6 +43,13 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Keurig Dr Pepper | Quality Data Analytics Co-op, Research and Development | Frisco, TX | <a href="https://go.vansh.nyc/2bG?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| ↳ | Platform Integrations/eCommerce Co-op, Engineering/Technology | Burlington, MA | <a href="https://go.vansh.nyc/2bH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| ↳ | Mobile App Development Co-op, Information Technology | Burlington, MA | <a href="https://go.vansh.nyc/2bI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| ↳ | Maintenance Excellence Data Analyst/Industrial Engineer Co-op, Engineering/Technology | Essex Junction, VT | <a href="https://go.vansh.nyc/2bJ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| Boehringer Ingelheim | IT Advanced Applications Co-op, AI | Athens, GA | <a href="https://go.vansh.nyc/2bN?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| Trinzic | Software Application Developer Intern | Remote</br>United States</br>Silver Spring, MD | <a href="https://go.vansh.nyc/2bC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
+| ↳ | Software Application Developer Intern, GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote</br>United States</br>Silver Spring, MD | <a href="https://go.vansh.nyc/2bD?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | KBR Wyle Services | Software Application Developer Intern for GOES-R Series Satellites | Remote</br>United States</br>Silver Spring, MD | <a href="https://go.vansh.nyc/2br?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | Trench Group | AI & ML Intern | Scarborough, Canada | <a href="https://go.vansh.nyc/2aO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Teradyne | AI Engineer Intern | North Reading, MA | <a href="https://go.vansh.nyc/2aC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
