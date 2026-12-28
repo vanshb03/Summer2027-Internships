@@ -82,7 +82,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | AI-First Product Manager Intern | New York, NY | <a href="https://go.vansh.nyc/25m?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, Canada | <a href="https://go.vansh.nyc/23A?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Brookhaven Lab | Student Assistant Intern, High-Frequency ASIC Design | Upton, NY | <a href="https://go.vansh.nyc/251?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
-| Vertiv | AI Intern | Huntsville, AL | <a href="https://go.vansh.nyc/23z?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Regal Rexnord | Information Technology Co-op | Lincoln, MO | <a href="https://go.vansh.nyc/24D?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Matrix Absence Management | Software Engineering Co-op | Philadelphia, PA | <a href="https://go.vansh.nyc/23H?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Marmon Holdings | Data Engineering Co-op | Milwaukee, WI | <a href="https://go.vansh.nyc/24h?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
@@ -506,6 +505,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Shopify | Engineering and Data Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/G?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 19 |
 | Tapestry | Software Engineer Intern, Backend | New York, NY | 🔒 | Dec 22 |
 | Prosper Global | Geospatial Analytics & Mapping Intern | Remote</br>United States | 🔒 | Dec 17 |
+| Vertiv | AI Intern | Huntsville, AL | 🔒 | Dec 16 |
 | Acumatica | Developer Intern | Montreal, Canada | 🔒 | Dec 15 |
 | Panasonic Holdings | Legal Technology & AI Intern | United States | 🔒 | Dec 14 |
 | Hologic, Inc. | Software Engineer Co-op | Marlborough, MA | 🔒 | Dec 10 |
