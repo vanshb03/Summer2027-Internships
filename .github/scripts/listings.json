@@ -99790,5 +99790,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798499386,
+        "url": "https://go.vansh.nyc/2c5",
+        "locations": [
+            "Irving, TX"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Lennar",
+        "title": "AI Engineering Intern",
+        "source": "vanshb03",
+        "id": "cca9a697-ffc7-4613-a0bb-74dd1e9ad20d",
+        "date_posted": 1798304959,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798499386,
+        "url": "https://go.vansh.nyc/2c6",
+        "locations": [
+            "Irving, TX"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Lennar",
+        "title": "Security Engineer Intern",
+        "source": "vanshb03",
+        "id": "b5676e98-6aba-4025-b0d2-6cdfac9724ac",
+        "date_posted": 1798304959,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798499386,
+        "url": "https://go.vansh.nyc/2c7",
+        "locations": [
+            "Plano, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tyler Technologies",
+        "title": "DevOps Engineer Intern",
+        "source": "vanshb03",
+        "id": "f27c78d5-ec4f-4b20-bf16-792aa3708916",
+        "date_posted": 1798397418,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
