@@ -99099,5 +99099,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798420258,
+        "url": "https://go.vansh.nyc/2bj",
+        "locations": [
+            "Chesterfield, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "MiTek",
+        "title": "Software Engineering Intern, Production",
+        "source": "vanshb03",
+        "id": "f0e55a6a-69ef-4895-8546-43dccf680e98",
+        "date_posted": 1798304959,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798420258,
+        "url": "https://go.vansh.nyc/2bk",
+        "locations": [
+            "Grand Rapids, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Meijer",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "b230ae64-3746-4e13-8934-eca7652de3b4",
+        "date_posted": 1798319468,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
