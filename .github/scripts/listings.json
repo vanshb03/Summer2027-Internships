@@ -99601,5 +99601,126 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798490102,
+        "url": "https://go.vansh.nyc/2bQ",
+        "locations": [
+            "New Haven, CT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Knights of Columbus",
+        "title": "Data Analytics & AI Intern",
+        "source": "vanshb03",
+        "id": "f95347ee-b76c-4296-aeee-65cb6eec782b",
+        "date_posted": 1798487708,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798490237,
+        "url": "https://go.vansh.nyc/2bR",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AriensCo",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "19fbc6e5-6741-4cee-8358-6a1660acd48a",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798490237,
+        "url": "https://go.vansh.nyc/2bS",
+        "locations": [
+            "Springfield, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CoxHealth",
+        "title": "IT Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "f8588bf0-3b9d-4d11-a399-8aedbb7e6c08",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798490237,
+        "url": "https://go.vansh.nyc/2bT",
+        "locations": [
+            "Remote",
+            "United States",
+            "Silver Spring, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trinzic",
+        "title": "Software Application Developer Intern, Total Operational Weather Readiness-Satellites (TOWR-S)",
+        "source": "vanshb03",
+        "id": "ef56ad04-9faa-467a-99b4-6f14427d8aa5",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798490237,
+        "url": "https://go.vansh.nyc/2bU",
+        "locations": [
+            "Peachtree Corners, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Herschend",
+        "title": "Insights & Analytics Intern",
+        "source": "vanshb03",
+        "id": "c183aaab-8fee-4f74-aee7-16f67d1ad625",
+        "date_posted": 1798487887,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798490237,
+        "url": "https://go.vansh.nyc/2bV",
+        "locations": [
+            "New Bremen, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Crown Equipment Corporation",
+        "title": "Data Services Analyst Co-op",
+        "source": "vanshb03",
+        "id": "3f48feb4-5259-4409-92b9-34ab7b612158",
+        "date_posted": 1798489214,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798490260,
+        "url": "https://go.vansh.nyc/2bW",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cypherpunk",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "80c8e6f0-beec-47de-9e78-ab3129a80aad",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
