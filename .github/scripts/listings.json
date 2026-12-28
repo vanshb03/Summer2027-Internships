@@ -99756,5 +99756,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798495764,
+        "url": "https://go.vansh.nyc/2c3",
+        "locations": [
+            "LaVista, NE"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Midland Scientific",
+        "title": "Agentic AI Developer Intern",
+        "source": "vanshb03",
+        "id": "3379ab0f-9b67-4745-9ed5-7439591b3aad",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
