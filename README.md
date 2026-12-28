@@ -250,7 +250,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | T-Mobile | CSOC Intern | Bellevue, WA</br>Overland Park, KS</br>Frisco, TX | <a href="https://go.vansh.nyc/27m?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | SPX Technologies | IT Intern | Brentwood, MO | <a href="https://go.vansh.nyc/26t?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Spectrum Brands | AI & Automation Development Intern | United States | <a href="https://go.vansh.nyc/26k?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Saint-Gobain | Manufacturing Data & Business Intelligence Intern | New York, NY | <a href="https://go.vansh.nyc/26p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Indiana Department of Health | Governor's Intern, Office of Data and Analytics | Indianapolis, IN | <a href="https://go.vansh.nyc/26s?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Chicago Transit Authority | Transportation Planning Analytics Intern | Chicago, IL | <a href="https://go.vansh.nyc/26r?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Transit Data Analyst Intern | Chicago, IL | <a href="https://go.vansh.nyc/26l?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
@@ -2714,6 +2713,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ManTech | C/C++ Developer Intern | Lexington Park, MD | 🔒 | Dec 21 |
 | Henry Ford Health | Data Analytics Intern | Troy, MI | 🔒 | Dec 21 |
 | ↳ | College Data Analytics Intern | Troy, MI | 🔒 | Dec 21 |
+| Saint-Gobain | Manufacturing Data & Business Intelligence Intern | New York, NY | 🔒 | Dec 19 |
 | Disney | AI Software Engineering Intern | Orlando, FL | 🔒 | Dec 18 |
 | ↳ | Site Reliability Engineering Intern | Orlando, FL | 🔒 | Dec 18 |
 | DensityAI | Technical Intern | Mountain View, CA | 🔒 | Dec 18 |
