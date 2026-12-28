@@ -99722,5 +99722,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798492209,
+        "url": "https://go.vansh.nyc/2c0",
+        "locations": [
+            "Tarrytown, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Regeneron Pharmaceuticals",
+        "title": "Workplace Strategy & Planning Analytics Intern",
+        "source": "vanshb03",
+        "id": "f27d51eb-bfce-4fa0-8c66-a0329b6fa69f",
+        "date_posted": 1798304959,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
