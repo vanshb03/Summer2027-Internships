@@ -99841,5 +99841,23 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798501026,
+        "url": "https://go.vansh.nyc/2c8",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Mobius Logic",
+        "title": "Computational Research & Autonomous Systems Intern",
+        "source": "vanshb03",
+        "id": "b414d0f3-277f-400e-bfb6-a827736711d1",
+        "date_posted": 1798499017,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
