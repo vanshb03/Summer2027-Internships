@@ -99773,5 +99773,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798497585,
+        "url": "https://go.vansh.nyc/2c4",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Codal",
+        "title": "Full Stack Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "c65b7964-6413-4a0e-b805-bd79b8856310",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
