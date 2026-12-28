@@ -92115,13 +92115,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797521822,
+        "date_updated": 1798476173,
         "url": "https://go.vansh.nyc/23z",
         "locations": [
             "Huntsville, AL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Vertiv",
         "title": "AI Intern",
         "source": "vanshb03",
