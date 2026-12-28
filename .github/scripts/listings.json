@@ -94537,14 +94537,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797757968,
+        "date_updated": 1798483460,
         "url": "https://go.vansh.nyc/26g",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Unanet",
         "title": "AI Builder Intern",
         "source": "vanshb03",
@@ -94555,14 +94555,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797771901,
+        "date_updated": 1798483460,
         "url": "https://go.vansh.nyc/26h",
         "locations": [
             "Remote",
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Unanet",
         "title": "AI Data Strategy Intern",
         "source": "vanshb03",
