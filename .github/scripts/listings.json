@@ -94675,13 +94675,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797786632,
+        "date_updated": 1798477983,
         "url": "https://go.vansh.nyc/26p",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Saint-Gobain",
         "title": "Manufacturing Data & Business Intelligence Intern",
         "source": "vanshb03",
