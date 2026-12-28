@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| KBR Wyle Services | Software Application Developer Intern for GOES-R Series Satellites | Remote</br>United States</br>Silver Spring, MD | <a href="https://go.vansh.nyc/2br?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | Trench Group | AI & ML Intern | Scarborough, Canada | <a href="https://go.vansh.nyc/2aO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Teradyne | AI Engineer Intern | North Reading, MA | <a href="https://go.vansh.nyc/2aC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | STMicroelectronics | Software Algorithm Embedded Intern, Algorithm Development Engineering | Santa Clara, CA | <a href="https://go.vansh.nyc/2aG?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
