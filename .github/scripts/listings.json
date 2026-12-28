@@ -99150,5 +99150,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798463102,
+        "url": "https://go.vansh.nyc/2bo",
+        "locations": [
+            "Marietta, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Applied Technical Services",
+        "title": "Agentic AI Developer Intern",
+        "source": "vanshb03",
+        "id": "c8873490-e74e-47a6-9ffa-ee7c1c79d44a",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
