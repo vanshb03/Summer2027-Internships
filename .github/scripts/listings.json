@@ -35917,13 +35917,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793286335,
+        "date_updated": 1798469069,
         "url": "https://go.vansh.nyc/Z3",
         "locations": [
             "Arlington, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Two Six Technologies",
         "title": "Systems Software Engineer Intern",
         "source": "vanshb03",
