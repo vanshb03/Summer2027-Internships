@@ -99133,5 +99133,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798441840,
+        "url": "https://go.vansh.nyc/2bn",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Sargent & Lundy",
+        "title": "Cyber Security Intern",
+        "source": "vanshb03",
+        "id": "f65e4b76-d8c0-45dd-a83f-5603eda793ff",
+        "date_posted": 1798405691,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
