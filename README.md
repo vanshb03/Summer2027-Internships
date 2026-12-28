@@ -95,6 +95,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Research Program Intern, AI and Geospatial Analysis for Natural Hazards | Lexington, MA | <a href="https://go.vansh.nyc/2af?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Miller Industries, LLC | Design Automation Development Intern | Fenton, MI | <a href="https://go.vansh.nyc/2a8?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Meijer | Data Science Intern | Grand Rapids, MI | <a href="https://go.vansh.nyc/2bk?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| Lennar | Data Engineering Intern 🛂 | Miami, FL | <a href="https://go.vansh.nyc/2c2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Landis+Gyr | Software Engineering Intern, IoT & Device Data Analytics | Alpharetta, GA | <a href="https://go.vansh.nyc/2an?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Huntington Ingalls Industries | Software Engineer Intern | Crane, IN | <a href="https://go.vansh.nyc/2aq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Software Engineer Intern | Columbia, MD | <a href="https://go.vansh.nyc/2ar?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
