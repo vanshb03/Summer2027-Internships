@@ -8730,13 +8730,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1798481635,
         "url": "https://go.vansh.nyc/8n",
         "locations": [
             "Menomonee Falls, WI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Watts Water",
         "title": "Product Management Co-op",
         "source": "vanshb03",
@@ -58270,13 +58270,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794308917,
+        "date_updated": 1798481635,
         "url": "https://go.vansh.nyc/1qh",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Waymo",
         "title": "Software Engineer Intern, Multiverse",
         "source": "vanshb03",
@@ -99203,5 +99203,23 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798481225,
+        "url": "https://go.vansh.nyc/2bs",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CareSource",
+        "title": "IT Encounter Modernization and Automation Intern",
+        "source": "vanshb03",
+        "id": "241787d8-a08a-4039-bc91-35eb30fc0e00",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
