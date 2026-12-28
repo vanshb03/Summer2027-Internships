@@ -69259,7 +69259,7 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795133139,
+        "date_updated": 1798488850,
         "url": "https://go.vansh.nyc/1DF",
         "locations": [
             "Westerville, OH",
@@ -69267,7 +69267,7 @@
             "Huntsville, AL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Vertiv",
         "title": "AI Intern",
         "source": "vanshb03",
@@ -99372,6 +99372,232 @@
         "source": "vanshb03",
         "id": "4eadc91a-8cdf-4fe7-b2ff-876ba10b0d9b",
         "date_posted": 1798484728,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bC",
+        "locations": [
+            "Remote",
+            "United States",
+            "Silver Spring, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trinzic",
+        "title": "Software Application Developer Intern",
+        "source": "vanshb03",
+        "id": "71091311-7c1b-47a1-81da-95962822b733",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bD",
+        "locations": [
+            "Remote",
+            "United States",
+            "Silver Spring, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Trinzic",
+        "title": "Software Application Developer Intern, GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S)",
+        "source": "vanshb03",
+        "id": "d045c041-5a0a-4052-beb7-dda2d932d5a0",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bE",
+        "locations": [
+            "Modesto, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Gallo",
+        "title": "Geospatial Data Science Intern",
+        "source": "vanshb03",
+        "id": "76c992b8-faf5-465a-97c1-381cdd1aa235",
+        "date_posted": 1798486420,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bF",
+        "locations": [
+            "Frisco, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keurig Dr Pepper",
+        "title": "Quality Data Analytics Intern, Research and Development",
+        "source": "vanshb03",
+        "id": "3ce2ad23-379d-4bd5-a3e4-eb62bfc47d97",
+        "date_posted": 1798486620,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bG",
+        "locations": [
+            "Frisco, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keurig Dr Pepper",
+        "title": "Quality Data Analytics Co-op, Research and Development",
+        "source": "vanshb03",
+        "id": "1d5181b5-78a2-4e1b-b6e6-240f80500bfa",
+        "date_posted": 1798486621,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Fall"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bH",
+        "locations": [
+            "Burlington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keurig Dr Pepper",
+        "title": "Platform Integrations/eCommerce Co-op, Engineering/Technology",
+        "source": "vanshb03",
+        "id": "38da8fd6-8f5d-4d48-99bd-92c8bc43ca98",
+        "date_posted": 1798486621,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Fall"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bI",
+        "locations": [
+            "Burlington, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keurig Dr Pepper",
+        "title": "Mobile App Development Co-op, Information Technology",
+        "source": "vanshb03",
+        "id": "a3f86ef6-dff6-4988-b34f-2f403e91be4b",
+        "date_posted": 1798486622,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Fall"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bJ",
+        "locations": [
+            "Essex Junction, VT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Keurig Dr Pepper",
+        "title": "Maintenance Excellence Data Analyst/Industrial Engineer Co-op, Engineering/Technology",
+        "source": "vanshb03",
+        "id": "908399c6-f398-4562-999c-54cbee30a7dd",
+        "date_posted": 1798486623,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bK",
+        "locations": [
+            "Princeton, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Maximus",
+        "title": "Software Engineer Intern, Digital Solutions",
+        "source": "vanshb03",
+        "id": "75d9b881-44c3-4fd9-b0e6-bfddc4ec1c3d",
+        "date_posted": 1798487096,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bL",
+        "locations": [
+            "Bismarck, ND",
+            "Fargo, ND"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Doosan",
+        "title": "Embedded Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "e4ea1296-8b0e-436c-a811-e957bc0d3da3",
+        "date_posted": 1798487110,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bM",
+        "locations": [
+            "Fenton, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Miller Industries, LLC",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "3545fa50-c21b-46e6-96ea-2cdc75b37dc3",
+        "date_posted": 1798487178,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798488447,
+        "url": "https://go.vansh.nyc/2bN",
+        "locations": [
+            "Athens, GA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Boehringer Ingelheim",
+        "title": "IT Advanced Applications Co-op, AI",
+        "source": "vanshb03",
+        "id": "8d2044b9-197b-4204-8c3c-4cfde2311733",
+        "date_posted": 1798487499,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
+    },
+    {
+        "date_updated": 1798488636,
+        "url": "https://go.vansh.nyc/2bO",
+        "locations": [
+            "Grand Rapids, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RDV Corporation",
+        "title": "IT Data Analyst Intern",
+        "source": "vanshb03",
+        "id": "981c8b1e-726e-4975-8362-442fff530667",
+        "date_posted": 1798469902,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
