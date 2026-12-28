@@ -86936,13 +86936,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796987161,
+        "date_updated": 1798479816,
         "url": "https://go.vansh.nyc/1XY",
         "locations": [
             "Houston, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Atlas Copco Group",
         "title": "Applications Engineer Intern, AI",
         "source": "vanshb03",
@@ -99167,5 +99167,41 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798479432,
+        "url": "https://go.vansh.nyc/2bq",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Blackstone",
+        "title": "Investment Data Science Analyst Intern",
+        "source": "vanshb03",
+        "id": "46f5abfb-a6ba-4bb7-950d-148eafbd84fc",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798479600,
+        "url": "https://go.vansh.nyc/2br",
+        "locations": [
+            "Remote",
+            "United States",
+            "Silver Spring, MD"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KBR Wyle Services",
+        "title": "Software Application Developer Intern for GOES-R Series Satellites",
+        "source": "vanshb03",
+        "id": "605dc784-2791-4e03-9bbf-a476dd3a57be",
+        "date_posted": 1798416000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
