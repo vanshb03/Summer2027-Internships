@@ -99739,5 +99739,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798494338,
+        "url": "https://go.vansh.nyc/2c2",
+        "locations": [
+            "Miami, FL"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "Lennar",
+        "title": "Data Engineering Intern",
+        "source": "vanshb03",
+        "id": "7e5bd2f2-3ec2-4b51-af92-bf2323a2ce1c",
+        "date_posted": 1798304959,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
