@@ -93784,13 +93784,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797638789,
+        "date_updated": 1798434899,
         "url": "https://go.vansh.nyc/25u",
         "locations": [
             "Mountain View, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DensityAI",
         "title": "Technical Intern",
         "source": "vanshb03",
