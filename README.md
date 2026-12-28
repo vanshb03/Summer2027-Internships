@@ -258,8 +258,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Safety Computer Asset/Data Analysis Intern | Chicago, IL | <a href="https://go.vansh.nyc/26m?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Safety Data Analyst Intern | Chicago, IL | <a href="https://go.vansh.nyc/26n?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Project and Data Analytics Intern | Chicago, IL | <a href="https://go.vansh.nyc/26o?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Unanet | AI Data Strategy Intern | Remote</br>United States | <a href="https://go.vansh.nyc/26h?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| ↳ | AI Builder Intern | Remote</br>United States | <a href="https://go.vansh.nyc/26g?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Tepa Companies | Environmental Data Analyst Intern | Denver, CO | <a href="https://go.vansh.nyc/255?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Teleflex | Software Engineering Intern | Morrisville, NC | <a href="https://go.vansh.nyc/25V?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Setpoint Medical Corporation | Software/Firmware Engineering Co-op | Valencia, CA | <a href="https://go.vansh.nyc/26b?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
@@ -2714,6 +2712,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Henry Ford Health | Data Analytics Intern | Troy, MI | 🔒 | Dec 21 |
 | ↳ | College Data Analytics Intern | Troy, MI | 🔒 | Dec 21 |
 | Saint-Gobain | Manufacturing Data & Business Intelligence Intern | New York, NY | 🔒 | Dec 19 |
+| Unanet | AI Builder Intern | Remote</br>United States | 🔒 | Dec 18 |
+| ↳ | AI Data Strategy Intern | Remote</br>United States | 🔒 | Dec 18 |
 | Disney | AI Software Engineering Intern | Orlando, FL | 🔒 | Dec 18 |
 | ↳ | Site Reliability Engineering Intern | Orlando, FL | 🔒 | Dec 18 |
 | DensityAI | Technical Intern | Mountain View, CA | 🔒 | Dec 18 |
