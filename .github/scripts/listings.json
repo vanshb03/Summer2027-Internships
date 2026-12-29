@@ -99893,5 +99893,143 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798510040,
+        "url": "https://go.vansh.nyc/2cd",
+        "locations": [
+            "Austin, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bitdeer",
+        "title": "Research Engineer Intern, Model Efficiency",
+        "source": "vanshb03",
+        "id": "939746d9-360e-4dc1-ba26-9430a30e0074",
+        "date_posted": 1798508209,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798510040,
+        "url": "https://go.vansh.nyc/2ce",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cologix",
+        "title": "Software Development Intern, Data Center AI",
+        "source": "vanshb03",
+        "id": "7d66eb07-28cb-404c-8f35-8ede45e6b19b",
+        "date_posted": 1798508280,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798510040,
+        "url": "https://go.vansh.nyc/2cf",
+        "locations": [
+            "Ashburn, VA",
+            "Columbus, OH",
+            "Denver, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cologix",
+        "title": "Business Intelligence & Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "be4b3cf6-b139-432f-a5d5-52b7db6cf74f",
+        "date_posted": 1798508281,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798510040,
+        "url": "https://go.vansh.nyc/2cg",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Port Authority NY NJ",
+        "title": "Customer Service & Data Analytics Intern, E-ZPass",
+        "source": "vanshb03",
+        "id": "5cf07bb4-641f-427b-827f-38999b65665f",
+        "date_posted": 1798508626,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798510040,
+        "url": "https://go.vansh.nyc/2ch",
+        "locations": [
+            "Centennial, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Redwire",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "9a3d8cdb-5657-46c8-b420-9088aec189bd",
+        "date_posted": 1798508764,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798510078,
+        "url": "https://go.vansh.nyc/2ci",
+        "locations": [
+            "Pittsford, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Paylocity",
+        "title": "Implementation Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "03521295-7327-4cf4-af94-a4f3e34c39bd",
+        "date_posted": 1797659851,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798510078,
+        "url": "https://go.vansh.nyc/2cj",
+        "locations": [
+            "Schaumburg, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Paylocity",
+        "title": "Implementation Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "91250bc8-af87-435a-84c5-cfe4209ff939",
+        "date_posted": 1797902474,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798510239,
+        "url": "https://go.vansh.nyc/2ck",
+        "locations": [
+            "Roy, UT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Oshkosh",
+        "title": "Digital Technology Intern, Application Development",
+        "source": "vanshb03",
+        "id": "3e7a7414-9d7b-4582-b8bc-7c7c10a648e8",
+        "date_posted": 1798510096,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
