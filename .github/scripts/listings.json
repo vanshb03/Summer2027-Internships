@@ -100135,5 +100135,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798562250,
+        "url": "https://go.vansh.nyc/2cs",
+        "locations": [
+            "Guelph, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Co-operators",
+        "title": "Systems Developer Intern, Digital Technology",
+        "source": "vanshb03",
+        "id": "c386dc48-7029-43f1-8d20-3334baef4572",
+        "date_posted": 1798560007,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798562250,
+        "url": "https://go.vansh.nyc/2ct",
+        "locations": [
+            "Cambridge, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RidgeTech Automation",
+        "title": "Integrated Software Co-op",
+        "source": "vanshb03",
+        "id": "b75a731f-886a-42ef-ba0d-748bbc3ff308",
+        "date_posted": 1798561226,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
