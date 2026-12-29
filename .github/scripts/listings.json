@@ -100186,5 +100186,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798569619,
+        "url": "https://go.vansh.nyc/2cw",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Turner & Townsend",
+        "title": "Digital Co-op",
+        "source": "vanshb03",
+        "id": "a08c65d7-e494-424b-b3bc-849d228c823f",
+        "date_posted": 1798567869,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
