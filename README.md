@@ -50,6 +50,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | RWE | AI Engineer Intern | Austin, TX</br>Chicago, IL | <a href="https://go.vansh.nyc/2bw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | RDV Corporation | IT Data Analyst Intern | Grand Rapids, MI | <a href="https://go.vansh.nyc/2bO?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Port Authority NY NJ | Technology & Data Analytics Intern | New York, NY | <a href="https://go.vansh.nyc/2bz?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| Murata Americas | Test Engineering Software Development Intern | Nashua, NH | <a href="https://go.vansh.nyc/2cb?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | MTSI | Software Development Intern | St. Louis, MO | <a href="https://go.vansh.nyc/2by?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Mobius Logic | Computational Research & Autonomous Systems Intern | Remote</br>United States | <a href="https://go.vansh.nyc/2c8?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Miller Industries, LLC | Software Development Intern | Fenton, MI | <a href="https://go.vansh.nyc/2bM?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
@@ -57,6 +58,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Leonardo DRS | Embedded Software Engineer Intern | Goleta, CA | <a href="https://go.vansh.nyc/2bA?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Knights of Columbus | Data Analytics & AI Intern | New Haven, CT | <a href="https://go.vansh.nyc/2bQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Keurig Dr Pepper | Quality Data Analytics Intern, Research and Development | Frisco, TX | <a href="https://go.vansh.nyc/2bF?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| J. Wagner | Analytics and AI Intern | Plymouth, MN | <a href="https://go.vansh.nyc/2ca?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Ingersoll Rand | AI SAP Intern, Center of Excellence | Davidson, NC | <a href="https://go.vansh.nyc/2bB?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Herschend | Insights & Analytics Intern | Peachtree Corners, GA | <a href="https://go.vansh.nyc/2bU?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Gallo | Geospatial Data Science Intern | Modesto, CA | <a href="https://go.vansh.nyc/2bE?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
@@ -669,7 +671,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Synopsys | DME Intern | Exton, PA | <a href="https://go.vansh.nyc/1Vx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Skyworks | Validation Automation Intern | Hillsboro, OR | <a href="https://go.vansh.nyc/1Xv?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Shamrock Foods Company | Business Analytics Intern, Commercial Sales | Phoenix, AZ | <a href="https://go.vansh.nyc/21S?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
-| Scout AI | Embedded Software Engineer Intern | Sunnyvale, CA | <a href="https://go.vansh.nyc/1Vt?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Samsung Research America Internship | Computational Designer, 3D Specialist Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1V7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | ↳ | Computational Designer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1V8?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | QTS | Software Product Development Intern | Ashburn, VA | <a href="https://go.vansh.nyc/1VY?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
@@ -2799,6 +2800,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Stifel | Data Analyst Intern | St. Louis, MO | 🔒 | Dec 08 |
 | Smartsheet | Software Engineering Intern, Knowledge Graph | Bellevue, WA | 🔒 | Dec 08 |
 | ↳ | Software Engineering Intern, Agent Engineering | Bellevue, WA | 🔒 | Dec 08 |
+| Scout AI | Embedded Software Engineer Intern | Sunnyvale, CA | 🔒 | Dec 08 |
 | Propio | Data Analytics Intern | Overland Park, KS | 🔒 | Dec 08 |
 | Mercury | Software Engineering Intern | New York, NY</br>San Francisco, CA | 🔒 | Dec 08 |
 | L3Harris Technologies | Software/Cloud Engineer Intern | Melbourne, FL | 🔒 | Dec 08 |
