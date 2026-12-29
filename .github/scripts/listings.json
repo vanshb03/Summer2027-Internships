@@ -45587,13 +45587,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793682523,
+        "date_updated": 1798514074,
         "url": "https://go.vansh.nyc/1c9",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "CNA Insurance",
         "title": "Software Engineering Intern, Technology",
         "source": "vanshb03",
@@ -45900,13 +45900,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793686189,
+        "date_updated": 1798514074,
         "url": "https://go.vansh.nyc/1cr",
         "locations": [
             "Tempe, AZ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DriveTime",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
