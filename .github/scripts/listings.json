@@ -100065,5 +100065,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798549781,
+        "url": "https://go.vansh.nyc/2co",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Magma Space",
+        "title": "Embedded Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "6aecdebb-97b2-495f-be0b-e2662ace1189",
+        "date_posted": 1798549647,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
