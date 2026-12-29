@@ -20161,13 +20161,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1793013503,
+        "date_updated": 1798517635,
         "url": "https://go.vansh.nyc/CE",
         "locations": [
             "Madison, WI"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "American Family Insurance Group",
         "title": "Enterprise Data Intern, Enablement, Service & Support",
         "source": "vanshb03",
