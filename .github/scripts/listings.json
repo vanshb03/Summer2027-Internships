@@ -11846,13 +11846,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792442374,
+        "date_updated": 1798575243,
         "url": "https://go.vansh.nyc/bj",
         "locations": [
             "Fort Collins, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Generac",
         "title": "Micro-Grid Systems Engineering Intern",
         "source": "vanshb03",
@@ -22176,13 +22176,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1798575243,
         "url": "https://go.vansh.nyc/F6",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "F5",
         "title": "Software Developer Intern",
         "source": "vanshb03",
@@ -100251,6 +100251,75 @@
         "source": "vanshb03",
         "id": "9a1df3e9-4cb6-42c0-b5b9-f7e195a8e5c9",
         "date_posted": 1763754416,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798574865,
+        "url": "https://go.vansh.nyc/2cB",
+        "locations": [
+            "Westminster, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Parsons",
+        "title": "Electro-Optical Systems / Computer Vision Intern",
+        "source": "vanshb03",
+        "id": "6ab769da-2943-4908-a27b-7b17be448cc4",
+        "date_posted": 1798502400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798574865,
+        "url": "https://go.vansh.nyc/2cC",
+        "locations": [
+            "Boulder, CO",
+            "San Diego, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Qualcomm",
+        "title": "Machine Learning / AI Engineer Intern, Government Technologies",
+        "source": "vanshb03",
+        "id": "5cfdc7b3-52d3-4d74-8f92-117b79cf4087",
+        "date_posted": 1798572441,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798575019,
+        "url": "https://go.vansh.nyc/2cD",
+        "locations": [
+            "Edmonton, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PCL Construction",
+        "title": "Software Developer Intern",
+        "source": "vanshb03",
+        "id": "97d87ef8-dc7a-40dd-88d4-2a221d1fc0ac",
+        "date_posted": 1798574887,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798575019,
+        "url": "https://go.vansh.nyc/2cE",
+        "locations": [
+            "Edmonton, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PCL Construction",
+        "title": "Data Science Intern",
+        "source": "vanshb03",
+        "id": "8f0c0a80-021f-4848-b009-d35a98aa0b2d",
+        "date_posted": 1798574887,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
