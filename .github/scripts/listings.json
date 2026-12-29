@@ -100082,5 +100082,58 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798560419,
+        "url": "https://go.vansh.nyc/2cp",
+        "locations": [
+            "Allen, TX",
+            "Springfield, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Jack Henry",
+        "title": "AI Platform Support Engineer Intern",
+        "source": "vanshb03",
+        "id": "f6e77248-3b87-4cc9-a47c-ddd41a10e290",
+        "date_posted": 1798559165,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798560419,
+        "url": "https://go.vansh.nyc/2cq",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Woven by Toyota",
+        "title": "Software Engineer Intern, Tooling",
+        "source": "vanshb03",
+        "id": "e4b5208c-760b-4ab0-a8d5-ead9e7cfd312",
+        "date_posted": 1798559608,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798560419,
+        "url": "https://go.vansh.nyc/2cr",
+        "locations": [
+            "Palo Alto, CA",
+            "Ann Arbor, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Woven by Toyota",
+        "title": "Software Engineer Intern, Embedded",
+        "source": "vanshb03",
+        "id": "de3034f9-f2fb-4940-b4ab-5e437689132e",
+        "date_posted": 1798559609,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
