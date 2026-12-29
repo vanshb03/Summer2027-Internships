@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Xpansiv | DevOps Intern | New York, NY | <a href="https://go.vansh.nyc/2cn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Keurig Dr Pepper | Quality Data Analytics Co-op, Research and Development | Frisco, TX | <a href="https://go.vansh.nyc/2bG?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | ↳ | Platform Integrations/eCommerce Co-op, Engineering/Technology | Burlington, MA | <a href="https://go.vansh.nyc/2bH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | ↳ | Mobile App Development Co-op, Information Technology | Burlington, MA | <a href="https://go.vansh.nyc/2bI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
