@@ -84861,13 +84861,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796774532,
+        "date_updated": 1798505040,
         "url": "https://go.vansh.nyc/1Vt",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Scout AI",
         "title": "Embedded Software Engineer Intern",
         "source": "vanshb03",
@@ -99856,6 +99856,40 @@
         "source": "vanshb03",
         "id": "b414d0f3-277f-400e-bfb6-a827736711d1",
         "date_posted": 1798499017,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798504511,
+        "url": "https://go.vansh.nyc/2ca",
+        "locations": [
+            "Plymouth, MN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "J. Wagner",
+        "title": "Analytics and AI Intern",
+        "source": "vanshb03",
+        "id": "ff05f568-5ec1-4182-8629-24cdd434e9da",
+        "date_posted": 1798488622,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798504511,
+        "url": "https://go.vansh.nyc/2cb",
+        "locations": [
+            "Nashua, NH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Murata Americas",
+        "title": "Test Engineering Software Development Intern",
+        "source": "vanshb03",
+        "id": "b12a879d-c9b5-4499-bbcc-184c57b07d0a",
+        "date_posted": 1798488938,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
