@@ -32032,13 +32032,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793039764,
+        "date_updated": 1798577053,
         "url": "https://go.vansh.nyc/SS",
         "locations": [
             "Pittsburgh, PA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Highmark Health",
         "title": "Enterprise Architecture Software Engineer & Architect Intern",
         "source": "vanshb03",
@@ -32271,14 +32271,14 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793054205,
+        "date_updated": 1798577053,
         "url": "https://go.vansh.nyc/T7",
         "locations": [
             "Chicago, IL",
             "Richardson, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "HCSC",
         "title": "Product Engineer Intern",
         "source": "vanshb03",
@@ -55576,13 +55576,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794204387,
+        "date_updated": 1798577053,
         "url": "https://go.vansh.nyc/1ns",
         "locations": [
             "Atlantic City, NJ"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Leidos",
         "title": "Systems Integration and Software Engineer Intern",
         "source": "vanshb03",
@@ -100320,6 +100320,57 @@
         "source": "vanshb03",
         "id": "8f0c0a80-021f-4848-b009-d35a98aa0b2d",
         "date_posted": 1798574887,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798576628,
+        "url": "https://go.vansh.nyc/2cG",
+        "locations": [
+            "Montvale, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sharp Electronics",
+        "title": "AI & Automation Intern",
+        "source": "vanshb03",
+        "id": "e9c81bfa-0fb0-4509-aea1-429fcb75a2fc",
+        "date_posted": 1798570962,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798576628,
+        "url": "https://go.vansh.nyc/2cH",
+        "locations": [
+            "Panama City Beach, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "SAIC",
+        "title": "Junior Embedded Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "eb7be3b7-d286-4045-9e8d-fad89c1e7231",
+        "date_posted": 1798575160,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798576644,
+        "url": "https://go.vansh.nyc/2cI",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "First Financial Bank",
+        "title": "Advanced Analytics & Product Delivery Intern",
+        "source": "vanshb03",
+        "id": "7c2132db-34b6-4eb0-9711-b10a8d80b0ff",
+        "date_posted": 1796342400,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
