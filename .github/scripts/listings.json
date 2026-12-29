@@ -19007,14 +19007,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792903493,
+        "date_updated": 1798582365,
         "url": "https://go.vansh.nyc/hZ",
         "locations": [
             "Kanata, Canada",
             "Ottawa, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Aptiv",
         "title": "Cloud Software Engineer Intern",
         "source": "vanshb03",
@@ -40846,13 +40846,13 @@
         "season": "Fall"
     },
     {
-        "date_updated": 1793522814,
+        "date_updated": 1798582365,
         "url": "https://go.vansh.nyc/15E",
         "locations": [
             "Seattle, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ByteDance",
         "title": "Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure",
         "source": "vanshb03",
