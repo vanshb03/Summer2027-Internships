@@ -48,6 +48,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ------- | ---- | -------- | ---------------- | ----------- |
 | Woven by Toyota | Software Engineer Intern, Tooling | Ann Arbor, MI | <a href="https://go.vansh.nyc/2cq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | ↳ | Software Engineer Intern, Embedded | Palo Alto, CA</br>Ann Arbor, MI | <a href="https://go.vansh.nyc/2cr?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| Turner & Townsend | Digital Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/2cw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | Magma Space | Embedded Software Engineering Intern | Washington, DC | <a href="https://go.vansh.nyc/2co?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | Jack Henry | AI Platform Support Engineer Intern | Allen, TX</br>Springfield, MO | <a href="https://go.vansh.nyc/2cp?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | Co-operators | Systems Developer Intern, Digital Technology | Guelph, Canada | <a href="https://go.vansh.nyc/2cs?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
