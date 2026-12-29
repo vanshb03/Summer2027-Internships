@@ -100048,5 +100048,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798524430,
+        "url": "https://go.vansh.nyc/2cn",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Xpansiv",
+        "title": "DevOps Intern",
+        "source": "vanshb03",
+        "id": "fdfe14c1-7230-423d-81d5-af70fa54f53e",
+        "date_posted": 1798502400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
