@@ -40302,13 +40302,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793519782,
+        "date_updated": 1798580573,
         "url": "https://go.vansh.nyc/148",
         "locations": [
             "San Jose, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ByteDance",
         "title": "Student Researcher Intern, Seed Model - Infra - Compiler",
         "source": "vanshb03",
@@ -90324,13 +90324,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797366902,
+        "date_updated": 1798580573,
         "url": "https://go.vansh.nyc/21D",
         "locations": [
             "Seattle, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Shield",
         "title": "Software Engineer Co-op, Hardware Test",
         "source": "vanshb03",
