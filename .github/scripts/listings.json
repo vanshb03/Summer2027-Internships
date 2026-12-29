@@ -100031,5 +100031,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798520704,
+        "url": "https://go.vansh.nyc/2cm",
+        "locations": [
+            "Toronto, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Cboe Global Markets",
+        "title": "Data Analyst Co-op, Equities Execution Consulting",
+        "source": "vanshb03",
+        "id": "74870bf7-d97c-452f-97d1-fb4389b8f195",
+        "date_posted": 1796601600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
