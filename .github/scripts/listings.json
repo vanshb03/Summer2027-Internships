@@ -34403,13 +34403,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1793171118,
+        "date_updated": 1798531958,
         "url": "https://go.vansh.nyc/Xa",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Certa",
         "title": "Frontend Engineer Intern",
         "source": "vanshb03",
