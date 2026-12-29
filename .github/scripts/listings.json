@@ -24342,13 +24342,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793016276,
+        "date_updated": 1798542993,
         "url": "https://go.vansh.nyc/H7",
         "locations": [
             "Perrysburg, OH"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "First Solar (US)",
         "title": "Data Science Intern, Device Characterization",
         "source": "vanshb03",
