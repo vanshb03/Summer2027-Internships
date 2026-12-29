@@ -91360,13 +91360,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797449804,
+        "date_updated": 1798573741,
         "url": "https://go.vansh.nyc/22M",
         "locations": [
             "Wilmington, DE"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Amtrak",
         "title": "System Engineer Intern",
         "source": "vanshb03",
@@ -100200,6 +100200,57 @@
         "source": "vanshb03",
         "id": "a08c65d7-e494-424b-b3bc-849d228c823f",
         "date_posted": 1798567869,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798573401,
+        "url": "https://go.vansh.nyc/2cy",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Altis",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "0d00ea27-a37c-44fe-8212-c0bd4eadfb41",
+        "date_posted": 1798502400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798573401,
+        "url": "https://go.vansh.nyc/2cz",
+        "locations": [
+            "Denver, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Redwire",
+        "title": "Simulation Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "b0ecac33-5014-4d4e-a7a1-3da802f2dcaf",
+        "date_posted": 1798571252,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798573541,
+        "url": "https://go.vansh.nyc/2cA",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tenex",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "9a1df3e9-4cb6-42c0-b5b9-f7e195a8e5c9",
+        "date_posted": 1763754416,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
