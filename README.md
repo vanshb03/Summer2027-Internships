@@ -46,6 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Magma Space | Embedded Software Engineering Intern | Washington, DC | <a href="https://go.vansh.nyc/2co?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | Trans Mountain | IT Enablement & Innovation Intern | Calgary, Canada | <a href="https://go.vansh.nyc/2bx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | RWE | AI Engineer Intern | Austin, TX</br>Chicago, IL | <a href="https://go.vansh.nyc/2bw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Redwire | Software Engineer Intern | Centennial, CO | <a href="https://go.vansh.nyc/2ch?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
