@@ -98351,13 +98351,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1798290507,
+        "date_updated": 1798566206,
         "url": "https://go.vansh.nyc/2ar",
         "locations": [
             "Columbia, MD"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Huntington Ingalls Industries",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -100169,5 +100169,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1798565870,
+        "url": "https://go.vansh.nyc/2cv",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "GlobalFoundries",
+        "title": "Design Engineer Intern, CPU IP Engineering",
+        "source": "vanshb03",
+        "id": "64e214c7-b04e-4917-8972-51a0151aaf1d",
+        "date_posted": 1798502400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
