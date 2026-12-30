@@ -19597,13 +19597,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793013503,
+        "date_updated": 1798668786,
         "url": "https://go.vansh.nyc/C7",
         "locations": [
             "Spokane Valley, WA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Schweitzer Engineering Laboratories",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -73798,13 +73798,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795626547,
+        "date_updated": 1798668786,
         "url": "https://go.vansh.nyc/1Jf",
         "locations": [
             "Los Angeles, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Apex Technology, Inc.",
         "title": "Software Engineering Intern, Operating Systems",
         "source": "vanshb03",
