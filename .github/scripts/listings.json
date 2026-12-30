@@ -68539,13 +68539,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795102538,
+        "date_updated": 1798639955,
         "url": "https://go.vansh.nyc/1CP",
         "locations": [
             "Palo Alto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Pebl",
         "title": "DevSecOps Intern",
         "source": "vanshb03",
