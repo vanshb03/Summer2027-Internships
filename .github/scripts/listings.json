@@ -8475,13 +8475,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792261427,
+        "date_updated": 1798666986,
         "url": "https://go.vansh.nyc/88",
         "locations": [
             "Kansas City, MO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cboe Global Markets",
         "title": "Software Engineer Intern, C++",
         "source": "vanshb03",
