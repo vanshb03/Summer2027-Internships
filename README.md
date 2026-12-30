@@ -249,6 +249,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | TD Synnex | AI Pioneer Intern | Greenville, SC</br>Gilbert, AZ</br>Clearwater, FL | <a href="https://go.vansh.nyc/27S?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Takeda | Business Excellence Intern | Round Lake, IL | <a href="https://go.vansh.nyc/27u?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | SportsMed Physical Therapy | Data & Reporting Analyst Intern | Glen Rock, NJ | <a href="https://go.vansh.nyc/26Q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| Sierra Nevada Corporation | AI Intern | Lone Tree, CO | <a href="https://go.vansh.nyc/2cX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Savannah River National Laboratory | Global Security Software Engineer Undergraduate Intern | Aiken, SC | <a href="https://go.vansh.nyc/27v?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Rolls-Royce Motorcars | Software Engineer Co-op, Data/AI | Greenville, SC | <a href="https://go.vansh.nyc/27i?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | ↳ | Digitalization Software Developer Intern | Woodruff, SC | <a href="https://go.vansh.nyc/27j?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
@@ -2458,7 +2459,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Acuity | Finance AI Engineering Intern | Atlanta, GA | <a href="https://go.vansh.nyc/DX?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 29 |
 | UL Solutions | Data Science Intern | Northbrook, IL</br>Chicago, IL | <a href="https://go.vansh.nyc/DO?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
 | Tyler Technologies | Software Development Intern | Troy, MI</br>Overland Park, KS | <a href="https://go.vansh.nyc/1nZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
-| Thrivent | Application Engineer Intern, Investments | Minneapolis, MN | <a href="https://go.vansh.nyc/DU?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
 | Qualcomm | Soft IP ASIC Engineer Intern | Ottawa, Canada | <a href="https://go.vansh.nyc/DS?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
 | ↳ | Silicon Engineering Intern | Toronto, Canada | <a href="https://go.vansh.nyc/DT?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
 | Medpace | Junior Business Intelligence Engineer Intern | Cincinnati, OH | <a href="https://go.vansh.nyc/1PZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
@@ -4392,6 +4392,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | DraftKings | Analytics Intern | Boston, MA | 🔒 | Sep 29 |
 | AMCA | Software Engineer Intern | El Segundo, CA | 🔒 | Sep 29 |
 | Wellmark | Software Engineer Intern - Marketing and Digital Team | Des Moines, IA | 🔒 | Sep 28 |
+| Thrivent | Application Engineer Intern, Investments | Minneapolis, MN | 🔒 | Sep 28 |
 | onsemi | Integrated Circuit Design Engineer Intern | Allen, TX | 🔒 | Sep 28 |
 | Marvell | AI-Native Development Platform Engineer Intern | Santa Clara, CA | 🔒 | Sep 28 |
 | Constellation Energy | Quantitative Analytics & Data Science Intern | Baltimore, MD | 🔒 | Sep 28 |
