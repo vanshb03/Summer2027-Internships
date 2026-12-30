@@ -100565,5 +100565,107 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798628848,
+        "url": "https://go.vansh.nyc/2cZ",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DC Water",
+        "title": "Engineering and Technical Services Planning Intern",
+        "source": "vanshb03",
+        "id": "c123878f-f02e-41c3-ac2b-4ece704495c2",
+        "date_posted": 1798626989,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798628848,
+        "url": "https://go.vansh.nyc/2d0",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DC Water",
+        "title": "LFDC Inventory Data Intern",
+        "source": "vanshb03",
+        "id": "4fb8dd37-3de6-4f02-bffa-1b0c21a09d0c",
+        "date_posted": 1798626989,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798628848,
+        "url": "https://go.vansh.nyc/2d1",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DC Water",
+        "title": "IT-Data and Analytics Intern",
+        "source": "vanshb03",
+        "id": "feb1df17-5e82-4742-8798-b4b50ebaa304",
+        "date_posted": 1798626989,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798628848,
+        "url": "https://go.vansh.nyc/2d2",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DC Water",
+        "title": "Water Infrastructure Intern",
+        "source": "vanshb03",
+        "id": "b21cc307-c8db-4536-9fa1-556dce0fd018",
+        "date_posted": 1798626989,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798628848,
+        "url": "https://go.vansh.nyc/2d3",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DC Water",
+        "title": "Innovation Intern",
+        "source": "vanshb03",
+        "id": "1091c95e-662d-47f4-ab06-b8ee2b14e369",
+        "date_posted": 1798626989,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798628848,
+        "url": "https://go.vansh.nyc/2d4",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DC Water",
+        "title": "Project Management Information Systems Analyst Intern",
+        "source": "vanshb03",
+        "id": "f110623c-0b3b-4f28-88a9-c78c3647d4a3",
+        "date_posted": 1798626990,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
