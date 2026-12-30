@@ -20886,13 +20886,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1798604042,
         "url": "https://go.vansh.nyc/DU",
         "locations": [
             "Minneapolis, MN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Thrivent",
         "title": "Application Engineer Intern, Investments",
         "source": "vanshb03",
@@ -100548,5 +100548,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1798603664,
+        "url": "https://go.vansh.nyc/2cX",
+        "locations": [
+            "Lone Tree, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sierra Nevada Corporation",
+        "title": "AI Intern",
+        "source": "vanshb03",
+        "id": "48020992-21d3-4f97-bab6-feefe33a0a63",
+        "date_posted": 1797897600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
