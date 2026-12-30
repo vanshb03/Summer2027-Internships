@@ -100769,5 +100769,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798659617,
+        "url": "https://go.vansh.nyc/2dd",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Skydio",
+        "title": "Embedded Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "b82a0c89-d4f8-4775-9741-8fc68cd788de",
+        "date_posted": 1798658003,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Fall"
     }
 ]
