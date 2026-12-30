@@ -96883,13 +96883,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1798144717,
+        "date_updated": 1798656228,
         "url": "https://go.vansh.nyc/290",
         "locations": [
             "Tustin, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Kaiser Permanente",
         "title": "Data Analytics Intern",
         "source": "vanshb03",
