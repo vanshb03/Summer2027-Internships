@@ -100480,5 +100480,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798591007,
+        "url": "https://go.vansh.nyc/2cT",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Takeda",
+        "title": "AI/ML for Drug Discovery Intern",
+        "source": "vanshb03",
+        "id": "42fc7d65-de37-42d6-9ffe-84e9c1e2d5d6",
+        "date_posted": 1798502400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798591040,
+        "url": "https://go.vansh.nyc/2cU",
+        "locations": [
+            "Lynchburg, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "L3Harris Technologies",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "65b60fda-d8e2-4d3a-a0a6-3080835d332b",
+        "date_posted": 1798588767,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798591131,
+        "url": "https://go.vansh.nyc/2cV",
+        "locations": [
+            "San Francisco, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Amazon",
+        "title": "Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "c2776ae9-cc8a-4769-a3b4-12ccb7ae64c2",
+        "date_posted": 1796771225,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
