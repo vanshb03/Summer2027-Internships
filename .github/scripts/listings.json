@@ -58637,13 +58637,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794328802,
+        "date_updated": 1798643578,
         "url": "https://go.vansh.nyc/1qJ",
         "locations": [
             "Redwood City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Diffuse Bio",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -58853,13 +58853,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794328802,
+        "date_updated": 1798643578,
         "url": "https://go.vansh.nyc/1qV",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Mantlebio",
         "title": "Computational Biology Research Engineer Intern",
         "source": "vanshb03",
@@ -59533,13 +59533,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794330527,
+        "date_updated": 1798643578,
         "url": "https://go.vansh.nyc/1rA",
         "locations": [
             "San Mateo, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Vooma",
         "title": "Software Engineering Intern",
         "source": "vanshb03",
@@ -61685,13 +61685,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794377311,
+        "date_updated": 1798643578,
         "url": "https://go.vansh.nyc/1ur",
         "locations": [
             "Vienna, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Navy Federal",
         "title": "Associate Product Security Engineer Intern",
         "source": "vanshb03",
@@ -80275,13 +80275,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796285188,
+        "date_updated": 1798643578,
         "url": "https://go.vansh.nyc/1Qt",
         "locations": [
             "Redwood City, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Diffuse Bio",
         "title": "ML Research Intern",
         "source": "vanshb03",
@@ -100681,6 +100681,40 @@
         "source": "vanshb03",
         "id": "38ebd03c-6c5d-4a9e-8f35-98be2e4ff140",
         "date_posted": 1798626989,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798643383,
+        "url": "https://go.vansh.nyc/2d6",
+        "locations": [
+            "Green Bay, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Green Bay Packaging",
+        "title": "Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "94dd8f86-06b7-4765-b661-db49e75a45df",
+        "date_posted": 1798643240,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798643383,
+        "url": "https://go.vansh.nyc/2d7",
+        "locations": [
+            "Clearwater, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "PODS",
+        "title": "IT Data Analytics & Application Integration Intern",
+        "source": "vanshb03",
+        "id": "5e6fc0b4-934f-4130-9f04-418e4da5a507",
+        "date_posted": 1798643240,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
