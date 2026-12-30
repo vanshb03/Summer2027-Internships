@@ -87501,13 +87501,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797034233,
+        "date_updated": 1798647187,
         "url": "https://go.vansh.nyc/1YA",
         "locations": [
             "Reston, VA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "Blue Sky Innovators",
         "title": "DevSecOps and Cybersecurity Intern, CCI",
         "source": "vanshb03",
