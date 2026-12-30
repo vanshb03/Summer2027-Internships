@@ -95569,13 +95569,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797957514,
+        "date_updated": 1798645348,
         "url": "https://go.vansh.nyc/27t",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Bosch",
         "title": "Software Engineer Intern, Agentic AI Platform",
         "source": "vanshb03",
@@ -96101,13 +96101,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1798027807,
+        "date_updated": 1798645348,
         "url": "https://go.vansh.nyc/284",
         "locations": [
             "Sunnyvale, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Robert Bosch LLC",
         "title": "Software Engineering Intern, Agentic AI Platform",
         "source": "vanshb03",
