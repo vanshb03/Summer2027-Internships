@@ -100906,5 +100906,146 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1798673842,
+        "url": "https://go.vansh.nyc/2dl",
+        "locations": [
+            "Princeton, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Genmab",
+        "title": "US Market Data & Technology Intern",
+        "source": "vanshb03",
+        "id": "6d09c144-fc8e-4938-85ce-f35d49b3ca69",
+        "date_posted": 1798672445,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798673842,
+        "url": "https://go.vansh.nyc/2dm",
+        "locations": [
+            "Princeton, NJ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Genmab",
+        "title": "Data Engineer and Analyst Intern, Databricks",
+        "source": "vanshb03",
+        "id": "61d4d232-66b8-4c98-8b4d-f4ffa0dd8699",
+        "date_posted": 1798672449,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798673842,
+        "url": "https://go.vansh.nyc/2dn",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Kinetic Vision",
+        "title": "Web and Cloud Co-op",
+        "source": "vanshb03",
+        "id": "7cecaf1f-986a-42ff-a3c8-3932e4129c8b",
+        "date_posted": 1798672796,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798673842,
+        "url": "https://go.vansh.nyc/2do",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Brooks Running",
+        "title": "Run Research Data Science Intern",
+        "source": "vanshb03",
+        "id": "262ceb99-e737-4dc4-8c59-1aba71c76dbc",
+        "date_posted": 1798672978,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798673842,
+        "url": "https://go.vansh.nyc/2dp",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Brooks Running",
+        "title": "AI & Data Innovation Intern",
+        "source": "vanshb03",
+        "id": "3610e40c-e1d7-4c02-8535-298948bb1e10",
+        "date_posted": 1798672979,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798673842,
+        "url": "https://go.vansh.nyc/2dq",
+        "locations": [
+            "Rochester, NY",
+            "De Witt, NY",
+            "Utica, NY",
+            "Albany, NY",
+            "Binghamton, NY",
+            "Buffalo, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Univera Healthcare",
+        "title": "AI Engineering Intern",
+        "source": "vanshb03",
+        "id": "9785e6f5-383c-49e6-a6bd-02fbd5ab82ee",
+        "date_posted": 1798673138,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
+    },
+    {
+        "date_updated": 1798674025,
+        "url": "https://go.vansh.nyc/2dr",
+        "locations": [
+            "Westport, CT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Dalio Family Office",
+        "title": "Data Intern",
+        "source": "vanshb03",
+        "id": "79506433-d647-425e-9274-3a6baf429d8b",
+        "date_posted": 1798667513,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798674059,
+        "url": "https://go.vansh.nyc/2ds",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Woven by Toyota",
+        "title": "Software Engineer, Full Stack Intern",
+        "source": "vanshb03",
+        "id": "14d6e003-3031-49bd-8555-d5ed1ed38e3e",
+        "date_posted": 1798665246,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
