@@ -100872,5 +100872,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798662917,
+        "url": "https://go.vansh.nyc/2dj",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Rocket Lab",
+        "title": "Information Systems Intern",
+        "source": "vanshb03",
+        "id": "0cd0c585-9211-4767-9248-9a63046e6426",
+        "date_posted": 1798656926,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798663050,
+        "url": "https://go.vansh.nyc/2dk",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Teradyne",
+        "title": "Design and Verification Engineer Co-op",
+        "source": "vanshb03",
+        "id": "8e18abd8-c4ff-4c15-b62d-ca7cac4a3643",
+        "date_posted": 1798661342,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
