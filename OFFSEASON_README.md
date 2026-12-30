@@ -46,6 +46,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | SWD INC | Data Analytics/Business Intelligence Intern | Addison, IL | <a href="https://go.vansh.nyc/2cN?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | RidgeTech Automation | Integrated Software Co-op | Cambridge, Canada | <a href="https://go.vansh.nyc/2ct?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | Xpansiv | DevOps Intern | New York, NY | <a href="https://go.vansh.nyc/2cn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
+| TSC | Computer Engineer Intern | Plymouth, MA | <a href="https://go.vansh.nyc/2cW?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Keurig Dr Pepper | Quality Data Analytics Co-op, Research and Development | Frisco, TX | <a href="https://go.vansh.nyc/2bG?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | ↳ | Platform Integrations/eCommerce Co-op, Engineering/Technology | Burlington, MA | <a href="https://go.vansh.nyc/2bH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | ↳ | Mobile App Development Co-op, Information Technology | Burlington, MA | <a href="https://go.vansh.nyc/2bI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
