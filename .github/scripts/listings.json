@@ -100667,5 +100667,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798635902,
+        "url": "https://go.vansh.nyc/2d5",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DC Water",
+        "title": "Facilities Asset Data Analytics Intern",
+        "source": "vanshb03",
+        "id": "38ebd03c-6c5d-4a9e-8f35-98be2e4ff140",
+        "date_posted": 1798626989,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
