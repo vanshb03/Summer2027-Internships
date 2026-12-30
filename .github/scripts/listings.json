@@ -18135,13 +18135,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792811877,
+        "date_updated": 1798658068,
         "url": "https://go.vansh.nyc/hb",
         "locations": [
             "Vancouver, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "TELUS Digital",
         "title": "Software Engineering Co-op",
         "source": "vanshb03",
@@ -100715,6 +100715,57 @@
         "source": "vanshb03",
         "id": "5e6fc0b4-934f-4130-9f04-418e4da5a507",
         "date_posted": 1798643240,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798657827,
+        "url": "https://go.vansh.nyc/2da",
+        "locations": [
+            "Las Vegas, NV"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "American Homes 4 Rent",
+        "title": "IT Security Intern",
+        "source": "vanshb03",
+        "id": "1c20524e-1a14-402b-8915-b2eed2fffca4",
+        "date_posted": 1798445003,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798657827,
+        "url": "https://go.vansh.nyc/2db",
+        "locations": [
+            "Las Vegas, NV"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "American Homes 4 Rent",
+        "title": "Identity and Access Management (IAM) Intern",
+        "source": "vanshb03",
+        "id": "31e380a3-9cf0-4fec-9ba2-a5d92f31162b",
+        "date_posted": 1798531403,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798657827,
+        "url": "https://go.vansh.nyc/2dc",
+        "locations": [
+            "Washington, DC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "DC Water",
+        "title": "GeoAI Infrastructure Resilience Intern",
+        "source": "vanshb03",
+        "id": "a6dca868-8c97-4ef7-bc33-893b23c254ef",
+        "date_posted": 1798606800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
