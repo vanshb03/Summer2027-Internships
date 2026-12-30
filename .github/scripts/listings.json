@@ -100531,5 +100531,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798600062,
+        "url": "https://go.vansh.nyc/2cW",
+        "locations": [
+            "Plymouth, MA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TSC",
+        "title": "Computer Engineer Intern",
+        "source": "vanshb03",
+        "id": "a036a455-986b-4bbb-bfc9-5e0e8aa1a723",
+        "date_posted": 1798502400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
