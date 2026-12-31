@@ -53,6 +53,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Rocket Lab | Information Systems Intern | Albuquerque, NM | <a href="https://go.vansh.nyc/2dj?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Qualitest | Software Development Intern | Remote</br>United States | <a href="https://go.vansh.nyc/2dy?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | PODS | IT Data Analytics & Application Integration Intern | Clearwater, FL | <a href="https://go.vansh.nyc/2d7?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| Nuro | Embedded Software Engineer Intern | Mountain View, CA | <a href="https://go.vansh.nyc/2dL?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Kinetic Vision | Web and Cloud Co-op | Cincinnati, OH | <a href="https://go.vansh.nyc/2dn?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Idaho National Laboratory | NRIC SI Solutions Intern | Idaho Falls, ID | <a href="https://go.vansh.nyc/2dB?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Green Bay Packaging | Data Analytics Intern | Green Bay, WI | <a href="https://go.vansh.nyc/2d6?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
