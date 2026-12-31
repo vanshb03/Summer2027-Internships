@@ -165,6 +165,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | GIRO | Software Development and Artificial Intelligence Intern | Montreal, Canada | <a href="https://go.vansh.nyc/1Pa?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Data Systems Analysts | Critical Infrastructure Protection Engineer Co-op | Charlottesville, VA | <a href="https://go.vansh.nyc/1ZO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Bose | Data Science Co-op, NLP & GenAI | Framingham, MA</br>Atlanta, GA | <a href="https://go.vansh.nyc/1Pc?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| Ameren | Application Development Co-op | St. Louis, MO | <a href="https://go.vansh.nyc/2dJ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Amentum | Cybersecurity Intern | Houston, TX | <a href="https://go.vansh.nyc/1Nw?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | State of Nebraska | Data Intern | Lincoln, NE | <a href="https://go.vansh.nyc/1Oq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | NREL | Undergraduate Intern, Vehicle Infrastructure Analysis | Golden, CO | <a href="https://go.vansh.nyc/1Mk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |

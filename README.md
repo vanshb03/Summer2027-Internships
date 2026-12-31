@@ -747,6 +747,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Emerson Electric | Cloud Software Engineer Intern | Austin, TX | <a href="https://go.vansh.nyc/1VG?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Boston Scientific | Software Engineer Intern | Arden Hills, MN | <a href="https://go.vansh.nyc/1Vk?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Baxter International | Digital Applications Software Systems Intern | Raleigh, NC | <a href="https://go.vansh.nyc/23c?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
+| Baird | Finance Data & Analytics Intern | Milwaukee, WI | <a href="https://go.vansh.nyc/2dK?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | Autonomique | Robotics/Physical AI Manipulation Intern | Menlo Park, CA | <a href="https://go.vansh.nyc/1VD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | ATSG | Data Intern | United States | <a href="https://go.vansh.nyc/1Yg?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
 | ↳ | Digital Banking Intern | Charlotte, NC | <a href="https://go.vansh.nyc/1Yh?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 08 |
@@ -984,6 +985,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Celestica | Development Engineer Intern | Austin, TX | <a href="https://go.vansh.nyc/1OM?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Calpion/Plutus Health | AI Engineering Intern, Python & Agentic AI | Dallas, TX | <a href="https://go.vansh.nyc/1OS?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | CACI | Digital Signal Processing Intern | Sterling, VA | <a href="https://go.vansh.nyc/1NI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
+| Bloomberg Industry Group | Engineer Intern, AI Enablement | Arlington, VA | <a href="https://go.vansh.nyc/2dI?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Bank of China USA | Information/Cybersecurity Intern, ADC/RSD | New York, NY | <a href="https://go.vansh.nyc/1ON?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Bandwidth Inc. | Data Platform Engineer Intern | Raleigh, NC | <a href="https://go.vansh.nyc/1Nx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
 | Atlassian | Financial Data Analyst Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1Py?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 01 |
