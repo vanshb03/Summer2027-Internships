@@ -12273,13 +12273,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792511186,
+        "date_updated": 1798694024,
         "url": "https://go.vansh.nyc/bI",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "JPMorganChase",
         "title": "Machine Learning Intern, NLP",
         "source": "vanshb03",
@@ -27771,13 +27771,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793023513,
+        "date_updated": 1798694024,
         "url": "https://go.vansh.nyc/My",
         "locations": [
             "Vienna, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Navy Federal",
         "title": "Security Workflow Engineer Intern",
         "source": "vanshb03",
@@ -28378,13 +28378,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793024036,
+        "date_updated": 1798694024,
         "url": "https://go.vansh.nyc/N7",
         "locations": [
             "Vienna, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Navy Federal",
         "title": "Associate Intern, Security Automation",
         "source": "vanshb03",
@@ -58584,13 +58584,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794328802,
+        "date_updated": 1798694024,
         "url": "https://go.vansh.nyc/1qG",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Avary.ai",
         "title": "Quality Assurance (QA) Intern",
         "source": "vanshb03",
@@ -61702,13 +61702,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1794377311,
+        "date_updated": 1798694024,
         "url": "https://go.vansh.nyc/1us",
         "locations": [
             "Vienna, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Navy Federal",
         "title": "Associate Information Security Analyst Intern",
         "source": "vanshb03",
@@ -101300,6 +101300,23 @@
         "source": "vanshb03",
         "id": "886fd4a4-108b-4a9d-9dff-c6ea93876dce",
         "date_posted": 1798678899,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798693527,
+        "url": "https://go.vansh.nyc/2dM",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marvell",
+        "title": "Legal AI Enablement Intern",
+        "source": "vanshb03",
+        "id": "9176db99-1ae1-4528-8a7f-2fc6091b5934",
+        "date_posted": 1796774400,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
