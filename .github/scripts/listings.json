@@ -101337,5 +101337,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798735122,
+        "url": "https://go.vansh.nyc/2dP",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KLA",
+        "title": "Edge AI / Smart Sensors Intern",
+        "source": "vanshb03",
+        "id": "6e3425be-bbc9-4457-926f-bf71ec283a30",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798735122,
+        "url": "https://go.vansh.nyc/2dQ",
+        "locations": [
+            "Oak Brook, IL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "CNH Industrial",
+        "title": "Firmware Software Intern",
+        "source": "vanshb03",
+        "id": "ddedba8c-bfd8-45ab-84a0-33fa9ca5c091",
+        "date_posted": 1798733867,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
