@@ -87656,13 +87656,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797080757,
+        "date_updated": 1798676030,
         "url": "https://go.vansh.nyc/1YL",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Cantor Fitzgerald",
         "title": "FPGA Technology Intern",
         "source": "vanshb03",
@@ -101044,6 +101044,109 @@
         "source": "vanshb03",
         "id": "14d6e003-3031-49bd-8555-d5ed1ed38e3e",
         "date_posted": 1798665246,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798675640,
+        "url": "https://go.vansh.nyc/2dw",
+        "locations": [
+            "Green Bay, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "U.S. Venture",
+        "title": "Data Analytics Engineer Intern",
+        "source": "vanshb03",
+        "id": "53daae5a-f3db-499d-b843-cd73436f21b1",
+        "date_posted": 1798673877,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798675640,
+        "url": "https://go.vansh.nyc/2dx",
+        "locations": [
+            "Las Vegas, NV"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "The Venetian Resort Las Vegas",
+        "title": "Enterprise Analytics Intern",
+        "source": "vanshb03",
+        "id": "bdf0cf20-0a8b-4b1f-9238-5c254b8cbfe0",
+        "date_posted": 1798674251,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798675640,
+        "url": "https://go.vansh.nyc/2dy",
+        "locations": [
+            "Remote",
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Qualitest",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "56dd7ba0-62d6-4f58-8f86-60018ba59633",
+        "date_posted": 1798674548,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798675676,
+        "url": "https://go.vansh.nyc/2dz",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Activision Blizzard",
+        "title": "Data Analytics Co-op",
+        "source": "vanshb03",
+        "id": "dff8d7a9-5ba9-42b7-9159-ebee26d1848d",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798675676,
+        "url": "https://go.vansh.nyc/2dA",
+        "locations": [
+            "Vancouver, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Activision Blizzard",
+        "title": "Software Engineering Co-op",
+        "source": "vanshb03",
+        "id": "879ab3ba-e618-44ad-ba90-a3e4db5725aa",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798675676,
+        "url": "https://go.vansh.nyc/2dB",
+        "locations": [
+            "Idaho Falls, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Idaho National Laboratory",
+        "title": "NRIC SI Solutions Intern",
+        "source": "vanshb03",
+        "id": "bfe81219-164d-42f2-bbce-369c64041aa5",
+        "date_posted": 1798673880,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
