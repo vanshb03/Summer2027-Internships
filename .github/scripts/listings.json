@@ -73441,13 +73441,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795572346,
+        "date_updated": 1798704792,
         "url": "https://go.vansh.nyc/1IO",
         "locations": [
             "Fort Collins, CO"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Advanced Energy",
         "title": "Firmware Engineer Intern",
         "source": "vanshb03",
