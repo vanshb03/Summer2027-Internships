@@ -75085,13 +75085,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795748739,
+        "date_updated": 1798733601,
         "url": "https://go.vansh.nyc/1KP",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "ICONIQ Capital",
         "title": "Engineering Intern",
         "source": "vanshb03",
