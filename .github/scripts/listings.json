@@ -101371,5 +101371,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798738781,
+        "url": "https://go.vansh.nyc/2dR",
+        "locations": [
+            "Greenwood Village, CO"
+        ],
+        "sponsorship": "Does Not Offer Sponsorship",
+        "active": true,
+        "company_name": "PanAgora",
+        "title": "Data Scientist Intern",
+        "source": "vanshb03",
+        "id": "0c46beb4-6807-4190-a3e6-e7b034fbc3c3",
+        "date_posted": 1798738631,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
