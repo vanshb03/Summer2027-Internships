@@ -46,7 +46,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
-| â³ | Technology Solutions Intern | Plano, TX | <a href="https://go.vansh.nyc/2dE?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Woven by Toyota | Software Engineer, Full Stack Intern | Ann Arbor, MI | <a href="https://go.vansh.nyc/2ds?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | U.S. Venture | Data Analytics Engineer Intern | Green Bay, WI | <a href="https://go.vansh.nyc/2dw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | The Venetian Resort Las Vegas | Enterprise Analytics Intern | Las Vegas, NV | <a href="https://go.vansh.nyc/2dx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
@@ -67,6 +66,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Innovation Intern | Washington, DC | <a href="https://go.vansh.nyc/2d3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | ↳ | Project Management Information Systems Analyst Intern | Washington, DC | <a href="https://go.vansh.nyc/2d4?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Dalio Family Office | Data Intern | Westport, CT | <a href="https://go.vansh.nyc/2dr?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| Brown & Brown Insurance | Technology Solutions Intern | Plano, TX | <a href="https://go.vansh.nyc/2dE?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Brooks Running | Run Research Data Science Intern | Seattle, WA | <a href="https://go.vansh.nyc/2do?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | ↳ | AI & Data Innovation Intern | Seattle, WA | <a href="https://go.vansh.nyc/2dp?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Woven by Toyota | Software Engineer Intern, Tooling | Ann Arbor, MI | <a href="https://go.vansh.nyc/2cq?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
