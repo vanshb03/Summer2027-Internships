@@ -101150,5 +101150,90 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798677322,
+        "url": "https://go.vansh.nyc/2dD",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Sweetwater",
+        "title": "Data Products Intern",
+        "source": "vanshb03",
+        "id": "304e643b-6656-4418-a83c-8e1ca5e08fd2",
+        "date_posted": 1798673544,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798677454,
+        "url": "https://go.vansh.nyc/2dE",
+        "locations": [
+            "Plano, TX"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "\u00e2\u0086\u00b3",
+        "title": "Technology Solutions Intern",
+        "source": "vanshb03",
+        "id": "3c550e6c-200a-41cd-9669-972e924cbea2",
+        "date_posted": 1798675200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798677508,
+        "url": "https://go.vansh.nyc/2dF",
+        "locations": [
+            "Tucson, AZ"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Tucson Electric Power",
+        "title": "Enterprise Data & Analytics Intern, Information Systems",
+        "source": "vanshb03",
+        "id": "e1cfd3cd-cff5-42cf-9380-db792848ce74",
+        "date_posted": 1798588800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798677550,
+        "url": "https://go.vansh.nyc/2dG",
+        "locations": [
+            "East Hartford, CT"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "RTX",
+        "title": "Engineer Intern, Agile Software Development",
+        "source": "vanshb03",
+        "id": "56e05473-6901-4af3-a372-6e9e7284fc98",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798677550,
+        "url": "https://go.vansh.nyc/2dH",
+        "locations": [
+            "Ottawa, Canada"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Marvell",
+        "title": "Digital IC Design Co-op",
+        "source": "vanshb03",
+        "id": "e3684fdd-ed07-477f-8ce5-02c173141d22",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
