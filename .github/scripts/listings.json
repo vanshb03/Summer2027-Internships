@@ -59346,13 +59346,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1794328802,
+        "date_updated": 1798730060,
         "url": "https://go.vansh.nyc/1rm",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Uplimit",
         "title": "Software Engineer Intern",
         "source": "vanshb03",
@@ -98470,13 +98470,13 @@
         "season": "Spring"
     },
     {
-        "date_updated": 1798304884,
+        "date_updated": 1798730060,
         "url": "https://go.vansh.nyc/2aD",
         "locations": [
             "Brooklyn Park, MN"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Design Ready Controls",
         "title": "Software Developer Intern",
         "source": "vanshb03",
@@ -101317,6 +101317,23 @@
         "source": "vanshb03",
         "id": "9176db99-1ae1-4528-8a7f-2fc6091b5934",
         "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798729852,
+        "url": "https://go.vansh.nyc/2dO",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Microsoft",
+        "title": "Research Intern, Azure Research - Systems",
+        "source": "vanshb03",
+        "id": "4942c4f5-bf02-43aa-bd6a-6d686c8ad073",
+        "date_posted": 1798728865,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
