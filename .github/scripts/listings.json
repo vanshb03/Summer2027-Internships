@@ -7666,13 +7666,13 @@
         "season": "Spring/Summer"
     },
     {
-        "date_updated": 1787327021,
+        "date_updated": 1798711986,
         "url": "https://go.vansh.nyc/7n",
         "locations": [
             "Chicago, IL"
         ],
         "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
+        "active": false,
         "company_name": "Crowe",
         "title": "Data Analytics Developer Intern",
         "source": "vanshb03",
