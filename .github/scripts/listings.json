@@ -16179,13 +16179,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1792717375,
+        "date_updated": 1798755204,
         "url": "https://go.vansh.nyc/fm",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CVS Health",
         "title": "Data Science Intern, Innovation & Technology",
         "source": "vanshb03",
@@ -16196,13 +16196,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792717375,
+        "date_updated": 1798755204,
         "url": "https://go.vansh.nyc/fn",
         "locations": [
             "New York, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "CVS Health",
         "title": "Software Engineering: Data & Intelligence Intern, Innovation & Technology",
         "source": "vanshb03",
@@ -21323,13 +21323,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1793015500,
+        "date_updated": 1798755204,
         "url": "https://go.vansh.nyc/Ej",
         "locations": [
             "Ottawa, Canada"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Marvell",
         "title": "Firmware Engineer Intern",
         "source": "vanshb03",
