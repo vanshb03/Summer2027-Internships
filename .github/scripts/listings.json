@@ -101286,5 +101286,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798686463,
+        "url": "https://go.vansh.nyc/2dL",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Nuro",
+        "title": "Embedded Software Engineer Intern",
+        "source": "vanshb03",
+        "id": "886fd4a4-108b-4a9d-9dff-c6ea93876dce",
+        "date_posted": 1798678899,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
