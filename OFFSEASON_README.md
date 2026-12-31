@@ -137,7 +137,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Generac | Software Engineer Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/1VC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | Axcelis Technologies | Data Scientist Co-op | Beverly, MA | <a href="https://go.vansh.nyc/1UT?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 07 |
 | STV | Data Analyst Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1UB?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
-| ProArch | Cybersecurity Intern, Security Consulting | Rochester, NY | <a href="https://go.vansh.nyc/1TK?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | G2 | AI Engineering Intern | Chicago, IL | <a href="https://go.vansh.nyc/1Ut?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | Cboe Global Markets | Data Analyst Co-op, Equities Execution Consulting | Toronto, Canada | <a href="https://go.vansh.nyc/2cm?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 06 |
 | ProArch | Cybersecurity Intern, Security Consulting | Atlanta, GA | <a href="https://go.vansh.nyc/1TF?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 05 |
@@ -226,8 +225,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Software Engineering Intern | Quincy, MA | <a href="https://go.vansh.nyc/1C0?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | ↳ | Full Stack Development Intern | Quincy, MA | <a href="https://go.vansh.nyc/1Bu?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | Kira Learning | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/1Cx?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
-| Falcomm | Undergraduate AI/ML Software Engineer Intern, AI/CAD Integration | Atlanta, GA | <a href="https://go.vansh.nyc/1BO?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
-| ↳ | AI/ML Software Engineer Undergraduate Intern, AI/CAD Integration | Atlanta, GA | <a href="https://go.vansh.nyc/1Bn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
+| Falcomm | AI/ML Software Engineer Undergraduate Intern, AI/CAD Integration | Atlanta, GA | <a href="https://go.vansh.nyc/1Bn?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | Xradar | Software Engineer Co-op | Burnaby, Canada | <a href="https://go.vansh.nyc/1AW?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | State Street | Software Engineer Intern | Quincy, MA | <a href="https://go.vansh.nyc/1LC?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | ↳ | Software Engineer Intern | Quincy, MA | <a href="https://go.vansh.nyc/1LD?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
@@ -284,8 +282,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Langan Engineering & Environmental Services | Cyber Security Co-op | Parsippany, NJ | <a href="https://go.vansh.nyc/1oK?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 05 |
 | Xsolla | Junior Frontend Developer Intern, Custom Webshop Development | Montreal, Canada | <a href="https://go.vansh.nyc/1Qc?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
 | Saab | Information Security Co-op 🇺🇸 | East Syracuse, NY | <a href="https://go.vansh.nyc/1gV?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
-| DataVisor | Software Engineer Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/1hA?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
-| ↳ | Software Engineer Intern | Vancouver, Canada | <a href="https://go.vansh.nyc/1hq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
+| DataVisor | Software Engineer Intern | Vancouver, Canada | <a href="https://go.vansh.nyc/1hq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
 | Boston Scientific | Software Engineering Co-op, Urology R&D 🛂 | Maple Grove, MN | <a href="https://go.vansh.nyc/1gJ?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
 | Bank of Montreal | Junior Software Developer Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/1S3?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
 | ↳ | Machine Learning Developer Co-op | Toronto, Canada | <a href="https://go.vansh.nyc/1Ra?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 04 |
@@ -529,6 +526,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Persona AI | Perception Engineer Intern | Pensacola, FL</br>Houston, TX | 🔒 | Dec 09 |
 | ↳ | Data Collection Engineer Intern | Houston, TX | 🔒 | Dec 09 |
 | ↳ | Reinforcement Learning Engineer Intern | Houston, TX</br>Pensacola, FL | 🔒 | Dec 09 |
+| ProArch | Cybersecurity Intern, Security Consulting | Rochester, NY | 🔒 | Dec 06 |
 | Constellation Energy | AI Analyst Co-op | Baltimore, MD | 🔒 | Dec 06 |
 | WSP | Web Developer Intern | Vancouver, Canada | 🔒 | Dec 03 |
 | L3Harris Technologies | Embedded Software Engineering Intern | Ottawa, Canada | 🔒 | Dec 03 |
@@ -556,6 +554,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Ross Video | Research Assistant Co-op, AI Focus | Ottawa, Canada | 🔒 | Nov 17 |
 | Robert Bosch LLC | AI Application Intern | Farmington Hills, MI | 🔒 | Nov 17 |
 | Motorola Solutions | Software Engineer Co-op | Remote</br>United States | 🔒 | Nov 17 |
+| Falcomm | Undergraduate AI/ML Software Engineer Intern, AI/CAD Integration | Atlanta, GA | 🔒 | Nov 17 |
 | Elk Valley Resources | Mining and Geology Systems Co-op | Calgary, Canada | 🔒 | Nov 17 |
 | Compunetix | Software Engineer Co-op | Monroeville, PA | 🔒 | Nov 17 |
 | Cloudflare | AI & Automation Intern, Communications 🛂 | Office, IN | 🔒 | Nov 17 |
@@ -636,6 +635,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Teledyne Technologies Incorporated | Software Engineering Co-op | Waterloo, Canada | 🔒 | Nov 04 |
 | Royal Bank of Canada | Software Developer Co-op, Quantitative Technology Services | Montreal, Canada | 🔒 | Nov 04 |
 | Northrop Grumman | Software Engineer Intern 🇺🇸 | McClellan, CA | 🔒 | Nov 04 |
+| DataVisor | Software Engineer Intern | Remote</br>Canada | 🔒 | Nov 04 |
 | Wolters Kluwer | Front-End Developer Intern | Sherbrooke, Canada | 🔒 | Nov 03 |
 | Wabtec | Firmware Engineering Co-op | Waltham, MA | 🔒 | Nov 03 |
 | TMX Group | Jr. Security Analyst Student Intern | Toronto, Canada | 🔒 | Nov 03 |
