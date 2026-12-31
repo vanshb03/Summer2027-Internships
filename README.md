@@ -47,6 +47,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
 | PanAgora | Data Scientist Intern 🛂 | Greenwood Village, CO | <a href="https://go.vansh.nyc/2dR?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
+| Overwatch Imaging | Computer Vision Intern, Computer Vision/AI | Hood River, OR | <a href="https://go.vansh.nyc/2dW?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | Microsoft | Research Intern, Azure Research - Systems | Redmond, WA | <a href="https://go.vansh.nyc/2dO?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | ICCU | Software Development Intern | Meridian, ID | <a href="https://go.vansh.nyc/2dU?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | ↳ | Software Development Intern | Chubbuck, ID | <a href="https://go.vansh.nyc/2dV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
@@ -1487,8 +1488,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Hewlett Packard Enterprise | Research Associate Intern, Systems Architecture Lab | Milpitas, CA | <a href="https://go.vansh.nyc/1w1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
 | Green Bay Packaging | Cybersecurity Intern | Green Bay, WI | <a href="https://go.vansh.nyc/1xs?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
 | Garmin International | IT DevOps Administrator Intern | Olathe, KS | <a href="https://go.vansh.nyc/1xf?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
-| EP Wealth Advisors | Data AI Engineering Intern | Torrance, CA</br>Austin, TX | <a href="https://go.vansh.nyc/1F4?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
-| ↳ | Cybersecurity Intern | Torrance, CA | <a href="https://go.vansh.nyc/1F5?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
 | Encore Global | IT Security Intern | Coppell, TX | <a href="https://go.vansh.nyc/1xr?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
 | Diversified Gas & Oil Corporation | Information Technology Intern | Birmingham, AL | <a href="https://go.vansh.nyc/1xe?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
 | Celestica | Student Intern, Analytics Centre of Excellence | Toronto, Canada | <a href="https://go.vansh.nyc/1Qw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
@@ -3187,6 +3186,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | HUB International | Security Architect Intern | Chicago, IL | 🔒 | Nov 11 |
 | GlobalFoundries | AI Processor Hardware/Software Integration Engineer Intern | Richardson, TX | 🔒 | Nov 11 |
 | Farmers Mutual Hail | AI Intern | West Des Moines, IA | 🔒 | Nov 11 |
+| EP Wealth Advisors | Data AI Engineering Intern | Torrance, CA</br>Austin, TX | 🔒 | Nov 11 |
+| ↳ | Cybersecurity Intern | Torrance, CA | 🔒 | Nov 11 |
 | Civil Design | GIS/Data Science Intern | Saint Louis, MO | 🔒 | Nov 11 |
 | ↳ | GIS/Data Science Intern | Effingham, IL | 🔒 | Nov 11 |
 | ↳ | GIS/Data Science Intern | Collinsville, IL | 🔒 | Nov 11 |
