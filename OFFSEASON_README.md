@@ -488,7 +488,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Verkada | Embedded Software Engineer Intern | San Mateo, CA | <a href="https://go.vansh.nyc/Ot?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 25 |
 | Verition Fund Management LLC | Software Engineer Intern | Remote | <a href="https://go.vansh.nyc/7e?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 21 |
 | Millennium | Applied AI Engineer Intern | New York, NY | <a href="https://go.vansh.nyc/7h?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 21 |
-| Crowe | Data Analytics Developer Intern 🛂 | Chicago, IL | <a href="https://go.vansh.nyc/7n?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 21 |
 | Campbell Soup Company | Data Engineer Intern, DA&AI Co-Op | Camden, NJ | <a href="https://go.vansh.nyc/7K?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 21 |
 | ↳ | Agentic AI Engineer Co-Op | Remote | <a href="https://go.vansh.nyc/7J?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 21 |
 | Atoms | ML PhD Software Engineer Intern | Multiple Locations Available | <a href="https://go.vansh.nyc/7v?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 21 |
@@ -1025,6 +1024,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Draper | Embedded Quality & Fielded Systems Intern 🇺🇸 | Cambridge, MA | 🔒 | Aug 21 |
 | Datadog | Software Engineering Intern | Boston, MA</br>New York, NY | 🔒 | Aug 21 |
 | Databricks | Software Engineering Intern | Bellevue, Washington</br>Mountain View, California</br>San Francisco, California | 🔒 | Aug 21 |
+| Crowe | Data Analytics Developer Intern 🛂 | Chicago, IL | 🔒 | Aug 21 |
 | Copart | DevOps Engineering Intern 🇺🇸 | Dallas, TX | 🔒 | Aug 21 |
 | Cloudflare | Software Engineer Intern | Austin, TX | 🔒 | Aug 21 |
 | Capital One | Backend Software Engineer Intern, Team Interstellar | Toronto, ON | 🔒 | Aug 21 |
