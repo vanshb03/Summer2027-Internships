@@ -101405,5 +101405,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798747839,
+        "url": "https://go.vansh.nyc/2dU",
+        "locations": [
+            "Meridian, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ICCU",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "e51062cf-9980-493e-aa8d-fa54c5be63af",
+        "date_posted": 1798747669,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798747839,
+        "url": "https://go.vansh.nyc/2dV",
+        "locations": [
+            "Chubbuck, ID"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "ICCU",
+        "title": "Software Development Intern",
+        "source": "vanshb03",
+        "id": "9c114d6d-97a5-4267-b277-f2066a5c418f",
+        "date_posted": 1798747669,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
