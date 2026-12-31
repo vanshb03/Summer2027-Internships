@@ -70391,14 +70391,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795212901,
+        "date_updated": 1798749814,
         "url": "https://go.vansh.nyc/1F4",
         "locations": [
             "Torrance, CA",
             "Austin, TX"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "EP Wealth Advisors",
         "title": "Data AI Engineering Intern",
         "source": "vanshb03",
@@ -70409,13 +70409,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1795212901,
+        "date_updated": 1798749814,
         "url": "https://go.vansh.nyc/1F5",
         "locations": [
             "Torrance, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "EP Wealth Advisors",
         "title": "Cybersecurity Intern",
         "source": "vanshb03",
@@ -101436,6 +101436,23 @@
         "source": "vanshb03",
         "id": "9c114d6d-97a5-4267-b277-f2066a5c418f",
         "date_posted": 1798747669,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798749421,
+        "url": "https://go.vansh.nyc/2dW",
+        "locations": [
+            "Hood River, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Overwatch Imaging",
+        "title": "Computer Vision Intern, Computer Vision/AI",
+        "source": "vanshb03",
+        "id": "a308b8c3-50c8-4719-b02c-5b4c79454b85",
+        "date_posted": 1798748150,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
