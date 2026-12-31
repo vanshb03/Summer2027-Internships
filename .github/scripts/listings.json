@@ -101235,5 +101235,56 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798679261,
+        "url": "https://go.vansh.nyc/2dI",
+        "locations": [
+            "Arlington, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Bloomberg Industry Group",
+        "title": "Engineer Intern, AI Enablement",
+        "source": "vanshb03",
+        "id": "aae33c88-2713-44b9-994a-1174683a1366",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798679261,
+        "url": "https://go.vansh.nyc/2dJ",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Ameren",
+        "title": "Application Development Co-op",
+        "source": "vanshb03",
+        "id": "64d4ae55-e2b6-44a5-9ea9-a75703f46909",
+        "date_posted": 1796169600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Fall"
+    },
+    {
+        "date_updated": 1798679261,
+        "url": "https://go.vansh.nyc/2dK",
+        "locations": [
+            "Milwaukee, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Baird",
+        "title": "Finance Data & Analytics Intern",
+        "source": "vanshb03",
+        "id": "02043b9e-7255-415f-9485-e7b144a7ba4a",
+        "date_posted": 1796774400,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
