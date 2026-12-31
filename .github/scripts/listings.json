@@ -101388,5 +101388,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798746041,
+        "url": "https://go.vansh.nyc/2dT",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "TRYP Hotels",
+        "title": "Information Technology Intern",
+        "source": "vanshb03",
+        "id": "36d3035c-6b36-496b-aa29-aa9074c36629",
+        "date_posted": 1798005735,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
