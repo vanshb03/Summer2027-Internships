@@ -101558,5 +101558,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798810620,
+        "url": "https://go.vansh.nyc/2e4",
+        "locations": [
+            "Chesapeake, VA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Dollar Tree",
+        "title": "Merchandising Co-op, Advanced Analytics",
+        "source": "vanshb03",
+        "id": "84d8d052-f5d2-48de-99bc-604e48c0570d",
+        "date_posted": 1798761600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
