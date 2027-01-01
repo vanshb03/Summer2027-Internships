@@ -93597,13 +93597,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797633757,
+        "date_updated": 1798787570,
         "url": "https://go.vansh.nyc/25j",
         "locations": [
             "Idaho Falls, ID"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Idaho National Laboratory",
         "title": "Automated Spectrum Test System Development (ASPECT 2.0) Intern",
         "source": "vanshb03",
