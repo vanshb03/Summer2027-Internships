@@ -101541,5 +101541,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798801616,
+        "url": "https://go.vansh.nyc/2e3",
+        "locations": [
+            "Portland, OR"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Adidas",
+        "title": "AI & Automation Engineering Intern, Software Engineering",
+        "source": "vanshb03",
+        "id": "7858177a-a2a7-403d-94ea-a805d346cb9b",
+        "date_posted": 1798798859,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
