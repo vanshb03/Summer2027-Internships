@@ -70,7 +70,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Data Engineer and Analyst Intern, Databricks | Princeton, NJ | <a href="https://go.vansh.nyc/2dm?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | DC Water | Facilities Asset Data Analytics Intern | Washington, DC | <a href="https://go.vansh.nyc/2d5?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | ↳ | Engineering and Technical Services Planning Intern | Washington, DC | <a href="https://go.vansh.nyc/2cZ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
-| ↳ | LFDC Inventory Data Intern | Washington, DC | <a href="https://go.vansh.nyc/2d0?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | ↳ | IT-Data and Analytics Intern | Washington, DC | <a href="https://go.vansh.nyc/2d1?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | ↳ | Water Infrastructure Intern | Washington, DC | <a href="https://go.vansh.nyc/2d2?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | ↳ | Innovation Intern | Washington, DC | <a href="https://go.vansh.nyc/2d3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
@@ -2756,6 +2755,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | BlinqLABS | Java Web Development Intern | Remote</br>United States | <a href="https://go.vansh.nyc/Qw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Feb 2021 |
 | Barkback | Software Intern | Santa Barbara, CA | <a href="https://go.vansh.nyc/Qv?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 2016 |
 | Northwestern Mutual | Application Development Intern | Milwaukee, WI | <a href="https://go.vansh.nyc/Qu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 2015 |
+| DC Water | LFDC Inventory Data Intern | Washington, DC | 🔒 | Dec 30 |
 | Gallo | Geospatial Data Science Intern | Modesto, CA | 🔒 | Dec 28 |
 | New York Power Authority | AI Engineer Intern | White Plains, NY | 🔒 | Dec 26 |
 | ↳ | Data Management Intern | White Plains, NY | 🔒 | Dec 26 |
