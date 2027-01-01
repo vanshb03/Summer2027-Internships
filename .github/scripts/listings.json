@@ -100584,13 +100584,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1798628848,
+        "date_updated": 1798831398,
         "url": "https://go.vansh.nyc/2d0",
         "locations": [
             "Washington, DC"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "DC Water",
         "title": "LFDC Inventory Data Intern",
         "source": "vanshb03",
