@@ -92200,13 +92200,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797529322,
+        "date_updated": 1798784000,
         "url": "https://go.vansh.nyc/23F",
         "locations": [
             "United States"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "JEA",
         "title": "Information Security Intern",
         "source": "vanshb03",
@@ -98402,13 +98402,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1798290507,
+        "date_updated": 1798784000,
         "url": "https://go.vansh.nyc/2au",
         "locations": [
             "White Plains, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "New York Power Authority",
         "title": "AI Engineer Intern",
         "source": "vanshb03",
@@ -98419,13 +98419,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1798290507,
+        "date_updated": 1798784000,
         "url": "https://go.vansh.nyc/2av",
         "locations": [
             "White Plains, NY"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "New York Power Authority",
         "title": "Data Management Intern",
         "source": "vanshb03",
