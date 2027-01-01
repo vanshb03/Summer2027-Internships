@@ -462,7 +462,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Kontoor Brands | Data Science Intern, Demand Planning | Greensboro, NC | <a href="https://go.vansh.nyc/24B?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Koch | Data Engineering Intern | United States | <a href="https://go.vansh.nyc/242?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Intel | High Speed SerDes Logic Design Intern | Toronto, Canada | <a href="https://go.vansh.nyc/23S?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
-| Idaho National Laboratory | Automated Spectrum Test System Development (ASPECT 2.0) Intern | Idaho Falls, ID | <a href="https://go.vansh.nyc/25j?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Humana | Supply Chain & Business Intelligence Intern | United States | <a href="https://go.vansh.nyc/24c?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Honeywell | Cybersecurity Data Engineering & AI/Analytics Intern 🇺🇸 | Charlotte, NC | <a href="https://go.vansh.nyc/23Z?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Handshake | Software Engineer Intern | San Francisco, CA | <a href="https://go.vansh.nyc/23r?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
@@ -2787,6 +2786,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Renesas Electronics | Design Verification Intern | Duluth, GA | 🔒 | Dec 16 |
 | Port Authority NY NJ | Data Analytics & Business Intelligence Intern | New York, NY | 🔒 | Dec 16 |
 | Panasonic Holdings | Data Analytics and AI Intern, Cloud Applications | Newark, NJ | 🔒 | Dec 16 |
+| Idaho National Laboratory | Automated Spectrum Test System Development (ASPECT 2.0) Intern | Idaho Falls, ID | 🔒 | Dec 16 |
 | Clear Lakes Dental Franchise | Software Engineer Intern | Little Canada, MN | 🔒 | Dec 16 |
 | Barracuda Networks | Data Engineer Intern | Campbell, CA | 🔒 | Dec 16 |
 | Amtrak | System Engineer Intern | Wilmington, DE | 🔒 | Dec 16 |
