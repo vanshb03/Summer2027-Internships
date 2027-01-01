@@ -101575,5 +101575,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798821315,
+        "url": "https://go.vansh.nyc/2e5",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "NVIDIA",
+        "title": "Technical Program Management Intern",
+        "source": "vanshb03",
+        "id": "c27c3d85-32e9-44c2-9078-1814fe956c9f",
+        "date_posted": 1798761600,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
