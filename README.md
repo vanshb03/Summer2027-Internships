@@ -2582,10 +2582,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Bedrock Robotics | Behavior Machine Learning Engineer Intern, World Models | San Francisco, CA | <a href="https://go.vansh.nyc/1eF?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 10 |
 | The Toro Company | Hardware and Software Engineering Intern | Perry, OK | <a href="https://go.vansh.nyc/MD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 09 |
 | Silabs | Design Engineering Intern | Austin, TX | <a href="https://go.vansh.nyc/JM?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 09 |
-| Navy Federal | Business Intelligence Analyst Associate Intern | Vienna, VA | <a href="https://go.vansh.nyc/Mx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 09 |
 | TruStage | Information Technology Development and Infrastructure Intern | Madison, WI | <a href="https://go.vansh.nyc/Ms?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 08 |
-| Navy Federal | Business Intelligence Analyst Intern | Vienna, VA | <a href="https://go.vansh.nyc/263?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 08 |
-| ↳ | Associate Intern, Identity & Access Management | Vienna, VA | <a href="https://go.vansh.nyc/QD?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 08 |
 | Aramco Americas | AI/ML Engineering Intern | Houston, TX | <a href="https://go.vansh.nyc/Mo?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 08 |
 | ↳ | Research and Development Intern | Cambridge, MA | <a href="https://go.vansh.nyc/Mp?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 08 |
 | Hoffman Construction | Data Analyst Intern | Amarillo, TX | <a href="https://go.vansh.nyc/1eC?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 07 |
@@ -4535,11 +4532,14 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Program Intern, Cloud Operations | Knoxville, TN | 🔒 | Sep 09 |
 | ↳ | Application Development Intern | Knoxville, TN | 🔒 | Sep 09 |
 | PanAgora | Equity Intern | Boston, MA | 🔒 | Sep 09 |
-| Navy Federal | Security Workflow Engineer Intern | Vienna, VA | 🔒 | Sep 09 |
+| Navy Federal | Business Intelligence Analyst Associate Intern | Vienna, VA | 🔒 | Sep 09 |
+| ↳ | Security Workflow Engineer Intern | Vienna, VA | 🔒 | Sep 09 |
 | ↳ | Associate Intern, Security Automation | Vienna, VA | 🔒 | Sep 09 |
 | Barnes & Thornburg | Information Security Intern | Indianapolis, IN | 🔒 | Sep 09 |
 | Activision Blizzard | Software Engineering Intern | Sherman Oaks, CA</br>Portland, OR</br>Santa Monica, CA | 🔒 | Sep 09 |
-| Navy Federal | Associate Information Security Analyst Intern | Vienna, VA | 🔒 | Sep 08 |
+| Navy Federal | Associate Intern, Identity & Access Management | Vienna, VA | 🔒 | Sep 08 |
+| ↳ | Business Intelligence Analyst Intern | Vienna, VA | 🔒 | Sep 08 |
+| ↳ | Associate Information Security Analyst Intern | Vienna, VA | 🔒 | Sep 08 |
 | ↳ | Associate Product Security Engineer Intern | Vienna, VA | 🔒 | Sep 08 |
 | ↳ | Associate Zero Trust Information Security Analyst Intern | Vienna, VA | 🔒 | Sep 08 |
 | ↳ | Associate Data Scientist Intern | Vienna, VA | 🔒 | Sep 08 |
