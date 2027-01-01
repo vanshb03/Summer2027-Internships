@@ -77434,13 +77434,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1796116088,
+        "date_updated": 1798794819,
         "url": "https://go.vansh.nyc/1Np",
         "locations": [
             "Menlo Park, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Robinhood",
         "title": "Software Engineering Intern, iOS",
         "source": "vanshb03",
@@ -99415,13 +99415,13 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1798488447,
+        "date_updated": 1798794819,
         "url": "https://go.vansh.nyc/2bE",
         "locations": [
             "Modesto, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Gallo",
         "title": "Geospatial Data Science Intern",
         "source": "vanshb03",
