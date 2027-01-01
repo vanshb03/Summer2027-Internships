@@ -91011,7 +91011,7 @@
         "season": "Winter"
     },
     {
-        "date_updated": 1797401368,
+        "date_updated": 1798827152,
         "url": "https://go.vansh.nyc/22o",
         "locations": [
             "Boca Raton, FL",
@@ -91020,7 +91020,7 @@
             "Sunrise, FL"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "CohnReznick",
         "title": "Back-End Developer Intern",
         "source": "vanshb03",
@@ -91031,14 +91031,14 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1797401368,
+        "date_updated": 1798827152,
         "url": "https://go.vansh.nyc/22p",
         "locations": [
             "Austin, TX",
             "Dallas, TX"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "CohnReznick",
         "title": "Front-End Developer Intern",
         "source": "vanshb03",
