@@ -49,6 +49,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Adidas | AI & Automation Engineering Intern, Software Engineering | Portland, OR | <a href="https://go.vansh.nyc/2e3?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 01 |
 | PanAgora | Data Scientist Intern 🛂 | Greenwood Village, CO | <a href="https://go.vansh.nyc/2dR?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | Overwatch Imaging | Computer Vision Intern, Computer Vision/AI | Hood River, OR | <a href="https://go.vansh.nyc/2dW?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
+| NVIDIA | Technical Program Management Intern | Santa Clara, CA | <a href="https://go.vansh.nyc/2e5?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | Microsoft | Research Intern, Azure Research - Systems | Redmond, WA | <a href="https://go.vansh.nyc/2dO?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | ICCU | Software Development Intern | Meridian, ID | <a href="https://go.vansh.nyc/2dU?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | ↳ | Software Development Intern | Chubbuck, ID | <a href="https://go.vansh.nyc/2dV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
