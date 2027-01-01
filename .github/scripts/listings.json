@@ -101592,5 +101592,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798831637,
+        "url": "https://go.vansh.nyc/2e8",
+        "locations": [
+            "New York, NY"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Pollen",
+        "title": "Software Engineering Intern",
+        "source": "vanshb03",
+        "id": "944925de-94da-4b14-9446-851c9fef8e5a",
+        "date_posted": 1798831637,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Winter"
     }
 ]
