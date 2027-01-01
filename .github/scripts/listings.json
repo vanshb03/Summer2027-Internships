@@ -101524,5 +101524,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798769231,
+        "url": "https://go.vansh.nyc/2e2",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Micron Technology",
+        "title": "Design Engineer Intern",
+        "source": "vanshb03",
+        "id": "f7d28671-b6f3-47c2-94d4-98e0f5e80f38",
+        "date_posted": 1796860800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
