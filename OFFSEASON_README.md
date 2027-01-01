@@ -170,7 +170,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | NREL | Undergraduate Intern, Vehicle Infrastructure Analysis | Golden, CO | <a href="https://go.vansh.nyc/1Mk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Live Nation Entertainment | Strategy and Analytics Intern | Beverly Hills, CA | <a href="https://go.vansh.nyc/269?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
 | Berkshire Grey | Software Co-op | Bedford, MA | <a href="https://go.vansh.nyc/1MH?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
-| The Home Depot | Full Stack Software Developer Intern | Canada | <a href="https://go.vansh.nyc/1Lv?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
 | CARFAX Canada | Developer Co-op | London, Canada | <a href="https://go.vansh.nyc/1Ly?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
 | Ciena | Automation Engineer Intern, Global Technical Support | Ottawa, Canada | <a href="https://go.vansh.nyc/1LK?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | Axis Capital | Data Engineer Co-op | Halifax, Canada | <a href="https://go.vansh.nyc/1KI?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
@@ -531,6 +530,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Boston Properties | IT Data Services Co-op | Boston, MA | 🔒 | Dec 02 |
 | University of Maine - Presque Isle | Programmer Intern | United States | 🔒 | Nov 30 |
 | Ricoh | Software Developer Co-op | Kitchener, Canada | 🔒 | Nov 30 |
+| The Home Depot | Full Stack Software Developer Intern | Canada | 🔒 | Nov 27 |
 | Wyvern | Data Science Intern | Remote</br>Canada | 🔒 | Nov 26 |
 | Noblis | AI/ML Research Intern | United States | 🔒 | Nov 25 |
 | Super | Data Engineering Intern | Toronto, Canada | 🔒 | Nov 24 |
