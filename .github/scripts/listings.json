@@ -13005,13 +13005,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792511227,
+        "date_updated": 1798766142,
         "url": "https://go.vansh.nyc/cp",
         "locations": [
             "Atlanta, GA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Ciena",
         "title": "Software Engineer Intern, Security",
         "source": "vanshb03",
@@ -18397,13 +18397,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792812208,
+        "date_updated": 1798766142,
         "url": "https://go.vansh.nyc/hq",
         "locations": [
             "Tampa, FL"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Citi",
         "title": "Technology Analyst Intern, Application Development",
         "source": "vanshb03",
@@ -101453,6 +101453,74 @@
         "source": "vanshb03",
         "id": "a308b8c3-50c8-4719-b02c-5b4c79454b85",
         "date_posted": 1798748150,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798765706,
+        "url": "https://go.vansh.nyc/2dY",
+        "locations": [
+            "United States"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Life Time",
+        "title": "Machine Learning Intern",
+        "source": "vanshb03",
+        "id": "46b97ded-4b5b-4338-a17d-ee94822bbe13",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798765706,
+        "url": "https://go.vansh.nyc/2dZ",
+        "locations": [
+            "St. Petersburg, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Jabil",
+        "title": "Software Engineer Intern, Power Electronics",
+        "source": "vanshb03",
+        "id": "8743bc36-7ea2-4f62-b9a0-a4ebabb6e242",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798765706,
+        "url": "https://go.vansh.nyc/2e0",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "KLA",
+        "title": "Scanning Electron Microscopy Digital Twin Intern",
+        "source": "vanshb03",
+        "id": "8ed2dab8-360f-479d-8691-84cc7b408f73",
+        "date_posted": 1796256000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798765706,
+        "url": "https://go.vansh.nyc/2e1",
+        "locations": [
+            "Melbourne, FL"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "AeroVironment",
+        "title": "Software Quality Assurance Engineering Intern",
+        "source": "vanshb03",
+        "id": "f8f841a3-8bf6-4996-ab05-32fd0fdf3a02",
+        "date_posted": 1796860800,
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
