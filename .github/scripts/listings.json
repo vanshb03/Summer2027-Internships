@@ -16162,13 +16162,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792717375,
+        "date_updated": 1798830773,
         "url": "https://go.vansh.nyc/fl",
         "locations": [
             "McLean, VA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Booz Allen",
         "title": "Enterprise Cybersecurity Data and Business Intelligence Analyst Intern",
         "source": "vanshb03",
