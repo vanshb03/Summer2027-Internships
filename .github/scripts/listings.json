@@ -101609,5 +101609,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Winter"
+    },
+    {
+        "date_updated": 1798835715,
+        "url": "https://go.vansh.nyc/2e9",
+        "locations": [
+            "Colorado Springs, CO"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Applied Technical Services",
+        "title": "Cyber Security Intern",
+        "source": "vanshb03",
+        "id": "935ea524-ea1c-4f41-93e7-055f29df3f7e",
+        "date_posted": 1798717148,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
