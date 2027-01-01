@@ -55,6 +55,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Software Development Intern | Chubbuck, ID | <a href="https://go.vansh.nyc/2dV?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | Dollar Tree | Merchandising Co-op, Advanced Analytics | Chesapeake, VA | <a href="https://go.vansh.nyc/2e4?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | CNH Industrial | Firmware Software Intern | Oak Brook, IL | <a href="https://go.vansh.nyc/2dQ?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
+| Applied Technical Services | Cyber Security Intern | Colorado Springs, CO | <a href="https://go.vansh.nyc/2e9?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | Woven by Toyota | Software Engineer, Full Stack Intern | Ann Arbor, MI | <a href="https://go.vansh.nyc/2ds?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | U.S. Venture | Data Analytics Engineer Intern | Green Bay, WI | <a href="https://go.vansh.nyc/2dw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | The Venetian Resort Las Vegas | Enterprise Analytics Intern | Las Vegas, NV | <a href="https://go.vansh.nyc/2dx?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
