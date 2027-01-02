@@ -43,6 +43,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| WingSwept | Full Stack Web Developer Intern | Garner, NC | <a href="https://go.vansh.nyc/2ec?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 01 |
 | Pollen | Software Engineering Intern | New York, NY | <a href="https://go.vansh.nyc/2e8?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 01 |
 | Univera Healthcare | AI Engineering Intern | <details><summary>**6 locations**</summary>Rochester, NY</br>De Witt, NY</br>Utica, NY</br>Albany, NY</br>Binghamton, NY</br>Buffalo, NY</details> | <a href="https://go.vansh.nyc/2dq?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Teradyne | Design and Verification Engineer Co-op | North Reading, MA | <a href="https://go.vansh.nyc/2dk?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
