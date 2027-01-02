@@ -101626,5 +101626,39 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798848438,
+        "url": "https://go.vansh.nyc/2ea",
+        "locations": [
+            "Schofield, WI"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Greenheck Group",
+        "title": "Data Analyst Co-op",
+        "source": "vanshb03",
+        "id": "b471a7f1-280a-4f19-a066-401f9e27f020",
+        "date_posted": 1795132800,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
+    },
+    {
+        "date_updated": 1798848438,
+        "url": "https://go.vansh.nyc/2eb",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Great American Insurance Group",
+        "title": "Technical Analyst Intern",
+        "source": "vanshb03",
+        "id": "09e5327b-a8c2-4e8d-8f08-aadedee61f29",
+        "date_posted": 1797552000,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
