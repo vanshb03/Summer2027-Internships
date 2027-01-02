@@ -101660,5 +101660,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Summer"
+    },
+    {
+        "date_updated": 1798850243,
+        "url": "https://go.vansh.nyc/2ec",
+        "locations": [
+            "Garner, NC"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "WingSwept",
+        "title": "Full Stack Web Developer Intern",
+        "source": "vanshb03",
+        "id": "8225e4a6-ec21-4562-b0bc-3147e69206f1",
+        "date_posted": 1798848442,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Spring"
     }
 ]
