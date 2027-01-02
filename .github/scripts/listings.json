@@ -18679,13 +18679,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1792812208,
+        "date_updated": 1798881166,
         "url": "https://go.vansh.nyc/hG",
         "locations": [
             "San Francisco, CA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "Multiply Labs",
         "title": "Software Intern",
         "source": "vanshb03",
@@ -98096,13 +98096,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1798290507,
+        "date_updated": 1798881166,
         "url": "https://go.vansh.nyc/2ac",
         "locations": [
             "Lexington, MA"
         ],
         "sponsorship": "Other",
-        "active": true,
+        "active": false,
         "company_name": "MIT Lincoln Laboratory",
         "title": "Research Program Intern, AI & Machine Learning Researcher",
         "source": "vanshb03",
@@ -99033,13 +99033,13 @@
         "season": "Summer"
     },
     {
-        "date_updated": 1798391419,
+        "date_updated": 1798881166,
         "url": "https://go.vansh.nyc/2be",
         "locations": [
             "Lexington, MA"
         ],
         "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
+        "active": false,
         "company_name": "MIT Lincoln Laboratory",
         "title": "Cyber Security Co-op",
         "source": "vanshb03",
@@ -101677,5 +101677,22 @@
         "company_url": "",
         "is_visible": true,
         "season": "Spring"
+    },
+    {
+        "date_updated": 1798880954,
+        "url": "https://go.vansh.nyc/2ed",
+        "locations": [
+            "Wichita, KS"
+        ],
+        "sponsorship": "Other",
+        "active": true,
+        "company_name": "Textron",
+        "title": "Data Analyst Intern, Sales",
+        "source": "vanshb03",
+        "id": "505e1b07-6f5f-4672-be59-d36ae0b7875b",
+        "date_posted": 1798783200,
+        "company_url": "",
+        "is_visible": true,
+        "season": "Summer"
     }
 ]
