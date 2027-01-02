@@ -76,7 +76,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | ↳ | Application Integration Intern | Houston, TX | <a href="https://go.vansh.nyc/2bc?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | CRH | Data Engineering Intern | Atlanta, GA | <a href="https://go.vansh.nyc/2ao?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Alstom | Data Science & AI Intern, Quality | St-Bruno-de-Montarville, Canada | <a href="https://go.vansh.nyc/2at?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
-| MIT Lincoln Laboratory | Cyber Security Co-op 🇺🇸 | Lexington, MA | <a href="https://go.vansh.nyc/2be?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | First Solar (US) | Product Strategy & AI Intern | Perrysburg, OH | <a href="https://go.vansh.nyc/29R?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Deloitte | Tech & Transformation Co-op, Engineering | Montreal, Canada</br>Toronto, Canada | <a href="https://go.vansh.nyc/29V?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Co-operators | Full-Stack Developer Co-op | Kitchener, Canada | <a href="https://go.vansh.nyc/29f?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
@@ -511,6 +510,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Colgate-Palmolive | Software Development Intern | Piscataway, NJ | <a href="https://go.vansh.nyc/U?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
 | Shopify | Engineering and Data Intern | Remote</br>Canada | <a href="https://go.vansh.nyc/G?s=z"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 19 |
 | Arrow Senior Living | Analytics Intern | St. Charles, MO | 🔒 | Dec 26 |
+| MIT Lincoln Laboratory | Cyber Security Co-op 🇺🇸 | Lexington, MA | 🔒 | Dec 25 |
 | Tapestry | Software Engineer Intern, Backend | New York, NY | 🔒 | Dec 22 |
 | Prosper Global | Geospatial Analytics & Mapping Intern | Remote</br>United States | 🔒 | Dec 17 |
 | Vertiv | AI Intern | Huntsville, AL | 🔒 | Dec 16 |
